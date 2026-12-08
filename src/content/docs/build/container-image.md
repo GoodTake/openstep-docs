@@ -5,11 +5,11 @@ sidebar:
   order: 14
 ---
 
-Use Docker to push an image to the OpenStep registry, then publish it from your Agent's page. Once OpenStep activates your Gitea account, you do every step yourself.
+Use Docker to push an image to the OpenStep registry, then publish it from your Agent's page. Once OpenStep activates your Gitea account, you do every step yourself and need nothing more from OpenStep.
 
 ## 1. Set up your accounts
 
-1. [Register on OpenStep Gitea](https://git.openstep.academy/user/sign_up). A Gitea administrator approves new accounts. When yours is active, OpenStep tells you your registry prefix, such as `git.openstep.academy/partner-example`. Your images go under that prefix.
+1. [Register on OpenStep Gitea](https://git.openstep.academy/user/sign_up). A Gitea administrator approves new accounts, and OpenStep tells you when yours is active. Your Gitea username, in lowercase, is your registry prefix: your images go under `git.openstep.academy/<your-username>/`.
 2. Create the Agent that will host the App. To create one without starting a build, [install the OpenStep CLI](/cli/install/) and run:
 
    ```sh
@@ -36,15 +36,17 @@ Use Docker to push an image to the OpenStep registry, then publish it from your 
    docker login git.openstep.academy
    ```
 
-3. In the directory with your Dockerfile, choose an image name and a tag. This example uses `course-app` and `v1`. Replace `git.openstep.academy/partner-example` with the prefix OpenStep gave you.
+3. In the directory with your Dockerfile, choose an image name and a tag. This example uses `course-app` and `v1`. Replace `your-username` with your Gitea username in lowercase.
 
    ```sh
-   IMAGE=git.openstep.academy/partner-example/course-app:v1
+   IMAGE=git.openstep.academy/your-username/course-app:v1
    docker build --platform linux/amd64 -t "$IMAGE" .
    docker push "$IMAGE"
    ```
 
-   The push prints a `sha256:` digest when it succeeds. Keep the image name and tag for the next step. If Gitea denies the push, check that you used the assigned prefix and that your Gitea account and token both have package write access.
+   The push prints a `sha256:` digest when it succeeds. Keep the image name and tag for the next step. If Gitea denies the push, check that the image is under your own username and that your token has package write access.
+
+Other signed-in Gitea members can pull the images under your account. Keep passwords and API keys out of the image, and add them as Environment values in step 4. Leave your Gitea profile visibility at **Public** or **Limited**. OpenStep cannot pull images from a **Private** profile.
 
 ## 4. Configure the App
 
@@ -53,7 +55,7 @@ Use Docker to push an image to the OpenStep registry, then publish it from your 
 
    | Field | Value |
    | --- | --- |
-   | **Registry repository** | `git.openstep.academy/partner-example/course-app` |
+   | **Registry repository** | `git.openstep.academy/your-username/course-app` |
    | **Tag** | `v1` |
    | **Port** | `8080`, or the port your server expects OpenStep to set in `PORT` |
    | **Health path** | `/health`, or the path your server uses |
@@ -132,7 +134,7 @@ async function chargeCourseUnlock(req, orderId) {
 }
 ```
 
-OpenStep supplies `STEPS_API_URL` and `STEPS_RUNTIME_TOKEN`. Keep the token on your backend. Show the SSU price before the learner takes the paid action, and grant access only after the charge succeeds. An `insufficient_balance` response means the learner needs to top up. Reuse the same `idempotencyKey` when retrying an order. OpenStep returns the existing charge. Use a different key for each order and for any change to the wallet, amount, or action. Charges and the partner's share appear on **Partner earnings** (`/partner`).
+OpenStep supplies `STEPS_API_URL` and `STEPS_RUNTIME_TOKEN`. Keep the token on your backend. Show the SSU price before the learner takes the paid action, and grant access only after the charge succeeds. An `insufficient_balance` response means the learner needs to top up. Reuse the same `idempotencyKey` when retrying an order. OpenStep returns the existing charge. Use a different key for each order and for any change to the wallet, amount, or action. Charging works as soon as you save the image settings: OpenStep records each charge for the Agent owner. To see charges and your share, sign in with the Agent owner's wallet and open **Partner earnings** (`/partner`).
 
 Requests have a **10 MiB body limit** and a **60-second timeout**. For `partner/charge`, `idempotencyKey` must contain **8–128 characters** and `action` must contain **1–64 characters**.
 
