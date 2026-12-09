@@ -5,14 +5,19 @@ sidebar:
   order: 14
 ---
 
-Use Docker to push an image to the OpenStep registry, then publish it from your Agent's page. You can complete the process with Docker and your browser.
+Use Docker to push an image to the OpenStep registry, then publish it from your Agent's page. Once OpenStep activates your Gitea account, you do every step yourself.
 
-## 1. Get access from OpenStep
+## 1. Set up your accounts
 
-1. If you need a Gitea account, [register on OpenStep Gitea](https://git.openstep.academy/user/sign_up). A Gitea administrator must approve and activate new accounts before you can sign in. Note the username you chose.
-2. Open the Agent that will host the App. If you need one, [create an Agent](/start/create-agent/). Use a course Agent or have the owner set access to **Private** in **Console** → **People** → **Access**.
-3. Send OpenStep your Gitea username and the link to the Agent's work page. OpenStep uses your username to grant **Packages** write access to your partner registry organization. It uses the Agent link to authorize that Agent to publish images from the same organization.
-4. Get your registry prefix from OpenStep, such as `git.openstep.academy/partner-example`. You can push once you have write access. The Agent owner can save the image settings and publish once OpenStep authorizes the Agent.
+1. [Register on OpenStep Gitea](https://git.openstep.academy/user/sign_up). A Gitea administrator approves new accounts. When yours is active, OpenStep tells you your registry prefix, such as `git.openstep.academy/partner-example`. Your images go under that prefix.
+2. Create the Agent that will host the App. To create one without starting a build, [install the OpenStep CLI](/cli/install/) and run:
+
+   ```sh
+   openstep login https://builder.openstep.academy
+   openstep agent create "My course app"
+   ```
+
+   Then open the new Agent from **My agents**. You can also use an Agent you already own. The **New agent** page creates an Agent too, but it sends a first message and starts a build.
 
 ## 2. Prepare your container
 
@@ -43,7 +48,7 @@ Use Docker to push an image to the OpenStep registry, then publish it from your 
 
 ## 4. Configure the App
 
-1. As the Agent owner, open **Console** → **Deployments**. Find **Container Image** for the App you want to run from the image. If the section is missing, check that OpenStep authorized this Agent for your registry organization.
+1. As the Agent owner, open **Console** → **Deployments**. Find **Container Image** for the App you want to run from the image.
 2. Fill in the image settings. For the example pushed in step 3, use these values.
 
    | Field | Value |
@@ -62,7 +67,7 @@ Use Docker to push an image to the OpenStep registry, then publish it from your 
 1. Click **Publish** in the Agent page header, then click **Publish** in the dialog.
 2. Wait for **Your agent is live**. OpenStep pulls the image and checks its health endpoint before it goes live.
 3. Open the App address from the success card and check that your App loads. You can find the address again under **Live since** in **Console** → **Deployments**.
-4. If access is **Private**, open **Console** → **People** → **Learners** and click **Copy join link**. Share the join link with your learners. If access is **Anyone with the link**, share the live App address. Learners can also enter through Campus Earth when the course is listed there.
+4. Share the App. Visitors sign in to OpenStep with their wallet before they reach your App. With access set to **Anyone with the link** (the default), share the live App address, and anyone who signs in can open it. With **Private**, open **Console** → **People** → **Learners**, click **Copy join link** and share that link, so only the people you invite can open the App. Change access in **Console** → **People** → **Access**. Learners can also enter through Campus Earth when the course is listed there.
 
 The Agent owner's SSU balance covers the runtime while the container is awake. The rate depends on the instance size.
 
