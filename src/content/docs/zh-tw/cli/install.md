@@ -14,8 +14,10 @@ sidebar:
 1. 安裝套件。
 
    ```sh
-   npm install -g openstep
+   npm install -g openstep@latest
    ```
+
+   請保留 `@latest`。少了它，Node.js 24 以前版本的 npm 會安裝 openstep 0.2.0，這個版本缺少大部分指令。
 
 2. 確認它可以運作。
 
@@ -23,7 +25,7 @@ sidebar:
    openstep --version
    ```
 
-   這些 CLI 頁面裡的指令，需要 `openstep --version` 印出 0.3.0 或更新的版本。
+   這些 CLI 頁面裡的指令，需要 `openstep --version` 印出 0.3.0 或更新的版本。如果印出 0.2.0，請再執行一次步驟 1 的安裝指令。
 
 ## 登入
 

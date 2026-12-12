@@ -14,8 +14,10 @@ Node.js 24 以降が必要です。`node --version` で確認してください�
 1. パッケージをインストールします。
 
    ```sh
-   npm install -g openstep
+   npm install -g openstep@latest
    ```
+
+   `@latest` は省略しないでください。省略すると、Node.js 24 より古い環境の npm は openstep 0.2.0 をインストールします。0.2.0 にはほとんどのコマンドがありません。
 
 2. 動作を確認します。
 
@@ -23,7 +25,7 @@ Node.js 24 以降が必要です。`node --version` で確認してください�
    openstep --version
    ```
 
-   この CLI のページにあるコマンドを使うには、`openstep --version` が 0.3.0 以降を表示する必要があります。
+   この CLI のページにあるコマンドを使うには、`openstep --version` が 0.3.0 以降を表示する必要があります。0.2.0 と表示された場合は、手順 1 のインストールコマンドをもう一度実行してください。
 
 ## サインイン
 
