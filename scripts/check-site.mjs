@@ -38,6 +38,13 @@ const ROOT_PAGES = [
   'build/environment-values.md',
   'build/go-live.md',
   'build/domains.md',
+  'desktop/what-is.mdx',
+  'desktop/install.mdx',
+  'desktop/connect.md',
+  'desktop/own-tools.md',
+  'desktop/openstep-models.md',
+  'desktop/manage-plan.md',
+  'desktop/questions.md',
   'cli/what-it-does.md',
   'cli/install.md',
   'cli/checkout.md',
@@ -53,13 +60,19 @@ const ROOT_PAGES = [
   'reference/limits.md',
   'how-it-works/system-overview.mdx',
   'how-it-works/inside-an-agent.mdx',
+  'legal/terms.mdx',
+  'legal/privacy.mdx',
+  'legal/refunds.mdx',
 ];
 
 const LOCALES = ['zh-tw', 'ja', 'ko', 'fr'];
 
-// Pages that may name a payment term below: the SSU page explains why outside payment rails are not used.
-const PAYMENT_TERM_EXEMPT_PAGE = 'start/get-ssu.md';
+// Pages that may name a payment term below: the SSU page explains why outside payment rails are not used,
+// and the plan and legal pages have to say who takes the card payment.
+const PAYMENT_TERM_EXEMPT = /^(start\/get-ssu\.md$|desktop\/|legal\/)/;
 const PAYMENT_TERMS = [/\bStripe\b/i, /\bUSDC\b/i];
+// OpenStep Desktop's own buttons say "project", such as "Start without a project".
+const DESKTOP_BUTTON_TERM = /\bprojects?\b/i;
 
 const REQUIRED_DOCS = [
   ...ROOT_PAGES,
@@ -79,7 +92,7 @@ const FORBIDDEN = [
   /\bopencode\b/i,
   /\bCoolify\b/,
   /\bSupabase\b/,
-  /\bprojects?\b/i,
+  DESKTOP_BUTTON_TERM,
   /專案/,
   /プロジェクト/,
   /프로젝트/,
@@ -113,7 +126,8 @@ for (const file of walk(docsRoot)) {
     errors.push(`${rel}: missing title: frontmatter`);
   }
   for (const re of FORBIDDEN) {
-    if (localeRel === PAYMENT_TERM_EXEMPT_PAGE && PAYMENT_TERMS.includes(re)) continue;
+    if (PAYMENT_TERM_EXEMPT.test(localeRel) && PAYMENT_TERMS.includes(re)) continue;
+    if (localeRel.startsWith('desktop/') && re === DESKTOP_BUTTON_TERM) continue;
     if (re.test(text)) errors.push(`${rel}: forbidden term ${re}`);
   }
 }
@@ -178,6 +192,11 @@ if (checkBuilt) {
     'fr/cli/push-publish/index.html',
     'account/what-is-ssu/index.html',
     'reference/faq/index.html',
+    'desktop/what-is/index.html',
+    'zh-tw/desktop/connect/index.html',
+    'legal/terms/index.html',
+    'legal/privacy/index.html',
+    'legal/refunds/index.html',
     'how-it-works/system-overview/index.html',
     'zh-tw/how-it-works/inside-an-agent/index.html',
     'architecture/en/overview.html',

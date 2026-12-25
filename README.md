@@ -18,6 +18,11 @@ Open http://localhost:4321
 The doc sections are defined in `src/sections.mjs`, and the redirects for old
 page paths are in `src/moved-pages.mjs`.
 
+Plan names, prices, monthly SSU, the Desktop download address and the facts on the legal
+pages (company, address, email, governing law, minimum age) are in `src/product-facts.mjs`.
+One edit there changes every page in every language. A fact with no value shows as a marked
+gap. `legalDraft` in the same file turns the draft warning on the legal pages on and off.
+
 ## Publish
 
 Push to `main`. Cloudflare Pages builds and deploys it automatically

@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightThemeBlack from 'starlight-theme-black';
 import { movedPages } from './src/moved-pages.mjs';
-import { sections } from './src/sections.mjs';
+import { legalSection, sections } from './src/sections.mjs';
 
 // Old page URLs keep working in every locale. The locale prefixes mirror `locales` below.
 const localePrefixes = ['', 'zh-tw/', 'ja/', 'ko/', 'fr/'];
@@ -62,7 +62,7 @@ export default defineConfig({
         ko: { label: '한국어', lang: 'ko' },
         fr: { label: 'Français', lang: 'fr' },
       },
-      sidebar: sections.map(({ label, translations, dirs }) => ({
+      sidebar: [...sections, legalSection].map(({ label, translations, dirs }) => ({
         label,
         translations,
         items: dirs.map((directory) => ({ autogenerate: { directory } })),

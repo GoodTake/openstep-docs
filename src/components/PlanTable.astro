@@ -1,0 +1,62 @@
+---
+/** The monthly plans, from product-facts.mjs. The only place in these docs that shows names, prices and SSU. */
+import { plans } from '../product-facts.mjs';
+
+const TEXT: Record<string, { head: string[]; month: (usd: string) => string; ssu: string; webOnly: string; both: (computer: string) => string }> = {
+  en: {
+    head: ['Plan', 'Price', 'What you get', 'SSU each month'],
+    month: (usd) => `US$${usd} a month`,
+    ssu: 'None. Top up when you need it',
+    webOnly: 'The web builder only. No Desktop, no cloud computer',
+    both: (computer) => `${computer} and OpenStep Desktop, plus the web builder`,
+  },
+  'zh-TW': {
+    head: ['方案', '價格', '包含什麼', '每月 SSU'],
+    month: (usd) => `每月 US$${usd}`,
+    ssu: '沒有。需要時再儲值',
+    webOnly: '只有網頁版 builder，沒有 Desktop，也沒有雲端電腦',
+    both: (computer) => `${computer}和 OpenStep Desktop，以及網頁版 builder`,
+  },
+  ja: {
+    head: ['プラン', '料金', '含まれるもの', '毎月の SSU'],
+    month: (usd) => `月額 US$${usd}`,
+    ssu: 'なし。必要なときにチャージします',
+    webOnly: 'Web 版 builder のみ。Desktop とクラウドコンピューターは使えません',
+    both: (computer) => `${computer}と OpenStep Desktop、Web 版 builder`,
+  },
+  ko: {
+    head: ['플랜', '가격', '포함 항목', '매월 SSU'],
+    month: (usd) => `월 US$${usd}`,
+    ssu: '없음. 필요할 때 충전합니다',
+    webOnly: '웹 builder만 사용할 수 있습니다. Desktop과 클라우드 컴퓨터는 없습니다',
+    both: (computer) => `${computer}와 OpenStep Desktop, 웹 builder`,
+  },
+  fr: {
+    head: ['Formule', 'Prix', 'Ce que vous obtenez', 'SSU chaque mois'],
+    month: (usd) => `${usd} $ US par mois`,
+    ssu: 'Aucun. Rechargez selon vos besoins',
+    webOnly: 'Le builder web uniquement. Ni Desktop ni ordinateur cloud',
+    both: (computer) => `${computer} et OpenStep Desktop, en plus du builder web`,
+  },
+};
+
+const { lang } = Astro.locals.starlightRoute;
+const text = TEXT[lang] ?? TEXT.en;
+const number = new Intl.NumberFormat(lang);
+---
+
+<table>
+  <thead><tr>{text.head.map((cell) => <th>{cell}</th>)}</tr></thead>
+  <tbody>
+    {
+      plans.map((plan) => (
+        <tr>
+          <td><strong>{plan.name}</strong></td>
+          <td>{text.month(number.format(plan.usd))}</td>
+          <td>{plan.computer ? text.both((plan.computer as Record<string, string>)[lang]) : text.webOnly}</td>
+          <td>{plan.ssu ? number.format(plan.ssu) : text.ssu}</td>
+        </tr>
+      ))
+    }
+  </tbody>
+</table>

@@ -1,0 +1,22 @@
+---
+/** One fact from product-facts.mjs. While it is missing, a marked gap says what goes there. */
+import { facts } from '../product-facts.mjs';
+
+interface Props {
+  name: keyof typeof facts;
+}
+
+const TO_CONFIRM: Record<string, string> = {
+  en: 'To confirm: ',
+  'zh-TW': '待確認：',
+  ja: '確認中：',
+  ko: '확인 필요: ',
+  fr: 'À confirmer : ',
+};
+
+const { lang } = Astro.locals.starlightRoute;
+const fact: { value: string | Record<string, string> | null; label: Record<string, string> } = facts[Astro.props.name];
+const value = typeof fact.value === 'object' && fact.value !== null ? (fact.value[lang] ?? fact.value.en) : fact.value;
+---
+
+{value ? <Fragment>{value}</Fragment> : <mark class="fact-gap">[{TO_CONFIRM[lang] + fact.label[lang]}]</mark>}

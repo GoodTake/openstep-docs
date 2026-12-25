@@ -40,6 +40,21 @@ export const sections = [
     },
   },
   {
+    label: 'OpenStep Desktop',
+    translations: { 'zh-TW': 'OpenStep Desktop', ja: 'OpenStep Desktop', ko: 'OpenStep Desktop', fr: 'OpenStep Desktop' },
+    navLabel: 'Desktop',
+    navTranslations: { 'zh-TW': 'Desktop', ja: 'Desktop', ko: 'Desktop', fr: 'Desktop' },
+    dirs: ['desktop'],
+    entrySlug: 'desktop/what-is',
+    description: {
+      en: 'The Mac app and your own cloud computer: install, plans, AI tools and models.',
+      'zh-TW': 'Mac 應用程式與你自己的雲端電腦：安裝、方案、AI 工具與模型。',
+      ja: 'Mac アプリと自分専用のクラウドコンピューター。導入、プラン、AI ツールとモデル。',
+      ko: 'Mac 앱과 나만의 클라우드 컴퓨터: 설치, 플랜, AI 도구와 모델.',
+      fr: "L'app Mac et votre ordinateur cloud : installation, formules, outils IA et modèles.",
+    },
+  },
+  {
     label: 'OpenStep CLI',
     translations: { 'zh-TW': 'OpenStep CLI', ja: 'OpenStep CLI', ko: 'OpenStep CLI', fr: 'OpenStep CLI' },
     navLabel: 'CLI',
@@ -83,3 +98,10 @@ export const sections = [
     },
   },
 ];
+
+// In the sidebar only: not a topic to browse from the top navbar or the home page.
+export const legalSection = {
+  label: 'Legal',
+  translations: { 'zh-TW': '法律條款', ja: '法的情報', ko: '법적 고지', fr: 'Mentions légales' },
+  dirs: ['legal'],
+};

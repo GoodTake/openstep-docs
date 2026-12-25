@@ -1,0 +1,50 @@
+---
+/** Top of every legal page: the draft warning, which text counts in a translation, and the effective date. */
+import { Aside } from '@astrojs/starlight/components';
+import { legalDraft } from '../product-facts.mjs';
+import Fact from './Fact.astro';
+
+const TEXT: Record<string, { draftTitle: string; draft: string; effective: string; english?: string; link?: string }> = {
+  en: {
+    draftTitle: 'Draft',
+    draft: 'Not in force. A lawyer has not reviewed this text, and the marked gaps are not filled in yet.',
+    effective: 'Effective date:',
+  },
+  'zh-TW': {
+    draftTitle: '草稿',
+    draft: '尚未生效。這份文字還沒有經過律師審閱，標示出來的空缺也還沒有填上。',
+    effective: '生效日期：',
+    english: '本頁是方便閱讀的翻譯，以英文版為準。',
+    link: '閱讀英文版',
+  },
+  ja: {
+    draftTitle: '下書き',
+    draft: 'まだ発効していません。弁護士による確認は済んでおらず、印を付けた箇所は未記入です。',
+    effective: '発効日：',
+    english: 'このページは参考用の翻訳です。英語版が正式な文書です。',
+    link: '英語版を読む',
+  },
+  ko: {
+    draftTitle: '초안',
+    draft: '아직 시행되지 않았습니다. 변호사의 검토를 거치지 않았으며 표시된 빈칸은 아직 채워지지 않았습니다.',
+    effective: '시행일:',
+    english: '이 페이지는 참고용 번역입니다. 영어판이 공식 문서입니다.',
+    link: '영어판 읽기',
+  },
+  fr: {
+    draftTitle: 'Brouillon',
+    draft: "Pas encore en vigueur. Ce texte n'a pas été relu par un avocat et les champs signalés ne sont pas encore remplis.",
+    effective: "Date d'entrée en vigueur :",
+    english: 'Cette page est une traduction fournie pour votre confort. La version anglaise fait foi.',
+    link: 'Lire la version anglaise',
+  },
+};
+
+const { lang, locale } = Astro.locals.starlightRoute;
+const text = TEXT[lang] ?? TEXT.en;
+const englishPath = Astro.url.pathname.replace(new RegExp(`^/${locale}/`), '/');
+---
+
+{legalDraft && <Aside type="caution" title={text.draftTitle}>{text.draft}</Aside>}
+{text.english && <p>{text.english} <a href={englishPath}>{text.link}</a></p>}
+<p>{text.effective} <Fact name="effectiveDate" /></p>

@@ -1,0 +1,42 @@
+---
+title: 選擇方案並連線
+description: 登入 OpenStep Desktop，購買方案，等幾分鐘讓你的雲端電腦開好。
+sidebar:
+  order: 3
+---
+
+你只需要登入一次，在瀏覽器裡買好方案，Desktop 就會自己連線。
+
+## 登入
+
+1. 在 OpenStep Desktop 點選 **Sign in with OpenStep**。瀏覽器會開啟標題為 **OpenStep Desktop** 的頁面。
+2. 如果你在瀏覽器裡還沒登入 OpenStep，請先登入。見 [登入](/zh-tw/start/sign-in/)。
+3. 檢查 **Requesting device**。它應該顯示你正在使用的 Mac。
+4. 點選 **Approve**。頁面會顯示 **Signed in. You can return to OpenStep Desktop.**，表示已登入，可以回到 Desktop。
+
+如果瀏覽器沒有打開，請在 Desktop 點選 **Open the page again**。
+
+## 選擇方案
+
+如果你的帳號還沒有雲端電腦，Desktop 會說明這一點，並顯示 **Choose a plan**。
+
+1. 點選 **Choose a plan**。瀏覽器會開啟 [Plan 頁面](https://builder.openstep.academy/plan)。你也可以在帳號選單選擇 **Plan** 開啟它。
+2. 點選你要的方案下方的按鈕。各方案的比較在 [OpenStep Desktop 是什麼](/zh-tw/desktop/what-is/#哪些方案包含它)。
+3. 在開啟的 Stripe 頁面用信用卡付款。OpenStep 永遠不會收到你的完整卡號。
+4. 你會回到 Plan 頁面。**Cloud computer** 那一行會顯示 **Setting up. This usually takes a few minutes.**，表示正在準備，通常需要幾分鐘。
+
+## 連線
+
+1. 等到 **Cloud computer** 那一行顯示 **Running**。
+2. 回到 OpenStep Desktop，它會自己連線。如果沒有，請點選 **Check again**。
+3. 點選 **Start without a project** 馬上試用，或點選 **Add project** 選擇雲端電腦上的一個資料夾。
+
+接著選擇由誰來做事：[你自己的 AI 工具](/zh-tw/desktop/own-tools/)，或 [OpenStep 的模型](/zh-tw/desktop/openstep-models/)。
+
+## 注意事項
+
+- 如果某個方案顯示 **Sold out**，表示現在沒有空位可以開這種大小的雲端電腦。你不會被收費。
+- 如果你已付款，而頁面顯示 **We are adding a machine for you**，一有空位，你的雲端電腦就會自己開好。你不需要做任何事。
+- 如果頁面顯示 **We are looking at your computer by hand**，表示我們正在人工處理。想詢問的話，點選旁邊的 **Contact us**。
+- 如果 **Requesting device** 不是你的 Mac，或你剛才沒有點選 **Sign in with OpenStep**，請關閉頁面，不要核准。
+- 要登出，請在 Desktop 開啟 **Settings**，再開啟 **Account**，點選 **Sign out**。你的方案和檔案都不會改變。

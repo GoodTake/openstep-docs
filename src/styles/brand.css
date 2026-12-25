@@ -81,6 +81,17 @@ a.entry-link {
   white-space: nowrap;
 }
 
+/* Seven links do not fit beside the search box in the narrowest window that shows them. */
+@media (min-width: 1024px) and (max-width: 1120px) {
+  .nav-bar.nav-bar {
+    gap: 0;
+  }
+
+  .nav-bar.nav-bar a {
+    padding: 0 0.4rem;
+  }
+}
+
 starlight-lang-select label,
 starlight-lang-select select {
   white-space: nowrap;
@@ -452,4 +463,12 @@ starlight-lang-select select {
     min-width: 0;
     white-space: normal;
   }
+}
+
+/* A fact the owner still has to supply (Fact.astro). */
+mark.fact-gap {
+  padding: 0.05em 0.3em;
+  border-radius: 0.25rem;
+  background: #fde68a;
+  color: #451a03;
 }
