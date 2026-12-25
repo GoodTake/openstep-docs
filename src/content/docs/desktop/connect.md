@@ -35,7 +35,7 @@ Next, choose what does the work: [your own AI tools](/desktop/own-tools/) or [Op
 
 ## Good to know
 
-- If a plan says **Sold out**, there is no free place for a new cloud computer of that size right now. You are not charged.
+- If a plan says **Sold out**, there is no free place for a new cloud computer on that plan right now. You are not charged.
 - If you paid and the page says **We are adding a machine for you**, your cloud computer opens by itself as soon as there is room. There is nothing you need to do.
 - If the page says **We are looking at your computer by hand**, click **Contact us** next to it if you want to ask about it.
 - If **Requesting device** is not your Mac, or you did not just click **Sign in with OpenStep**, close the page without approving.

@@ -35,7 +35,7 @@ Choisissez ensuite ce qui fait le travail : [vos propres outils IA](/fr/desktop/
 
 ## À savoir
 
-- Si une formule affiche **Sold out** (épuisée), il n'y a pas de place libre en ce moment pour un nouvel ordinateur cloud de cette taille. Rien ne vous est facturé.
+- Si une formule affiche **Sold out** (épuisée), il n'y a pas de place libre en ce moment pour un nouvel ordinateur cloud avec cette formule. Rien ne vous est facturé.
 - Si vous avez payé et que la page affiche **We are adding a machine for you** (nous ajoutons une machine pour vous), votre ordinateur cloud s'ouvre automatiquement dès qu'il y a de la place. Vous n'avez rien à faire.
 - Si la page affiche **We are looking at your computer by hand** (nous examinons votre ordinateur manuellement), cliquez sur **Contact us** à côté si vous voulez poser une question à ce sujet.
 - Si **Requesting device** n'est pas votre Mac, ou si vous ne venez pas de cliquer sur **Sign in with OpenStep**, fermez la page sans approuver.

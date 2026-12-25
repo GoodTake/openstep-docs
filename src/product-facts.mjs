@@ -1,37 +1,38 @@
 // Facts that change, or that only OpenStep's owner can supply. Each one is written here and nowhere else:
 // the pages show them through PlanTable.astro, Fact.astro and LegalNotice.astro, in every language.
 
-const COMPUTER = {
+// How strong the cloud computer of a plan is, in the words of the pricing page and the Plan page.
+const POWER = {
   standard: {
-    en: 'Standard cloud computer',
-    'zh-TW': '標準雲端電腦',
-    ja: '標準のクラウドコンピューター',
-    ko: '표준 클라우드 컴퓨터',
-    fr: 'Ordinateur cloud standard',
+    en: 'Standard power',
+    'zh-TW': '標準性能',
+    ja: '標準の性能',
+    ko: '표준 성능',
+    fr: 'Puissance standard',
   },
-  large: {
-    en: 'Large cloud computer',
-    'zh-TW': '大型雲端電腦',
-    ja: '大きなクラウドコンピューター',
-    ko: '대형 클라우드 컴퓨터',
-    fr: 'Grand ordinateur cloud',
+  more: {
+    en: 'More power',
+    'zh-TW': '性能更強',
+    ja: 'より高い性能',
+    ko: '더 높은 성능',
+    fr: 'Plus de puissance',
   },
-  largest: {
-    en: 'Our largest cloud computer',
-    'zh-TW': '我們最大的雲端電腦',
-    ja: '最大のクラウドコンピューター',
-    ko: '가장 큰 클라우드 컴퓨터',
-    fr: 'Notre plus grand ordinateur cloud',
+  maximum: {
+    en: 'Maximum power',
+    'zh-TW': '性能最強',
+    ja: '最高の性能',
+    ko: '최고 성능',
+    fr: 'Puissance maximale',
   },
 };
 
 // Prices and "Ultra" are decided. The other names and the monthly SSU are proposals.
 // Keep them the same as the platform's plan list (`/admin/vip`), which is what customers buy.
 export const plans = [
-  { name: 'Pay as you go', usd: 0, ssu: 0, computer: null },
-  { name: 'Starter', usd: 30, ssu: 1500, computer: COMPUTER.standard },
-  { name: 'Pro', usd: 125, ssu: 6000, computer: COMPUTER.large },
-  { name: 'Ultra', usd: 299, ssu: 10000, computer: COMPUTER.largest },
+  { name: 'Pay as you go', usd: 0, ssu: 0, power: null },
+  { name: 'Starter', usd: 30, ssu: 1500, power: POWER.standard },
+  { name: 'Pro', usd: 125, ssu: 6000, power: POWER.more },
+  { name: 'Ultra', usd: 299, ssu: 10000, power: POWER.maximum },
 ];
 
 // `value: null` shows the label as a marked gap on the page. Fill in `value` to close the gap in every language;

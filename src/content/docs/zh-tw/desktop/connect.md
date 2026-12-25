@@ -35,7 +35,7 @@ sidebar:
 
 ## 注意事項
 
-- 如果某個方案顯示 **Sold out**，表示現在沒有空位可以開這種大小的雲端電腦。你不會被收費。
+- 如果某個方案顯示 **Sold out**，表示這個方案現在沒有空位可以再開雲端電腦。你不會被收費。
 - 如果你已付款，而頁面顯示 **We are adding a machine for you**，一有空位，你的雲端電腦就會自己開好。你不需要做任何事。
 - 如果頁面顯示 **We are looking at your computer by hand**，表示我們正在人工處理。想詢問的話，點選旁邊的 **Contact us**。
 - 如果 **Requesting device** 不是你的 Mac，或你剛才沒有點選 **Sign in with OpenStep**，請關閉頁面，不要核准。

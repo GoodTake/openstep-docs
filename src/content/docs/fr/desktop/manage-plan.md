@@ -30,7 +30,7 @@ Votre ordinateur cloud redémarre une fois, ce qui arrête les tâches en cours.
 1. Sous **Change plan**, cliquez sur **Change to** suivi du nom de la formule.
 2. Lisez la date à laquelle elle commence, et confirmez.
 
-Vous gardez votre formule jusqu'à ce jour. Ensuite, votre ordinateur cloud redémarre une fois, et vos fichiers restent. Pour revenir sur ce changement avant ce jour, cliquez sur **Keep** suivi du nom de votre formule.
+Vous gardez votre formule jusqu'à ce jour. Ensuite, votre ordinateur cloud redémarre une fois avec moins de puissance, ce qui arrête les tâches en cours. Vos fichiers restent. Pour revenir sur ce changement avant ce jour, cliquez sur **Keep** suivi du nom de votre formule.
 
 ## Annuler
 

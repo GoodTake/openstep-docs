@@ -30,7 +30,7 @@ Your cloud computer restarts once, which stops tasks that are running. If it has
 1. Under **Change plan**, click **Change to** and the plan's name.
 2. Read the date it starts, and confirm.
 
-You keep your plan until that day. Then your cloud computer restarts once, and your files stay. To take the change back before that day, click **Keep** and your plan's name.
+You keep your plan until that day. Then your cloud computer restarts once with less power, which stops tasks that are running. Your files stay. To take the change back before that day, click **Keep** and your plan's name.
 
 ## Cancel
 

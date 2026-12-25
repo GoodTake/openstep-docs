@@ -35,7 +35,7 @@ sidebar:
 
 ## 알아 두기
 
-- 플랜에 **Sold out**이 표시되면 지금은 그 크기의 새 클라우드 컴퓨터를 위한 자리가 없다는 뜻입니다. 요금은 청구되지 않습니다.
+- 플랜에 **Sold out**이 표시되면 지금은 그 플랜의 새 클라우드 컴퓨터를 위한 자리가 없다는 뜻입니다. 요금은 청구되지 않습니다.
 - 결제했는데 페이지에 **We are adding a machine for you**가 표시되면, 자리가 생기는 대로 클라우드 컴퓨터가 저절로 열립니다. 따로 할 일은 없습니다.
 - 페이지에 **We are looking at your computer by hand**(직접 확인하는 중)가 표시되었고 이에 대해 문의하고 싶다면, 옆에 있는 **Contact us**를 클릭합니다.
 - **Requesting device**가 내 Mac이 아니거나 방금 **Sign in with OpenStep**을 클릭한 적이 없다면, 승인하지 말고 페이지를 닫으세요.
