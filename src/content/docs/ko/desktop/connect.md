@@ -22,8 +22,9 @@ sidebar:
 
 1. **Choose a plan**을 클릭합니다. 브라우저에 [Plan 페이지](https://builder.openstep.academy/plan)가 열립니다. 계정 메뉴에서 **Plan**을 선택해 열 수도 있습니다.
 2. 원하는 플랜 아래의 버튼을 클릭합니다. 플랜 비교는 [OpenStep Desktop이란](/ko/desktop/what-is/#openstep-desktop이-포함된-플랜) 페이지에 있습니다.
-3. 열리는 Stripe 페이지에서 카드로 결제합니다. OpenStep은 전체 카드 번호를 절대 받지 않습니다.
-4. Plan 페이지로 돌아옵니다. **Cloud computer** 줄에 **Setting up. This usually takes a few minutes.** 문구가 나타납니다. 준비 중이며 보통 몇 분 걸린다는 뜻입니다.
+3. 오늘 내는 금액과 내 잔액이 모두 SSU로 표시됩니다. 100 SSU는 US$1입니다. 잔액이 충분하면 **Pay**를 클릭합니다.
+4. 잔액이 부족하면 버튼이 **Top up**(충전)으로 바뀝니다. 클릭하면 필요한 수량이 입력된 상태로 Credits 페이지가 열립니다. 카드로 결제하려면 **Stripe**를 선택하고, 지갑에 이미 SSU가 있으면 **Wallet SSU**를 선택해도 됩니다. SSU가 들어오면 페이지 위쪽의 **Back to your plan**(플랜으로 돌아가기)을 클릭한 다음 **Pay**를 클릭합니다.
+5. Plan 페이지의 **Cloud computer** 줄에 **Setting up. This usually takes a few minutes.** 문구가 나타납니다. 준비 중이며 보통 몇 분 걸린다는 뜻입니다.
 
 ## 연결
 
@@ -35,6 +36,8 @@ sidebar:
 
 ## 알아 두기
 
+- 카드로는 한 번에 100~10,000 SSU를 구매할 수 있습니다. 더 많이 필요하면 몇 번에 나누어 충전해야 하는지 표시됩니다.
+- 카드는 Stripe의 페이지에서 입력합니다. OpenStep은 전체 카드 번호를 절대 받지 않습니다.
 - 플랜에 **Sold out**이 표시되면 지금은 그 플랜의 새 클라우드 컴퓨터를 위한 자리가 없다는 뜻입니다. 요금은 청구되지 않습니다.
 - 결제했는데 페이지에 **We are adding a machine for you**가 표시되면, 자리가 생기는 대로 클라우드 컴퓨터가 저절로 열립니다. 따로 할 일은 없습니다.
 - 페이지에 **We are looking at your computer by hand**(직접 확인하는 중)가 표시되었고 이에 대해 문의하고 싶다면, 옆에 있는 **Contact us**를 클릭합니다.

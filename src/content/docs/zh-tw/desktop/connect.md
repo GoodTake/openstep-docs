@@ -22,8 +22,9 @@ sidebar:
 
 1. 點選 **Choose a plan**。瀏覽器會開啟 [Plan 頁面](https://builder.openstep.academy/plan)。你也可以在帳號選單選擇 **Plan** 開啟它。
 2. 點選你要的方案下方的按鈕。各方案的比較在 [OpenStep Desktop 是什麼](/zh-tw/desktop/what-is/#哪些方案包含它)。
-3. 在開啟的 Stripe 頁面用信用卡付款。OpenStep 永遠不會收到你的完整卡號。
-4. 你會回到 Plan 頁面。**Cloud computer** 那一行會顯示 **Setting up. This usually takes a few minutes.**，表示正在準備，通常需要幾分鐘。
+3. 畫面會顯示今天要付多少和你的餘額，兩者都以 SSU 計算。100 SSU 等於 US$1。如果餘額足夠，點選 **Pay**。
+4. 如果餘額不夠，按鈕會改成 **Top up**（儲值）。點選它，Credits 頁面會開啟，並已填好數量。選擇 **Stripe** 用信用卡付款；如果你的錢包裡已經有 SSU，也可以選擇 **Wallet SSU**。SSU 到帳後，點選頁面上方的 **Back to your plan**，再點選 **Pay**。
+5. Plan 頁面的 **Cloud computer** 那一行會顯示 **Setting up. This usually takes a few minutes.**，表示正在準備，通常需要幾分鐘。
 
 ## 連線
 
@@ -35,6 +36,8 @@ sidebar:
 
 ## 注意事項
 
+- 用信用卡每次可以買 100 到 10,000 SSU。如果你需要更多，畫面會告訴你要分幾次儲值。
+- 你在 Stripe 的頁面輸入信用卡資料。OpenStep 永遠不會收到你的完整卡號。
 - 如果某個方案顯示 **Sold out**，表示這個方案現在沒有空位可以再開雲端電腦。你不會被收費。
 - 如果你已付款，而頁面顯示 **We are adding a machine for you**，一有空位，你的雲端電腦就會自己開好。你不需要做任何事。
 - 如果頁面顯示 **We are looking at your computer by hand**，表示我們正在人工處理。想詢問的話，點選旁邊的 **Contact us**。

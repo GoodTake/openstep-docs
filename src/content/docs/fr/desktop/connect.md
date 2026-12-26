@@ -22,8 +22,9 @@ Si votre compte n'a pas encore d'ordinateur cloud, Desktop l'indique et affiche 
 
 1. Cliquez sur **Choose a plan**. La [page Plan](https://builder.openstep.academy/plan) s'ouvre dans votre navigateur. Vous pouvez aussi l'ouvrir depuis le menu du compte : choisissez **Plan**.
 2. Cliquez sur le bouton situé sous la formule que vous voulez. Les formules sont comparées dans [Qu'est-ce qu'OpenStep Desktop](/fr/desktop/what-is/#quelles-formules-lincluent).
-3. Payez par carte sur la page Stripe qui s'ouvre. OpenStep ne reçoit jamais votre numéro de carte complet.
-4. Vous revenez à la page Plan. La ligne **Cloud computer** affiche **Setting up. This usually takes a few minutes.** (préparation en cours, cela prend en général quelques minutes).
+3. Une fenêtre affiche ce que vous payez aujourd'hui et votre solde, tous deux en SSU. 100 SSU valent 1 $ US. Si votre solde suffit, cliquez sur **Pay**.
+4. Si votre solde est insuffisant, le bouton affiche **Top up** (recharger). Cliquez dessus. La page Credits s'ouvre avec le montant déjà saisi. Choisissez **Stripe** pour payer par carte, ou **Wallet SSU** si vous avez déjà du SSU dans votre wallet. Quand le SSU est arrivé, cliquez sur **Back to your plan** (retour à votre formule) en haut de la page, puis sur **Pay**.
+5. Sur la page Plan, la ligne **Cloud computer** affiche **Setting up. This usually takes a few minutes.** (préparation en cours, cela prend en général quelques minutes).
 
 ## Établir la connexion
 
@@ -35,6 +36,8 @@ Choisissez ensuite ce qui fait le travail : [vos propres outils IA](/fr/desktop/
 
 ## À savoir
 
+- Un paiement par carte permet d'acheter de 100 à 10 000 SSU. S'il vous en faut plus, la fenêtre indique en combien de fois recharger.
+- Vous saisissez votre carte sur la page de Stripe. OpenStep ne reçoit jamais votre numéro de carte complet.
 - Si une formule affiche **Sold out** (épuisée), il n'y a pas de place libre en ce moment pour un nouvel ordinateur cloud avec cette formule. Rien ne vous est facturé.
 - Si vous avez payé et que la page affiche **We are adding a machine for you** (nous ajoutons une machine pour vous), votre ordinateur cloud s'ouvre automatiquement dès qu'il y a de la place. Vous n'avez rien à faire.
 - Si la page affiche **We are looking at your computer by hand** (nous examinons votre ordinateur manuellement), cliquez sur **Contact us** à côté si vous voulez poser une question à ce sujet.

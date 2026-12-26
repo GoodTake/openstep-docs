@@ -22,8 +22,9 @@ If your account has no cloud computer yet, Desktop says so and shows **Choose a 
 
 1. Click **Choose a plan**. The [Plan page](https://builder.openstep.academy/plan) opens in your browser. You can also open it from the account menu: choose **Plan**.
 2. Click the button under the plan you want. The plans are compared in [What is OpenStep Desktop](/desktop/what-is/#which-plans-include-it).
-3. Pay by card on the Stripe page that opens. OpenStep never receives your full card number.
-4. You return to the Plan page. The **Cloud computer** line says **Setting up. This usually takes a few minutes.**
+3. A window shows what you pay today and your balance, both in SSU. 100 SSU is US$1. If your balance is enough, click **Pay**.
+4. If your balance is too low, the button says **Top up** instead. Click it. The Credits page opens with the amount filled in. Choose **Stripe** to pay by card, or **Wallet SSU** if you already have SSU in your wallet. When the SSU has arrived, click **Back to your plan** at the top of the page, and then **Pay**.
+5. The **Cloud computer** line on the Plan page says **Setting up. This usually takes a few minutes.**
 
 ## Connect
 
@@ -35,6 +36,8 @@ Next, choose what does the work: [your own AI tools](/desktop/own-tools/) or [Op
 
 ## Good to know
 
+- One card payment buys 100 to 10,000 SSU. If you need more, the window says how many top-ups it takes.
+- You enter your card on Stripe's page. OpenStep never receives your full card number.
 - If a plan says **Sold out**, there is no free place for a new cloud computer on that plan right now. You are not charged.
 - If you paid and the page says **We are adding a machine for you**, your cloud computer opens by itself as soon as there is room. There is nothing you need to do.
 - If the page says **We are looking at your computer by hand**, click **Contact us** next to it if you want to ask about it.

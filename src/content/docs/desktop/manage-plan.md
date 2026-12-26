@@ -1,6 +1,6 @@
 ---
 title: Change or cancel your plan
-description: Move up now, move down or stop at the end of the month, fix a failed payment, and what happens to your files.
+description: Move up now, move down or stop at the end of the month, keep enough SSU for the next month, and what happens to your files.
 sidebar:
   order: 6
 ---
@@ -21,7 +21,9 @@ You do all of this on the [Plan page](https://builder.openstep.academy/plan). In
 2. Check what you pay today and what you pay each month from then on.
 3. Click **Pay**.
 
-The new plan starts right away, and the extra SSU for the days left is added to your balance. Your payment date does not change. If the payment does not go through, you keep the plan you have.
+The new plan starts right away, and the extra SSU for the days left is added to your balance. Your payment date does not change.
+
+If your balance is too low, the button says **Top up** instead of **Pay**. Top up, click **Back to your plan**, and start again from step 1. Until then you keep the plan you have.
 
 Your cloud computer restarts once, which stops tasks that are running. If it has to move to a larger machine, you sign in to Claude Code, Codex and Antigravity again. Your files stay.
 
@@ -41,16 +43,18 @@ Your cloud computer runs until that day. The days left are not refunded. To chan
 
 Deleting the app or signing out does not cancel your plan.
 
-## If a payment fails
+## If your balance is too low
 
-The Plan page says **Your last payment failed.** Your cloud computer keeps running, and the card is tried again for up to two weeks.
+The price of the next month is taken from your SSU balance by itself, on the day shown next to **Next payment**. AI and everything else you pay for with SSU use the same balance. OpenStep sends no reminder, so look at the Plan page a few days before. If your balance is not enough yet, the **SSU balance** line says how much more you need.
 
-- Click **Change card**. A new card is charged at once.
-- The SSU for the month is added when the payment goes through.
-- You cannot change plan until it is paid.
-- If you cancel now, your plan ends at once and the failed payment is not charged again.
+If your balance does not cover the price on that day, nothing is taken. The Plan page says **This month is not paid**, how much SSU is missing, and the day your cloud computer stops if you do not top up. You have two weeks.
 
-If no payment goes through in that time, your plan ends.
+- Click **Top up** and buy the missing SSU. Once your balance covers the month, it is paid by itself, usually within a minute.
+- The SSU for the month is added when the month is paid. Your payment date does not change.
+- You cannot change plan until the month is paid.
+- If you cancel now, your plan ends at once and nothing more is taken from your balance.
+
+If your balance does not cover the month within the two weeks, your plan ends.
 
 ## What happens to your files
 
@@ -58,8 +62,10 @@ When a plan ends, your cloud computer closes and you can no longer open it. Your
 
 Copy anything you need before the last day, for example by pushing your code to GitHub. After 30 days, do not count on the files being there.
 
-## Card and invoices
+## See what you paid
 
-Click **Card and invoices** to change your card or see your invoices. The page that opens belongs to Stripe, which handles the payments.
+Open the [Credits page](https://builder.openstep.academy/credits?tab=balance) and look under **Activity**. **Spending** shows each payment for your plan as **Monthly plan**. **In & out** shows the SSU that came with it as **Plan SSU**.
+
+To add SSU before the next payment, click **Top up SSU** on the Plan page.
 
 Next: [Common questions](/desktop/questions/).

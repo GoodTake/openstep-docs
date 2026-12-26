@@ -1,6 +1,6 @@
 ---
 title: Modifier ou annuler votre formule
-description: Passez à une formule supérieure maintenant, passez à une formule inférieure ou arrêtez à la fin du mois, réglez un paiement échoué, et voyez ce que deviennent vos fichiers.
+description: Passez à une formule supérieure maintenant, passez à une formule inférieure ou arrêtez à la fin du mois, gardez assez de SSU pour le mois suivant, et voyez ce que deviennent vos fichiers.
 sidebar:
   order: 6
 ---
@@ -21,7 +21,9 @@ Ici, « mois » désigne votre propre mois. Il commence le jour de votre premier
 2. Vérifiez ce que vous payez aujourd'hui et ce que vous payez ensuite chaque mois.
 3. Cliquez sur **Pay**.
 
-La nouvelle formule commence tout de suite, et le SSU supplémentaire pour les jours restants est ajouté à votre solde. Votre date de paiement ne change pas. Si le paiement n'aboutit pas, vous gardez la formule que vous avez.
+La nouvelle formule commence tout de suite, et le SSU supplémentaire pour les jours restants est ajouté à votre solde. Votre date de paiement ne change pas.
+
+Si votre solde est insuffisant, le bouton affiche **Top up** au lieu de **Pay**. Rechargez, cliquez sur **Back to your plan**, puis reprenez à l'étape 1. D'ici là, vous gardez la formule que vous avez.
 
 Votre ordinateur cloud redémarre une fois, ce qui arrête les tâches en cours. S'il doit passer sur une machine plus grande, vous vous connectez de nouveau à Claude Code, Codex et Antigravity. Vos fichiers restent.
 
@@ -41,16 +43,18 @@ Votre ordinateur cloud fonctionne jusqu'à ce jour. Les jours restants ne sont p
 
 Supprimer l'app ou vous déconnecter n'annule pas votre formule.
 
-## Si un paiement échoue
+## Si votre solde est insuffisant
 
-La page Plan affiche **Your last payment failed.** (votre dernier paiement a échoué). Votre ordinateur cloud continue de fonctionner, et de nouvelles tentatives sont faites sur la carte pendant deux semaines au maximum.
+Le prix du mois suivant est prélevé automatiquement sur votre solde de SSU, le jour indiqué à côté de **Next payment** (prochain paiement). L'IA et tout ce que vous payez en SSU utilisent le même solde. OpenStep n'envoie pas de rappel : consultez donc la page Plan quelques jours avant. Si votre solde ne suffit pas encore, la ligne **SSU balance** indique combien il vous manque.
 
-- Cliquez sur **Change card**. Une nouvelle carte est débitée immédiatement.
-- Le SSU du mois est ajouté quand le paiement aboutit.
-- Vous ne pouvez pas changer de formule tant que le paiement n'est pas fait.
-- Si vous annulez maintenant, votre formule prend fin immédiatement et le paiement échoué n'est pas débité de nouveau.
+Si votre solde ne couvre pas le prix ce jour-là, rien n'est prélevé. La page Plan affiche **This month is not paid** (ce mois n'est pas payé), la quantité de SSU qui manque et le jour où votre ordinateur cloud s'arrête si vous ne rechargez pas. Vous avez deux semaines.
 
-Si aucun paiement n'aboutit pendant ce délai, votre formule prend fin.
+- Cliquez sur **Top up** et achetez le SSU qui manque. Dès que votre solde couvre le mois, il est payé automatiquement, en général en moins d'une minute.
+- Le SSU du mois est ajouté quand le mois est payé. Votre date de paiement ne change pas.
+- Vous ne pouvez pas changer de formule tant que le mois n'est pas payé.
+- Si vous annulez maintenant, votre formule prend fin immédiatement et plus rien n'est prélevé sur votre solde.
+
+Si votre solde ne couvre pas le mois dans ces deux semaines, votre formule prend fin.
 
 ## Ce que deviennent vos fichiers
 
@@ -58,8 +62,10 @@ Quand une formule prend fin, votre ordinateur cloud ferme et vous ne pouvez plus
 
 Copiez tout ce dont vous avez besoin avant le dernier jour, par exemple en poussant votre code vers GitHub. Après 30 jours, ne comptez pas sur la présence de ces fichiers.
 
-## Carte et factures
+## Voir ce que vous avez payé
 
-Cliquez sur **Card and invoices** pour changer de carte ou voir vos factures. La page qui s'ouvre appartient à Stripe, qui traite les paiements.
+Ouvrez la [page Credits](https://builder.openstep.academy/credits?tab=balance) et regardez sous **Activity**. **Spending** (dépenses) affiche chaque paiement de votre formule sous le nom **Monthly plan**. **In & out** (entrées et sorties) affiche le SSU fourni avec elle sous le nom **Plan SSU**.
+
+Pour ajouter du SSU avant le prochain paiement, cliquez sur **Top up SSU** sur la page Plan.
 
 Suite : [Questions fréquentes](/fr/desktop/questions/).

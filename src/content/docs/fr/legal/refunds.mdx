@@ -1,6 +1,6 @@
 ---
 title: Remboursements et annulation
-description: Ce que vous payez et ce qui vous revient quand vous passez à une formule supérieure ou inférieure, annulez ou quand un paiement échoue, et combien de temps vos fichiers sont conservés.
+description: Ce que vous payez et ce qui vous revient quand vous passez à une formule supérieure ou inférieure, annulez ou quand votre solde est insuffisant, et combien de temps vos fichiers sont conservés.
 sidebar:
   order: 3
 ---
@@ -14,20 +14,22 @@ Cette page fait partie des [Conditions d'utilisation](/fr/legal/terms/). Les ét
 
 « Mois » désigne le mois que vous avez payé. Il commence le jour de votre premier paiement, pas le premier jour du mois civil.
 
+Vous payez une formule avec votre solde de SSU. 100 SSU valent 1 $ US.
+
 ## En bref
 
-| Ce qui se passe | Quand cela commence | Argent | SSU |
+| Ce qui se passe | Quand cela commence | Ce que vous payez | SSU fourni avec la formule |
 | --- | --- | --- | --- |
 | Vous passez à une formule supérieure | Immédiatement | Vous payez la différence pour les jours restants | Vous recevez la différence pour les jours restants |
 | Vous passez à une formule inférieure | À la fin du mois que vous avez payé | Ni débit ni remboursement maintenant, puis le prix inférieur | La quantité inférieure à partir du mois suivant |
 | Vous annulez | À la fin du mois que vous avez payé | Pas de remboursement pour le reste du mois, et plus aucun débit | Ce que vous avez reste à vous |
-| Un paiement échoue | Nous réessayons pendant deux semaines au maximum | Rien n'est prélevé tant qu'un paiement n'aboutit pas | Ajouté quand le paiement aboutit |
+| Votre solde est insuffisant pour le mois suivant | Nous attendons pendant deux semaines au maximum | Rien n'est prélevé tant que votre solde ne couvre pas le mois | Ajouté quand le mois est payé |
 
 ## Passer à une formule supérieure
 
 La nouvelle formule commence immédiatement. Vous payez seulement la différence entre les deux formules pour les jours restants de votre mois. Vous voyez le montant avant de payer. Votre date de paiement reste la même.
 
-Si le paiement n'aboutit pas, vous gardez la formule que vous avez. Vous pouvez encore payer dans les 23 heures : cliquez sur **Finish payment** (terminer le paiement) sur la page Plan, et la nouvelle formule commence quand le paiement aboutit. Passé ce délai, le changement est annulé automatiquement et il ne vous est pas facturé.
+Si votre solde est insuffisant, rien n'est prélevé et vous gardez la formule que vous avez. Rechargez, puis choisissez de nouveau la nouvelle formule.
 
 ## Passer à une formule inférieure
 
@@ -41,14 +43,15 @@ Vous pouvez annuler à tout moment sur la [page Plan](https://builder.openstep.a
 
 Supprimer OpenStep Desktop, vous déconnecter ou ne pas utiliser votre ordinateur cloud n'annule pas votre formule.
 
-## Si un paiement échoue
+## Si votre solde est insuffisant
 
-- Votre ordinateur cloud continue de fonctionner pendant les nouvelles tentatives sur la carte, pendant deux semaines au maximum.
-- Si vous changez de carte, la nouvelle carte est débitée immédiatement.
-- Le SSU de ce mois est ajouté seulement quand le paiement aboutit.
-- Vous ne pouvez pas passer à une formule supérieure ou inférieure tant que le paiement n'aboutit pas.
-- Si vous annulez pendant cette période, votre formule prend fin immédiatement et le paiement échoué n'est pas débité de nouveau.
-- Si aucun paiement n'aboutit, votre formule prend fin.
+- Le jour où votre mois suivant commence, nous prélevons son prix sur votre solde de SSU. Si votre solde ne couvre pas le prix en entier, nous ne prélevons rien.
+- Votre ordinateur cloud continue de fonctionner pendant deux semaines au maximum à partir de ce jour. La page Plan indique la quantité de SSU qui manque et le dernier jour.
+- Dès que votre solde couvre le prix, nous le prélevons automatiquement. Vous n'avez rien à cliquer.
+- Le SSU fourni avec ce mois est ajouté seulement quand le mois est payé. Votre date de paiement reste la même.
+- Vous ne pouvez pas passer à une formule supérieure ou inférieure tant que le mois n'est pas payé.
+- Si vous annulez pendant cette période, votre formule prend fin immédiatement et nous ne prélevons plus rien sur votre solde.
+- Si votre solde ne couvre pas le prix dans ces deux semaines, votre formule prend fin et rien n'est prélevé.
 
 ## Après la fin de votre formule
 
@@ -63,7 +66,7 @@ Supprimer OpenStep Desktop, vous déconnecter ou ne pas utiliser votre ordinateu
 
 Si nous n'avons pas de place pour un ordinateur cloud de plus, la formule affiche **Sold out** (épuisée) et vous ne pouvez pas l'acheter. Rien ne vous est facturé.
 
-Si vous avez payé et que la dernière place a été prise au même moment, votre ordinateur cloud s'ouvre dès qu'il y a de la place. Votre mois commence quand même le jour de votre paiement, et nous n'ajoutons pas les jours d'attente. Si vous ne voulez pas attendre, écrivez-nous : nous remboursons ce paiement et mettons fin à la formule.
+Il peut aussi arriver que vous ayez payé et que la machine n'ait finalement pas de place. Votre ordinateur cloud s'ouvre alors dès qu'il y a de la place. Votre mois commence quand même le jour de votre paiement, et nous n'ajoutons pas les jours d'attente. Si vous ne voulez pas attendre, écrivez-nous : nous remettons sur votre solde le SSU que vous avez payé et mettons fin à la formule.
 
 Si cela arrive quand vous passez à une formule supérieure, vous avez déjà payé le prix supérieur. Votre ordinateur cloud garde sa puissance actuelle jusqu'à ce qu'il y ait de la place, puis il reçoit la puissance de la nouvelle formule.
 
@@ -73,9 +76,10 @@ Si cela arrive quand vous passez à une formule supérieure, vous avez déjà pa
 - Nous ne remboursons pas le SSU en dollars américains ni dans aucune autre monnaie.
 - Sur la page Credits, **Send back to wallet** (renvoyer vers le wallet) déplace du SSU de votre solde vers votre propre wallet. Cela déplace du SSU, pas de l'argent.
 - Le SSU fourni avec une formule ou reçu en cadeau reste dans votre solde et ne peut pas être envoyé vers un wallet.
+- Le SSU fourni avec une formule ou reçu en cadeau peut aussi payer votre formule. Il est dépensé avant le SSU que vous avez acheté.
 
 ## Débits erronés et vos droits légaux
 
-Si vous pensez qu'un débit est erroné, écrivez à <Fact name="contactEmail" /> en indiquant la date et le montant. Si nous vous avons débité par erreur, nous remboursons ce montant sur la carte que vous avez utilisée.
+Si vous pensez qu'un débit est erroné, écrivez à <Fact name="contactEmail" /> en indiquant la date et le montant. Si nous vous avons débité par erreur, nous remettons le SSU sur votre solde.
 
 Si la loi du lieu où vous vivez vous donne le droit d'annuler ou d'obtenir un remboursement, vous conservez ce droit, quoi que dise cette page.
