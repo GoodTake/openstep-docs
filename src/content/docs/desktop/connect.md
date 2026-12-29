@@ -22,8 +22,8 @@ If your account has no cloud computer yet, Desktop says so and shows **Choose a 
 
 1. Click **Choose a plan**. The [Plan page](https://builder.openstep.academy/plan) opens in your browser. You can also open it from the account menu: choose **Plan**.
 2. Click the button under the plan you want. The plans are compared in [What is OpenStep Desktop](/desktop/what-is/#which-plans-include-it).
-3. A window shows what you pay today and your balance, both in SSU. 100 SSU is US$1. If your balance is enough, click **Pay**.
-4. If your balance is too low, the button says **Top up** instead. Click it. The Credits page opens with the amount filled in. Choose **Stripe** to pay by card, or **Wallet SSU** if you already have SSU in your wallet. When the SSU has arrived, click **Back to your plan** at the top of the page, and then **Pay**.
+3. A window shows what you pay today and how much you have of the **SSU you bought**. 100 SSU is US$1. If you have enough, click **Pay**. SSU you got as a gift, or with an earlier plan, cannot pay for a plan.
+4. If you do not have enough, the button says **Top up** instead. Click it. The Credits page opens with the amount filled in. Choose **Stripe** to pay by card, or **Wallet SSU** if you already have SSU in your wallet. When the SSU has arrived, click **Back to your plan** at the top of the page, and then **Pay**.
 5. The **Cloud computer** line on the Plan page says **Setting up. This usually takes a few minutes.**
 
 ## Connect

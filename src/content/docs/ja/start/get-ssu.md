@@ -40,6 +40,7 @@ SSU をすでに自分で送った場合は、**Already sent? Paste transaction 
 - USDC で購入するには、Base 上のウォレットに USDC と、ガス用の少量の ETH（Base 上）が必要です。どちらかが足りないと、ページに **Your wallet does not have enough USDC.** または **Your wallet needs more ETH on Base for gas.** と表示されます。
 - **Card details stay with Stripe.** カード情報は OpenStep ではなく、Stripe Checkout のページで入力します。
 - 構築や App の呼び出しが実行されている間、SSU の一部は **Held for running work** になります。各課金は [Balance](/ja/account/balance/) ページの **Activity** に表示されます。
-- 使っていない SSU は、[Balance](/ja/account/balance/) ページからウォレットに返金できます。
+- 購入してまだ使っていない SSU は、[Balance](/ja/account/balance/) ページからウォレットに返金できます。
+- 購入した SSU に期限はありません。月額プランにも毎月 SSU が付いてきますが、その残りは支払い済みの月の終わりに失効します。[SSU とは](/ja/account/what-is-ssu/) を参照してください。
 
 次へ：[最初の agent を作る](/ja/start/create-agent/)。

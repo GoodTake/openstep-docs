@@ -21,7 +21,7 @@ Cliquez sur **Balance** en bas du rail gauche pour ouvrir la page Balance. Le bo
 
 ## Remboursement
 
-**Refund** renvoie vers votre wallet connecté le SSU que vous n'avez pas dépensé.
+**Refund** renvoie vers votre wallet connecté le SSU que vous avez acheté et pas encore dépensé. Le SSU fourni avec une formule ou reçu en cadeau ne peut pas être envoyé vers un wallet.
 
 1. Saisissez un montant sous **REFUND AMOUNT**, ou cliquez sur **Max**. La page indique combien est **Available**.
 2. Cliquez sur **Request refund**.
@@ -35,6 +35,7 @@ Vos remboursements sont listés sous le bouton. Tant que vous n'en avez pas dema
 - Les débits pour la construction et pour les fonctions de plateforme que vos apps utilisent.
 - **Live runtime**, avec le nom de l'agent et le jour, pour l'exécution d'une app en ligne.
 - Des lignes **Top up**, **Course grant** et **Refund**.
+- Si vous avez une formule mensuelle : **Plan SSU** pour le SSU fourni avec elle, et **Plan SSU ended** pour ce qui restait à la fin du mois que vous avez payé.
 
 Cliquez sur **Load more** pour voir des lignes plus anciennes.
 

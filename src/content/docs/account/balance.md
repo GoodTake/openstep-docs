@@ -21,7 +21,7 @@ Click **Balance** at the bottom of the left rail to open the Balance page. The *
 
 ## Refund
 
-**Refund** sends SSU you have not spent back to your connected wallet.
+**Refund** sends SSU you bought and have not spent back to your connected wallet. SSU that came with a plan or as a gift cannot be sent to a wallet.
 
 1. Enter an amount under **REFUND AMOUNT**, or click **Max**. The page shows how much is **Available**.
 2. Click **Request refund**.
@@ -35,6 +35,7 @@ Your refunds are listed under the button. Until you ask for one it says **No ref
 - Charges for building and for the platform features your apps use.
 - **Live runtime**, with the agent's name and the day, for running an app live.
 - **Top up**, **Course grant** and **Refund** rows.
+- If you have a monthly plan: **Plan SSU** for the SSU that came with it, and **Plan SSU ended** for what was left when your paid month ended.
 
 Click **Load more** to see older rows.
 

@@ -22,8 +22,8 @@ sidebar:
 
 1. 點選 **Choose a plan**。瀏覽器會開啟 [Plan 頁面](https://builder.openstep.academy/plan)。你也可以在帳號選單選擇 **Plan** 開啟它。
 2. 點選你要的方案下方的按鈕。各方案的比較在 [OpenStep Desktop 是什麼](/zh-tw/desktop/what-is/#哪些方案包含它)。
-3. 畫面會顯示今天要付多少和你的餘額，兩者都以 SSU 計算。100 SSU 等於 US$1。如果餘額足夠，點選 **Pay**。
-4. 如果餘額不夠，按鈕會改成 **Top up**（儲值）。點選它，Credits 頁面會開啟，並已填好數量。選擇 **Stripe** 用信用卡付款；如果你的錢包裡已經有 SSU，也可以選擇 **Wallet SSU**。SSU 到帳後，點選頁面上方的 **Back to your plan**，再點選 **Pay**。
+3. 畫面會顯示今天要付多少，以及你購買的 SSU（**SSU you bought**）還有多少。100 SSU 等於 US$1。如果足夠，點選 **Pay**。贈送的 SSU，或之前的方案附送的 SSU，不能用來付方案的費用。
+4. 如果不夠，按鈕會改成 **Top up**（儲值）。點選它，Credits 頁面會開啟，並已填好數量。選擇 **Stripe** 用信用卡付款；如果你的錢包裡已經有 SSU，也可以選擇 **Wallet SSU**。SSU 到帳後，點選頁面上方的 **Back to your plan**，再點選 **Pay**。
 5. Plan 頁面的 **Cloud computer** 那一行會顯示 **Setting up. This usually takes a few minutes.**，表示正在準備，通常需要幾分鐘。
 
 ## 連線

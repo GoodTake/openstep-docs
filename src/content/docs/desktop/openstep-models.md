@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-The **OpenStep** entry in Desktop gives you open models such as DeepSeek, GLM and Kimi. You need no account with another vendor. Each request is paid from your SSU balance, by how much text the model reads and writes.
+The **OpenStep** entry in Desktop gives you two families of open models, DeepSeek and GLM. You need no account with another vendor. Each request is paid from your SSU balance, by how much text the model reads and writes.
 
 100 SSU is US$1.
 
@@ -48,7 +48,7 @@ There is more about buying SSU in [Get SSU](/start/get-ssu/).
 ## Good to know
 
 - The SSU that comes with your plan can be used here. It is spent before the SSU you bought.
-- SSU you have not used stays in your balance, also after your plan ends.
+- What is left of the SSU that came with your plan ends when your paid month ends, also if the plan renews. The SSU you bought does not expire, and it stays after your plan ends.
 - These models work only on a cloud computer, so you need a paid plan to use them in Desktop.
 - Claude Code, Codex and Antigravity with your own account never use your SSU. See [Use your own AI tools](/desktop/own-tools/).
 

@@ -26,13 +26,13 @@ const POWER = {
   },
 };
 
-// Prices and "Ultra" are decided. The other names and the monthly SSU are proposals.
+// Prices, monthly SSU and "Ultra" are decided. The other names are proposals.
 // Keep them the same as the platform's plan list (`/admin/vip`), which is what customers buy.
 export const plans = [
   { name: 'Pay as you go', usd: 0, ssu: 0, power: null },
-  { name: 'Starter', usd: 30, ssu: 1500, power: POWER.standard },
-  { name: 'Pro', usd: 125, ssu: 6000, power: POWER.more },
-  { name: 'Ultra', usd: 299, ssu: 10000, power: POWER.maximum },
+  { name: 'Starter', usd: 30, ssu: 3000, power: POWER.standard },
+  { name: 'Pro', usd: 125, ssu: 15000, power: POWER.more },
+  { name: 'Ultra', usd: 299, ssu: 45000, power: POWER.maximum },
 ];
 
 // `value: null` shows the label as a marked gap on the page. Fill in `value` to close the gap in every language;

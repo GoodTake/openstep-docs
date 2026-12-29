@@ -21,7 +21,7 @@ sidebar:
 
 ## 환불(Refund)
 
-**Refund**는 쓰지 않은 SSU를 연결된 지갑으로 돌려보냅니다.
+**Refund**는 구매하고 아직 쓰지 않은 SSU를 연결된 지갑으로 돌려보냅니다. 플랜에 포함되었거나 선물로 받은 SSU는 지갑으로 보낼 수 없습니다.
 
 1. **REFUND AMOUNT** 아래에 수량을 입력하거나 **Max**를 클릭합니다. 페이지에 **Available**이 얼마인지 표시됩니다.
 2. **Request refund**를 클릭합니다.
@@ -35,6 +35,7 @@ sidebar:
 - 빌드와 앱이 쓰는 플랫폼 기능에 대한 차감.
 - 앱의 라이브 운영에 대한 **Live runtime** 항목으로, Agent 이름과 날짜가 함께 표시됩니다.
 - **Top up**, **Course grant**, **Refund** 항목.
+- 월간 플랜이 있는 경우: **Plan SSU**는 플랜에 포함된 SSU이고, **Plan SSU ended**는 결제한 달이 끝날 때 남아 있던 SSU입니다.
 
 더 오래된 항목을 보려면 **Load more**를 클릭합니다.
 

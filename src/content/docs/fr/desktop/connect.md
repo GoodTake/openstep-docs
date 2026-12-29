@@ -22,8 +22,8 @@ Si votre compte n'a pas encore d'ordinateur cloud, Desktop l'indique et affiche 
 
 1. Cliquez sur **Choose a plan**. La [page Plan](https://builder.openstep.academy/plan) s'ouvre dans votre navigateur. Vous pouvez aussi l'ouvrir depuis le menu du compte : choisissez **Plan**.
 2. Cliquez sur le bouton situé sous la formule que vous voulez. Les formules sont comparées dans [Qu'est-ce qu'OpenStep Desktop](/fr/desktop/what-is/#quelles-formules-lincluent).
-3. Une fenêtre affiche ce que vous payez aujourd'hui et votre solde, tous deux en SSU. 100 SSU valent 1 $ US. Si votre solde suffit, cliquez sur **Pay**.
-4. Si votre solde est insuffisant, le bouton affiche **Top up** (recharger). Cliquez dessus. La page Credits s'ouvre avec le montant déjà saisi. Choisissez **Stripe** pour payer par carte, ou **Wallet SSU** si vous avez déjà du SSU dans votre wallet. Quand le SSU est arrivé, cliquez sur **Back to your plan** (retour à votre formule) en haut de la page, puis sur **Pay**.
+3. Une fenêtre affiche ce que vous payez aujourd'hui et ce qu'il vous reste du SSU que vous avez acheté (**SSU you bought**). 100 SSU valent 1 $ US. Si cela suffit, cliquez sur **Pay**. Le SSU reçu en cadeau, ou avec une formule précédente, ne peut pas payer une formule.
+4. Si cela ne suffit pas, le bouton affiche **Top up** (recharger). Cliquez dessus. La page Credits s'ouvre avec le montant déjà saisi. Choisissez **Stripe** pour payer par carte, ou **Wallet SSU** si vous avez déjà du SSU dans votre wallet. Quand le SSU est arrivé, cliquez sur **Back to your plan** (retour à votre formule) en haut de la page, puis sur **Pay**.
 5. Sur la page Plan, la ligne **Cloud computer** affiche **Setting up. This usually takes a few minutes.** (préparation en cours, cela prend en général quelques minutes).
 
 ## Établir la connexion

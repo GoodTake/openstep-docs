@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-L'entrée **OpenStep** de Desktop vous donne des modèles ouverts comme DeepSeek, GLM et Kimi. Vous n'avez besoin d'aucun compte chez un autre fournisseur. Chaque requête est payée avec votre solde de SSU, selon la quantité de texte que le modèle lit et écrit.
+L'entrée **OpenStep** de Desktop vous donne deux familles de modèles ouverts, DeepSeek et GLM. Vous n'avez besoin d'aucun compte chez un autre fournisseur. Chaque requête est payée avec votre solde de SSU, selon la quantité de texte que le modèle lit et écrit.
 
 100 SSU valent 1 $ US.
 
@@ -48,7 +48,7 @@ Vous en saurez plus sur l'achat de SSU dans [Obtenir du SSU](/fr/start/get-ssu/)
 ## À savoir
 
 - Le SSU fourni avec votre formule peut être utilisé ici. Il est dépensé avant le SSU que vous avez acheté.
-- Le SSU que vous n'avez pas utilisé reste dans votre solde, même après la fin de votre formule.
+- Ce qui reste du SSU fourni avec votre formule expire à la fin du mois que vous avez payé, même si la formule se renouvelle. Le SSU que vous avez acheté n'expire pas et reste après la fin de votre formule.
 - Ces modèles fonctionnent uniquement sur un ordinateur cloud : il vous faut donc une formule payante pour les utiliser dans Desktop.
 - Claude Code, Codex et Antigravity avec votre propre compte n'utilisent jamais votre SSU. Voir [Utiliser vos propres outils IA](/fr/desktop/own-tools/).
 

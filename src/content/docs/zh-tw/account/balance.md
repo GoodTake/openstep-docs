@@ -21,7 +21,7 @@ sidebar:
 
 ## 退款
 
-**Refund** 會把你尚未花掉的 SSU 退回你連接的錢包。
+**Refund** 會把你購買而尚未花掉的 SSU 退回你連接的錢包。方案附送或贈送的 SSU 不能轉到錢包。
 
 1. 在 **REFUND AMOUNT** 底下輸入數量，或點選 **Max**。頁面會顯示有多少是 **Available**。
 2. 點選 **Request refund**。
@@ -35,6 +35,7 @@ sidebar:
 - 建造以及你的 App 所使用的平台功能的扣款。
 - **Live runtime**，附上 Agent 的名稱和日期，代表 App 上線運作的費用。
 - **Top up**、**Course grant** 和 **Refund** 列。
+- 如果你有月費方案：**Plan SSU** 是方案附送的 SSU，**Plan SSU ended** 是你已付款的那個月結束時沒用完的 SSU。
 
 點選 **Load more** 可以看到較舊的資料列。
 

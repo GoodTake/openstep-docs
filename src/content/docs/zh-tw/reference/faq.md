@@ -27,7 +27,7 @@ Agent 保存你的對話、它的計畫與它的建造內容。它會建出一�
 不行。App 內付款只用 SSU。見 [SSU 是什麼](/zh-tw/account/what-is-ssu/)。
 
 **我的 SSU 去哪了？**  
-點選左側欄的 **Balance**。**Activity** 列出每一筆扣款：建造、你的 App 所使用的平台功能，以及讓 App 上線運作。見 [查看餘額](/zh-tw/account/balance/)。
+點選左側欄的 **Balance**。**Activity** 列出每一筆扣款：建造、你的 App 所使用的平台功能，以及讓 App 上線運作。如果你有月費方案，**Plan SSU ended** 是你已付款的那個月結束時，方案附送而沒用完的 SSU。見 [查看餘額](/zh-tw/account/balance/)。
 
 **我可以在自己的電腦上處理 Agent 嗎？**  
 可以，使用 OpenStep CLI。見 [CLI 能做什麼](/zh-tw/cli/what-it-does/)。

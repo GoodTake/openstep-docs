@@ -13,7 +13,7 @@ A site can be more than pages and a form. The platform offers a set of features 
 
 ## AI features
 
-Your site can ask an AI to write or work something out while a visitor uses it. The coffee shop could suggest a drink from a few answers, or draft a reply to a message. Each call costs a little SSU, after a free monthly allowance.
+Your site can ask an AI to write or work something out while a visitor uses it. The coffee shop could suggest a drink from a few answers, or draft a reply to a message. What it costs in SSU depends on how much text the AI reads and writes, after a free monthly allowance.
 
 ## Email
 

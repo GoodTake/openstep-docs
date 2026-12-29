@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-Desktop 裡的 **OpenStep** 項目提供 DeepSeek、GLM、Kimi 等開放模型。你不需要其他廠商的帳號。每次請求都從你的 SSU 餘額扣款，依模型讀取和寫出的文字量計算。
+Desktop 裡的 **OpenStep** 項目提供 DeepSeek 和 GLM 兩個系列的開放模型。你不需要其他廠商的帳號。每次請求都從你的 SSU 餘額扣款，依模型讀取和寫出的文字量計算。
 
 100 SSU 等於 US$1。
 
@@ -48,7 +48,7 @@ Desktop 裡的 **OpenStep** 項目提供 DeepSeek、GLM、Kimi 等開放模型�
 ## 注意事項
 
 - 方案附送的 SSU 可以用在這裡，而且會比你購買的 SSU 先花掉。
-- 沒用完的 SSU 會留在餘額裡，方案結束後也一樣。
+- 方案附送的 SSU 如果沒用完，會在你已付款的那個月結束時失效，方案續期也一樣。你購買的 SSU 不會過期，方案結束後也會保留。
 - 這些模型只能在雲端電腦上使用，所以在 Desktop 裡使用它們需要付費方案。
 - 用你自己帳號的 Claude Code、Codex 和 Antigravity 永遠不會用到你的 SSU。見 [使用你自己的 AI 工具](/zh-tw/desktop/own-tools/)。
 
