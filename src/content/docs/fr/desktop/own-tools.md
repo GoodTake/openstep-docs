@@ -1,41 +1,48 @@
 ---
 title: Utiliser vos propres outils IA
-description: Connectez-vous vous-même à Claude Code, Codex ou Antigravity, dans le terminal de votre ordinateur cloud.
+description: Connectez-vous vous-même à Codex, Claude Code ou Antigravity, avec votre propre compte, dans OpenStep Desktop.
 sidebar:
   order: 4
 ---
 
-Claude Code, Codex et Antigravity sont déjà installés sur votre ordinateur cloud. Vous vous connectez vous-même à chacun d'eux, avec votre propre compte, dans le terminal d'OpenStep Desktop. Vous le faites une fois par outil.
+Codex, Claude Code et Antigravity sont déjà installés pour vous. Vous vous connectez vous-même à chacun d'eux, avec votre propre compte. Vous le faites une fois par outil.
+
+La première fois que vous ouvrez OpenStep Desktop, il vous demande quel compte vous avez : ChatGPT, Claude ou Google. Choisissez-en un, et l'outil s'ouvre à côté des étapes. Un seul suffit pour commencer.
+
+Pour passer cette étape, cliquez sur **Plus tard**. Pour y revenir, ouvrez les paramètres, puis **Compte**, et cherchez **Comptes IA**.
 
 ## Codex
 
-1. Ouvrez une conversation et cliquez sur **Toggle terminal drawer** en haut à droite. Un terminal s'ouvre en bas.
-2. Tapez `codex` et appuyez sur Entrée.
-3. Choisissez **Sign in with Device Code** (connexion avec un code d'appareil). L'autre choix, **Sign in with ChatGPT**, doit joindre un navigateur sur le même ordinateur, et votre navigateur est sur votre Mac.
-4. Ouvrez dans votre navigateur le lien affiché, connectez-vous et saisissez le code.
-5. Retournez au chat et choisissez un modèle Codex en bas de la zone de chat.
+1. À côté de **Compte ChatGPT**, cliquez sur **Ouvrir Codex**.
+2. Appuyez sur Entrée jusqu'à voir un lien.
+3. Cliquez sur le lien et connectez-vous dans votre navigateur.
+4. Retournez dans OpenStep Desktop. Quand il indique que Codex est prêt, cliquez sur **Commencer à discuter**.
 
-![Le terminal en bas d'OpenStep Desktop, où Codex demande comment vous voulez vous connecter.](/images/desktop/own-tools-1.webp)
+![OpenStep Desktop avec les étapes à gauche et, à droite, Codex qui affiche son lien de connexion.](/images/desktop/own-tools-1.webp)
 
-ChatGPT peut vous demander d'activer d'abord la connexion par code d'appareil dans ses réglages de sécurité. Voir [le guide de connexion d'OpenAI](https://learn.chatgpt.com/docs/auth).
+Si vous êtes connecté mais que la page ne s'ouvre pas dans votre navigateur, cliquez sur **Connecté, mais la page ne s’ouvre pas ?**. Copiez l'adresse complète de cette page, qui commence par `localhost` ou `127.0.0.1`, collez-la à cet endroit et cliquez sur **Envoyer**.
+
+Voir [le guide de connexion d'OpenAI](https://learn.chatgpt.com/docs/auth).
 
 ## Claude Code
 
-1. Cliquez sur **Run in terminal** en haut à droite d'une conversation, puis sur **Run Claude Code in terminal**.
-2. Choisissez un style de texte, puis suivez les étapes de connexion.
-3. Copiez le lien de connexion affiché, ou appuyez sur `c` pour le copier, et ouvrez-le dans votre navigateur.
-4. Si le navigateur affiche un code, copiez-le et collez-le dans le terminal.
-5. Restez dans le terminal, ou cliquez sur **Back to chat** et choisissez un modèle Claude en bas de la zone de chat.
+1. À côté de **Compte Claude**, cliquez sur **Ouvrir Claude Code**.
+2. Appuyez sur Entrée jusqu'à voir un lien.
+3. Cliquez sur le lien et connectez-vous dans votre navigateur.
+4. Si la page web vous donne un code, copiez-le et collez-le dans Claude Code.
+5. Quand OpenStep Desktop indique que Claude Code est prêt, cliquez sur **Commencer à discuter**.
 
 Voir [le guide de connexion d'Anthropic](https://code.claude.com/docs/en/authentication).
 
 ## Antigravity
 
-Antigravity fonctionne uniquement dans le terminal, pas dans le chat.
+Antigravity s'ouvre dans sa propre fenêtre. Il n'a pas de page de discussion.
 
-1. Cliquez sur **Run in terminal** en haut à droite d'une conversation, puis sur **Run Antigravity in terminal**.
-2. Choisissez comment vous connecter et ouvrez dans votre navigateur le lien affiché.
-3. Copiez le code depuis le navigateur et collez-le dans le terminal.
+1. À côté de **Compte Google**, cliquez sur **Ouvrir Antigravity**.
+2. Appuyez sur Entrée jusqu'à voir un lien.
+3. Cliquez sur le lien et connectez-vous dans votre navigateur.
+4. Si la page web vous donne un code, copiez-le et collez-le dans Antigravity.
+5. Cliquez sur **C’est fait, commencer**.
 
 Voir [le guide de connexion de Google](https://antigravity.google/docs/install).
 
@@ -43,15 +50,15 @@ Voir [le guide de connexion de Google](https://antigravity.google/docs/install).
 
 - OpenStep installe les trois outils tels que leurs fournisseurs les publient, et les ouvre quand vous cliquez.
 - OpenStep ne se connecte pas à votre place et ne vous demande jamais votre mot de passe pour ces outils.
-- OpenStep ne lit pas et ne copie pas les fichiers où les outils conservent vos informations de connexion. Les sauvegardes de votre ordinateur cloud ne contiennent pas ces fichiers.
+- OpenStep ne lit pas et ne copie pas les fichiers où les outils conservent vos informations de connexion. Ses sauvegardes ne contiennent pas ces fichiers. Une adresse que vous collez pour terminer la connexion à Codex est envoyée à Codex seulement, et n'est pas conservée.
 - Avant qu'un message que vous tapez dans le chat soit transmis à un outil, OpenStep compare son texte aux [règles d'utilisation](/fr/legal/terms/#ce-que-vous-navez-pas-le-droit-de-faire) et ne le conserve pas. Ce que vous tapez dans le terminal n'est pas vérifié.
 - Vous payez au fournisseur votre utilisation de son outil. Elle n'utilise pas votre SSU.
 - Les conditions du fournisseur s'appliquent à votre compte, et c'est à vous de les respecter.
 
 ## À savoir
 
-- Vous devrez peut-être vous connecter de nouveau si votre ordinateur cloud change de machine, par exemple après le passage à une formule supérieure. Vos fichiers le suivent.
+- Vous devrez peut-être vous connecter de nouveau si OpenStep vous déplace vers une autre machine, par exemple après le passage à une formule supérieure. Vos fichiers vous suivent.
 - Si l'écran d'un outil est différent de ces étapes, suivez l'outil. Son fournisseur peut le modifier à tout moment.
-- Si le chat affiche **Enable a provider in Settings to send a message** (activez un fournisseur dans Settings pour envoyer un message), aucun outil n'est encore prêt. Connectez-vous d'abord à l'un d'eux, ou cliquez sur **Open provider settings** pour voir leur état.
+- Si une nouvelle conversation affiche **Plus qu’une étape**, aucun outil n'est encore prêt. Cliquez sur **Continuer la configuration** pour vous connecter à l'un d'eux.
 
 Suite : [Payer à l'usage avec les modèles d'OpenStep](/fr/desktop/openstep-models/).
