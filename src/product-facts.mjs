@@ -38,8 +38,9 @@ export const plans = [
 // `value: null` shows the label as a marked gap on the page. Fill in `value` to close the gap in every language;
 // use an object such as { en: '…', 'zh-TW': '…' } for a value that has to be translated.
 export const facts = {
+  // The plan page, not one installer: its Download Desktop button always gives the newest package.
   downloadUrl: {
-    value: null,
+    value: 'https://builder.openstep.academy/plan',
     label: {
       en: 'download address',
       'zh-TW': '下載網址',

@@ -19,4 +19,4 @@ const fact: { value: string | Record<string, string> | null; label: Record<strin
 const value = typeof fact.value === 'object' && fact.value !== null ? (fact.value[lang] ?? fact.value.en) : fact.value;
 ---
 
-{value ? <Fragment>{value}</Fragment> : <mark class="fact-gap">[{TO_CONFIRM[lang] + fact.label[lang]}]</mark>}
+{value?.startsWith('https://') ? <a href={value}>{value.replace('https://', '')}</a> : value ? <Fragment>{value}</Fragment> : <mark class="fact-gap">[{TO_CONFIRM[lang] + fact.label[lang]}]</mark>}
