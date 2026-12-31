@@ -45,7 +45,7 @@ Next, choose what does the work: [your own AI tools](/desktop/own-tools/) or [Op
 - SSU you got as a gift, or with an earlier plan, cannot pay for a plan.
 - You can buy 100 to 10,000 SSU at a time. If you need more for a plan, the window says how many top-ups it takes.
 - You enter your card on Stripe's page. OpenStep never receives your full card number.
-- If a plan says **Sold out**, there is no free place for a new cloud computer on that plan right now. You are not charged.
+- If a plan says **Sold out**, we are not selling it right now. You are not charged.
 - If you paid and the page says **Waiting for a machine, opens by itself**, your cloud computer opens as soon as there is room. There is nothing you need to do.
 - If the page says **We are looking at it by hand**, click **Contact us** next to it if you want to ask about it.
 - If **Requesting device** is not your Mac, or you did not just click **Sign in with OpenStep**, close the page without approving.

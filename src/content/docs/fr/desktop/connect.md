@@ -45,7 +45,7 @@ Choisissez ensuite ce qui fait le travail : [vos propres outils IA](/fr/desktop/
 - Le SSU reçu en cadeau, ou avec une formule précédente, ne peut pas payer une formule.
 - Vous pouvez acheter de 100 à 10 000 SSU à la fois. S'il vous en faut plus pour une formule, la fenêtre indique en combien de fois recharger.
 - Vous saisissez votre carte sur la page de Stripe. OpenStep ne reçoit jamais votre numéro de carte complet.
-- Si une formule affiche **Sold out** (épuisée), il n'y a pas de place libre en ce moment pour un nouvel ordinateur cloud avec cette formule. Rien ne vous est facturé.
+- Si une formule affiche **Sold out** (épuisée), nous ne la vendons pas en ce moment. Rien ne vous est facturé.
 - Si vous avez payé et que la page affiche **Waiting for a machine, opens by itself** (en attente d'une machine, ouverture automatique), votre ordinateur cloud s'ouvre dès qu'il y a de la place. Vous n'avez rien à faire.
 - Si la page affiche **We are looking at it by hand** (nous l'examinons manuellement), cliquez sur **Contact us** à côté si vous voulez poser une question à ce sujet.
 - Si **Requesting device** n'est pas votre Mac, ou si vous ne venez pas de cliquer sur **Sign in with OpenStep**, fermez la page sans approuver.

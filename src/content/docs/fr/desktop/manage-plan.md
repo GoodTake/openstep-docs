@@ -82,11 +82,11 @@ Si le SSU que vous avez acheté ne couvre pas le mois dans ces deux semaines, vo
 
 ## Changer de mode de paiement
 
-Vous ne pouvez pas passer de la carte au SSU, ou l'inverse, en cours de formule. Annulez la formule et, quand elle a pris fin, achetez-en de nouveau une avec l'autre mode. Vos fichiers sont conservés pendant au moins 30 jours, mais pas votre place. Si la machine où se trouvent vos fichiers est alors pleine, la formule affiche **Sold out** (épuisée) et vous ne pouvez pas l'acheter tant qu'il n'y a pas de place.
+Vous ne pouvez pas passer de la carte au SSU, ou l'inverse, en cours de formule. Annulez la formule et, quand elle a pris fin, achetez-en de nouveau une avec l'autre mode. Vos fichiers sont conservés pendant au moins 30 jours, mais pas votre place. Si la machine où se trouvent vos fichiers est alors pleine, votre ordinateur cloud s'ouvre dès qu'il y a de la place.
 
 ## Ce que deviennent vos fichiers
 
-Quand une formule prend fin, votre ordinateur cloud ferme et vous ne pouvez plus l'ouvrir. Vos fichiers sont conservés pendant au moins 30 jours. Choisissez de nouveau une formule et vous continuez avec les mêmes fichiers. Si la machine où se trouvent vos fichiers est alors pleine, la formule affiche **Sold out** (épuisée) et vous ne pouvez pas l'acheter tant qu'il n'y a pas de place.
+Quand une formule prend fin, votre ordinateur cloud ferme et vous ne pouvez plus l'ouvrir. Vos fichiers sont conservés pendant au moins 30 jours. Choisissez de nouveau une formule et vous continuez avec les mêmes fichiers. Si la machine où se trouvent vos fichiers est alors pleine, votre ordinateur cloud s'ouvre dès qu'il y a de la place.
 
 Copiez tout ce dont vous avez besoin avant le dernier jour, par exemple en poussant votre code vers GitHub. Après 30 jours, ne comptez pas sur la présence de ces fichiers.
 

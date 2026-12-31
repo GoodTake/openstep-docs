@@ -34,7 +34,7 @@ Pour ajouter du SSU, cliquez sur **Buy SSU**. Voir [Obtenir du SSU](/fr/start/ge
 
 ## Les formules
 
-Les formules mensuelles sont côte à côte, chacune avec son prix et ce que vous obtenez. Pour en acheter une, cliquez sur **Get** suivi du nom de la formule. Si vous avez déjà une formule, cliquez sur **Upgrade** ou **Change** à côté d'une autre. **Sold out** (épuisée) signifie qu'il n'y a pas de place en ce moment pour un nouvel ordinateur cloud avec cette formule. Voir [Choisir une formule et se connecter](/fr/desktop/connect/).
+Les formules mensuelles sont côte à côte, chacune avec son prix et ce que vous obtenez. Pour en acheter une, cliquez sur **Get** suivi du nom de la formule. Si vous avez déjà une formule, cliquez sur **Upgrade** ou **Change** à côté d'une autre. **Sold out** (épuisée) signifie que nous ne vendons pas cette formule en ce moment. Voir [Choisir une formule et se connecter](/fr/desktop/connect/).
 
 ## Activité
 

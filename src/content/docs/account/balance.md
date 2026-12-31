@@ -34,7 +34,7 @@ To add SSU, click **Buy SSU**. See [Get SSU](/start/get-ssu/).
 
 ## The plans
 
-The monthly plans stand side by side, each with its price and what you get. Click **Get** and the plan's name to buy one. If you have a plan already, click **Upgrade** or **Change** next to another one. **Sold out** means there is no room for a new cloud computer on that plan right now. See [Choose a plan and connect](/desktop/connect/).
+The monthly plans stand side by side, each with its price and what you get. Click **Get** and the plan's name to buy one. If you have a plan already, click **Upgrade** or **Change** next to another one. **Sold out** means we are not selling that plan right now. See [Choose a plan and connect](/desktop/connect/).
 
 ## Activity
 
