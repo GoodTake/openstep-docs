@@ -79,7 +79,7 @@ Le reste de l'App, comme ses pages et ses fichiers, est servi tel quel. Une App 
 ## À savoir
 
 - Ce sont de vraies données. Une exécution locale utilise les mêmes données de développement que l'aperçu de l'App sur la page de travail. Le SQL que vous exécutez modifie ces données. Ce n'est pas une copie jetable. Voir [Données du site](/fr/build/data/).
-- Cela coûte du SSU. Les capacités de la plateforme comme l'IA, l'e-mail et les appels on-chain sont facturées comme d'habitude, même quand l'App tourne sur votre ordinateur. Voir [Vérifier votre solde](/fr/account/balance/).
+- Cela coûte du SSU. Les capacités de la plateforme comme l'IA, l'e-mail et les appels on-chain sont facturées comme d'habitude, même quand l'App tourne sur votre ordinateur. Voir [La page Billing](/fr/account/balance/).
 - Votre serveur vous voit comme le visiteur. Chaque requête `/api` porte, dans l'en-tête `x-steps-user-address`, le wallet avec lequel vous vous êtes connecté à la CLI. Connectez le même wallet dans le navigateur.
 - L'adresse affichée par la CLI répond par une erreur 403, sans avertissement, à toute requête venant d'un autre site, dont l'en-tête `Origin` n'est pas cette adresse, et à cette adresse sous un autre nom, comme `localhost` au lieu de `127.0.0.1`. Cela empêche d'autres pages d'utiliser vos identifiants locaux.
 - Ne mettez pas de secrets dans le code source. La CLI donne à chaque exécution ses propres identifiants et les valeurs d'environnement de cette App. Pour définir une valeur, voir [Apps, données et contrats](/fr/cli/apps-data-contracts/) et [Valeurs d'environnement](/fr/build/environment-values/).

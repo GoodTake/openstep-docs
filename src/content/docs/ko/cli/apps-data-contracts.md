@@ -172,6 +172,6 @@ openstep capabilities enable contract --app admin
 
 - CLI는 컨트랙트를 대신 컴파일하지 않습니다. 내가 준 JSON 파일을 읽습니다.
 - 비밀 값과 토큰은 소스 파일에 넣지 않습니다. 환경 값을 사용하세요.
-- SSU를 쓰는 모든 일은 잔액에 나타납니다. [잔액 확인](/ko/account/balance/)을 참고하세요.
+- SSU를 쓰는 모든 일은 잔액에 나타납니다. [Billing 페이지](/ko/account/balance/)을 참고하세요.
 
 다음: [기존 코드 가져오기](/ko/cli/bring-your-code/).

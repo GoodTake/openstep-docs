@@ -1,45 +1,57 @@
 ---
-title: 잔액 확인
-description: SSU가 얼마나 있는지, 진행 중인 작업에 묶인 금액과 차감 내역을 확인하고 Balance 페이지에서 충전하거나 환불받습니다.
+title: Billing 페이지
+description: 플랜, 쓸 수 있는 SSU, SSU의 변동을 확인하고, SSU를 구매하거나 카드를 바꾸거나 취소하는 곳을 찾습니다.
 sidebar:
   order: 2
 ---
 
-왼쪽 레일 맨 아래의 **Balance**를 클릭하면 Balance 페이지가 열립니다. **Home**의 **+ Top up** 버튼도 같은 페이지를 엽니다.
+돈에 관한 모든 것은 [Billing](https://builder.openstep.academy/plan) 한 페이지에 있습니다. 왼쪽 레일 맨 아래의 계정 메뉴를 열고 **Billing**을 선택하거나, 그 위에 표시된 SSU를 클릭합니다.
 
-![Balance 페이지: Available, Held for running work, Balance 타일, 왼쪽의 Top up과 Refund, 오른쪽의 Activity 목록.](/images/account/balance-1.webp)
+페이지는 위에서 아래로 다섯 부분으로 되어 있습니다.
 
-## 세 개의 타일
+## 내 플랜
 
-- **Available**: 지금 쓸 수 있는 SSU.
-- **Held for running work**: 빌드나 앱 호출이 진행되는 동안 따로 묶어 둔 SSU.
-- **Balance**: 내 계정이 플랫폼에 보유한 SSU.
+플랜이 있으면 다음 결제의 날짜와 금액이 표시됩니다. 카드로 결제하면 미국 달러로, 구매한 SSU로 결제하면 SSU로 표시됩니다.
 
-## 충전(Top up)
+- 카드: **Card and invoices**를 클릭하면 결제를 처리하는 회사의 페이지가 열립니다. 그곳에서 카드를 바꾸고 청구서를 볼 수 있습니다.
+- 구매한 SSU: 다음 결제에 충분한지, 부족하면 얼마를 충전해야 하는지 표시됩니다.
 
-**Top up**은 지갑에 이미 있는 SSU를 플랫폼 잔액으로 옮깁니다. 페이지에 내 **Wallet balance**가 표시됩니다. 절차는 [SSU 받기](/ko/start/get-ssu/)에 있으며, SSU를 늘리는 다른 방법인 구매와 코스 코드 사용도 함께 나옵니다.
+결제 실패처럼 해야 할 일이 있으면 여기에 먼저 표시됩니다. [플랜 변경 또는 취소](/ko/desktop/manage-plan/)를 참고하세요.
 
-## 환불(Refund)
+플랜이 없으면 **Pay as you go**가 표시됩니다. 월 $0이며, AI 사용량은 SSU에서 결제됩니다.
 
-**Refund**는 구매하고 아직 쓰지 않은 SSU를 연결된 지갑으로 돌려보냅니다. 플랜에 포함되었거나 선물로 받은 SSU는 지갑으로 보낼 수 없습니다.
+## 쓸 수 있는 SSU
 
-1. **REFUND AMOUNT** 아래에 수량을 입력하거나 **Max**를 클릭합니다. 페이지에 **Available**이 얼마인지 표시됩니다.
-2. **Request refund**를 클릭합니다.
+큰 숫자는 지금 쓸 수 있는 전체 SSU입니다. 그 아래 줄에는 SSU의 출처가 표시됩니다.
 
-환불 내역은 버튼 아래에 나열됩니다. 환불을 요청하기 전에는 **No refunds yet.** 문구가 나타납니다.
+- **Plan SSU**: 플랜에 포함된 SSU 중 남은 양과 그것이 사라지는 날짜입니다.
+- **Gift SSU**: 가입할 때 받는 SSU처럼 선물로 받은 SSU입니다. 사용하는 데만 쓸 수 있으며, 플랜 요금을 결제할 수 없고 지갑으로 보낼 수도 없습니다.
+- **SSU you bought**: 구매한 SSU입니다. 만료되지 않으며 플랜 요금도 결제할 수 있습니다. 지갑에서 옮긴 SSU와 코스 코드로 받은 SSU도 여기에 포함됩니다.
+
+SSU는 Plan SSU, Gift SSU, 구매한 SSU의 순서로 쓰입니다. 빌드나 앱 호출이 진행되는 동안에는 그 작업에 쓸 SSU를 따로 묶어 둡니다. 묶인 양은 합계에 들어가지 않으며, 아래의 작은 줄에 **in use by running work**로 표시됩니다.
+
+SSU를 추가하려면 **Buy SSU**를 클릭합니다. [SSU 받기](/ko/start/get-ssu/)를 참고하세요.
+
+## 플랜 목록
+
+월간 플랜이 가격과 포함 항목과 함께 나란히 표시됩니다. 구매하려면 **Get** 뒤에 플랜 이름이 붙은 버튼을 클릭합니다. 이미 플랜이 있으면 다른 플랜 옆의 **Upgrade** 또는 **Change**를 클릭합니다. **Sold out**은 지금 그 플랜의 새 클라우드 컴퓨터를 위한 자리가 없다는 뜻입니다. [플랜 선택과 연결](/ko/desktop/connect/)을 참고하세요.
 
 ## 내역(Activity)
 
-**Activity**는 잔액의 모든 변동을 최신순으로 나열한 목록이며, 각 항목에 SSU 금액이 표시됩니다.
+**Activity**에는 SSU의 모든 변동이 최신순으로 나열됩니다.
 
-- 빌드와 앱이 쓰는 플랫폼 기능에 대한 차감.
-- 앱의 라이브 운영에 대한 **Live runtime** 항목으로, Agent 이름과 날짜가 함께 표시됩니다.
-- **Top up**, **Course grant**, **Refund** 항목.
-- 월간 플랜이 있는 경우: **Plan SSU**는 플랜에 포함된 SSU이고, **Plan SSU ended**는 결제한 달이 끝날 때 남아 있던 SSU입니다.
+- **In & out**: 들어온 SSU와 지갑으로 돌려보낸 SSU입니다. **Top up**, **Course grant**, **Plan SSU**, **Sent to wallet** 등이 있습니다.
+- **Spending**: 빌드와 앱이 쓰는 플랫폼 기능에 대한 차감입니다. 앱의 라이브 운영은 Agent 이름과 날짜가 붙은 **Live runtime**으로 표시됩니다. 월간 플랜이 있으면 결제한 달이 끝날 때 남아 있던 것이 **Plan SSU ended**로 표시되고, 구매한 SSU로 플랜을 결제하면 **Monthly plan**도 표시됩니다.
 
-더 오래된 항목을 보려면 **Load more**를 클릭합니다.
+줄을 클릭하면 자세한 내용이 나옵니다. 더 오래된 항목을 보려면 **View all**을 클릭합니다.
+
+카드로 결제한 플랜 요금은 이 목록에 없습니다. **Card and invoices**의 청구서에서 확인하세요.
+
+## 취소, 약관, 환불
+
+맨 아래에는 **Cancel plan**(플랜이 있는 경우)과 [서비스 약관](/ko/legal/terms/), [환불 및 취소](/ko/legal/refunds/)로 가는 링크가 있습니다.
 
 ## 알아 두기
 
-- **Top up**과 **Request refund**는 연결된 지갑을 사용합니다. 로그인할 때 쓴 지갑이어야 합니다. 지갑이 다른 네트워크에 있으면 페이지가 Base mainnet으로 전환하라고 안내하고 **Switch network**를 제공합니다.
 - 차감은 빌드하는 동안과 앱이 실행되는 동안 잔액에서 저절로 나갑니다. 무엇이 SSU를 쓰는지는 [SSU란](/ko/account/what-is-ssu/) 페이지를 읽어 보세요.
+- 구매한 SSU를 지갑으로 돌려보내려면 Buy SSU 페이지를 사용합니다. [SSU 받기](/ko/start/get-ssu/#ssu를-지갑으로-돌려보내기)를 참고하세요.

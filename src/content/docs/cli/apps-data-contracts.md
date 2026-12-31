@@ -172,6 +172,6 @@ If a deployment is cut off and you do not know the result, run `openstep contrac
 
 - The CLI never compiles a contract for you. It reads the JSON file you give it.
 - Secrets and tokens do not belong in source files. Use environment values.
-- Anything that spends SSU shows up in your balance. See [Check your balance](/account/balance/).
+- Anything that spends SSU shows up in your balance. See [The Billing page](/account/balance/).
 
 Next: [Bring your existing code](/cli/bring-your-code/).

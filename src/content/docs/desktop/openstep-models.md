@@ -33,7 +33,7 @@ One message can take several requests, because the AI reads files, runs commands
 - If you stop an answer, you are still charged for it, up to the full answer, because the model may already be writing it.
 - If a request fails and the model reports no usage, you are not charged.
 
-Your balance is at the bottom left of Desktop and refreshes every minute. To see the charges, open the [Credits page](https://builder.openstep.academy/credits?tab=balance) and choose **Spending** under **Activity**. Each model has one line a day.
+Your balance is at the bottom left of Desktop and refreshes every minute. To see the charges, open the [Billing page](https://builder.openstep.academy/plan) and choose **Spending** under **Activity**. Each model has one line a day.
 
 ## If your balance is not enough
 
@@ -43,7 +43,7 @@ The amount it asks for is a maximum. Most requests cost much less. A long conver
 
 ## Top up
 
-1. Click **Top up** at the bottom left of Desktop. The Credits page opens in your browser.
+1. Click **Top up** at the bottom left of Desktop. The Buy SSU page opens in your browser.
 2. Under **To**, keep **OpenStep balance**. SSU you send to **A wallet** cannot pay for models until you move it to your balance.
 3. Enter an amount and choose how to pay.
 

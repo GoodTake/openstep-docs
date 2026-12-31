@@ -49,6 +49,6 @@ Voir [Travailler à plusieurs](/fr/agent/work-with-others/) pour savoir comment 
 - Exécutez chaque commande depuis le dossier d'agent que `agent checkout` a créé. N'exécutez pas de commandes depuis l'intérieur d'un dossier d'App.
 - `openstep --help` liste toutes les commandes. `openstep <command> --help` montre une commande et ses options, par exemple `openstep agent chat --help`.
 - Ajoutez `--json` à une commande pour obtenir une sortie lisible par une machine.
-- Exécuter une App en local utilise vos vraies données de développement, et les capacités de la plateforme comme l'IA et l'e-mail coûtent du SSU comme d'habitude. Voir [Exécuter des apps en local](/fr/cli/dev/) et [Vérifier votre solde](/fr/account/balance/).
+- Exécuter une App en local utilise vos vraies données de développement, et les capacités de la plateforme comme l'IA et l'e-mail coûtent du SSU comme d'habitude. Voir [Exécuter des apps en local](/fr/cli/dev/) et [La page Billing](/fr/account/balance/).
 
 Suite : [Installer et se connecter](/fr/cli/install/).

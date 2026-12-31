@@ -20,10 +20,10 @@ De haut en bas :
 - **My agents** : tout ce que vous possédez ou sur quoi vous collaborez, l'activité la plus récente en premier. Filtrez par statut, comme **Building** ou **Live**. Voir [Gérer vos agents](/fr/agent/manage-agents/).
 - **Campus Earth** : les expériences d'apprentissage que vous avez rejointes, par exemple un cours auquel vous avez été invité. Vos propres agents restent dans **My agents**.
 - **Members** (sous **WORKSPACE**) : les personnes qui collaborent dans ce workspace, et **Invite member**. Voir [Travailler à plusieurs](/fr/agent/work-with-others/).
-- **Settings** (sous **WORKSPACE**) : le nom du workspace, votre utilisation et votre solde, les appareils autorisés pour la CLI OpenStep, et le transfert de propriété.
+- **Settings** (sous **WORKSPACE**) : le nom du workspace, les appareils autorisés pour la CLI OpenStep, et le transfert de propriété.
 - **RECENT AGENTS** : vos derniers agents, à un clic depuis le rail gauche.
-- **Balance**, en bas : votre solde de SSU. Cliquez dessus pour ouvrir la page Balance. Voir [Vérifier votre solde](/fr/account/balance/).
-- Votre wallet, sous **Balance** : ouvre le menu du compte.
+- Votre SSU, en bas : combien vous en avez. Cliquez dessus pour ouvrir Billing. Voir [La page Billing](/fr/account/balance/).
+- Votre compte, sous votre SSU : ouvre le menu du compte.
 
 ## Home
 
@@ -35,10 +35,9 @@ De haut en bas :
 
 ## Le menu du compte
 
-Cliquez sur votre wallet en bas du rail gauche. Le menu comprend :
+Cliquez sur votre compte en bas du rail gauche. Le menu comprend :
 
-- **Balance** : la même page que **Balance** dans le rail gauche.
-- **Purchase SSU** : acheter du SSU. Voir [Obtenir du SSU](/fr/start/get-ssu/).
+- **Billing** : votre formule, le SSU que vous pouvez utiliser et chaque débit. C'est aussi là que vous achetez du SSU. Voir [La page Billing](/fr/account/balance/).
 - **+ Redeem a code** : utiliser un code de cours. Voir [Utiliser un code](/fr/account/redeem/).
 - **Disconnect** : se déconnecter.
 

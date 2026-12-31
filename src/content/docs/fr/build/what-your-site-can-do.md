@@ -41,7 +41,7 @@ Votre site peut conserver ses propres enregistrements, comme les réservations d
 
 ## À savoir
 
-- La construction, ces fonctions et l'exécution d'un site en ligne sont tous facturés en SSU. Chaque débit est listé sur la page [Balance](/fr/account/balance/). Voir aussi [Qu'est-ce que le SSU](/fr/account/what-is-ssu/).
+- La construction, ces fonctions et l'exécution d'un site en ligne sont tous facturés en SSU. Chaque débit est listé sur la [page Billing](/fr/account/balance/). Voir aussi [Qu'est-ce que le SSU](/fr/account/what-is-ssu/).
 - Si vous n'êtes pas sûr qu'une fonction existe, demandez au builder. Il dira ce qu'il peut faire et ce qu'il ne peut pas faire.
 
 Suite : [Valeurs d'environnement](/fr/build/environment-values/).

@@ -328,7 +328,7 @@ try {
   const { chargeId } = await chargeUser({
     headers: req.headers,          // the request headers carry the user's wallet
     amount: '0.1',                 // SSU, as a decimal string
-    action: 'Run sandbox payment', // up to 64 characters, shown on the user's Balance page
+    action: 'Run sandbox payment', // up to 64 characters, shown on the user's Billing page
     idempotencyKey: paymentId,     // 8 to 128 characters, one per charge
   });
   // Charged: now do the paid action.
@@ -344,7 +344,7 @@ try {
 - Sending again with the same `idempotencyKey` charges nothing new and returns the same `chargeId`. Using a key again for a different amount, action or user fails with `idempotency_key_reused`.
 - `unknown_wallet` means the wallet has no OpenStep account: ask the user to sign in to OpenStep and top up. `invalid_request` means a value is missing or wrong, for example when no signed-in user's wallet came with the request.
 - The wallet reaches your server only when the user is signed in (see Wallet sign-in above). In Preview, it is sent only when the agent's access is **Learners only** or the agent has roles and missions. Under `openstep dev`, the charge comes from your own wallet.
-- The charge shows on the user's Balance page with the agent's name and the action. OpenStep shares the revenue with the course partner, who sees each charge on the **Partner earnings** page.
+- The charge shows on the user's Billing page with the agent's name and the action. OpenStep shares the revenue with the course partner, who sees each charge on the **Partner earnings** page.
 
 ### Data
 
@@ -421,7 +421,7 @@ The App's live address is `https://app-<id>.openstep.academy`, where `<id>` is t
 
 ## Good to know
 
-- AI calls, emails, on-chain actions and the time your published App runs are charged in SSU to the agent's owner. See [Check your balance](/account/balance/).
+- AI calls, emails, on-chain actions and the time your published App runs are charged in SSU to the agent's owner. See [The Billing page](/account/balance/).
 - `openstep pull` and every push put the platform's current version of the platform files back into your folder. Edit your own files and import from the platform ones.
 - Once your site is in the App, you can also change it from the chat on the work page or with `openstep agent chat`. The builder works on the same code.
 

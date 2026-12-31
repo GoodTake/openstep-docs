@@ -11,6 +11,6 @@ sidebar:
 2. 로그인하지 않았다면 페이지에 **Code checked. Sign in below to claim it.** 문구가 나타납니다. **Step 2 · Sign in** 아래에서 이메일을 입력하거나 지갑을 고릅니다. 로그인한 상태라면 **Redeem code**를 클릭합니다.
 3. 성공하면 페이지에 **Workspace created**와 함께 코스 이름, 받는 SSU가 표시됩니다. **Open your workspace**를 클릭합니다.
 
-SSU는 워크스페이스가 준비된 뒤 조금 늦게 도착할 수 있습니다. **Refresh status**를 클릭해 확인합니다. SSU가 들어오면 [Balance](/ko/account/balance/) 페이지에 표시됩니다.
+SSU는 워크스페이스가 준비된 뒤 조금 늦게 도착할 수 있습니다. **Refresh status**를 클릭해 확인합니다. SSU가 들어오면 [Billing 페이지](/ko/account/balance/)에 표시됩니다.
 
 먼저 Agent가 있을 필요는 없습니다. 코드가 유효하지 않거나 취소되었거나, 다른 지갑이 이미 사용했거나, 일시적으로 쓸 수 없으면 페이지가 그 이유를 보여 줍니다. 너무 많이 시도하면 1분 기다리라는 안내가 나옵니다. SSU를 얻는 다른 방법은 [SSU 받기](/ko/start/get-ssu/)에 있습니다.

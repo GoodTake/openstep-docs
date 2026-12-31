@@ -172,6 +172,6 @@ openstep capabilities enable contract --app admin
 
 - CLI がコントラクトをコンパイルしてくれることはありません。渡された JSON ファイルを読むだけです。
 - シークレットやトークンは、ソースファイルに入れないでください。環境値を使います。
-- SSU を使うものは、すべて残高に反映されます。[残高を確認する](/ja/account/balance/) を参照してください。
+- SSU を使うものは、すべて残高に反映されます。[Billing ページ](/ja/account/balance/) を参照してください。
 
 次へ：[既存のコードを持ち込む](/ja/cli/bring-your-code/)。

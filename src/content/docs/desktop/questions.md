@@ -23,6 +23,9 @@ Yes. Push your code to a Git host often. OpenStep's backups are there to repair 
 **Can I use Desktop without a paid plan?**  
 No. Desktop needs a cloud computer, and only the paid plans have one. Without a plan you can use everything in the [web builder](/start/what-is/) and pay by usage. The plans are in [What is OpenStep Desktop](/desktop/what-is/#which-plans-include-it).
 
+**How do I pay for a plan?**  
+By card, every month until you cancel, or from the SSU you bought. When you buy, the page shows which of the two you can use. See [Choose a plan and connect](/desktop/connect/#choose-a-plan).
+
 **Can I use it on two Macs?**  
 Yes. Sign in to the same account on both. They open the same cloud computer, with the same files and conversations.
 
@@ -39,7 +42,7 @@ OpenStep never signs in for you and does not read those sign-ins. See [Use your 
 Before a message leaves the chat, OpenStep checks its text against the usage rules, and stops it if it clearly breaks them. OpenStep does not keep the text. What you type in the terminal is not checked. The rules are in the [Terms of Service](/legal/terms/#what-you-may-not-do), and what happens to your data is in the [Privacy Policy](/legal/privacy/).
 
 **Desktop says it can't reach my workspace.**  
-Check your internet connection and click **Try again**. If that does not help, quit Desktop and open it again: it then looks up where your cloud computer is. The **Cloud computer** line on the [Plan page](https://builder.openstep.academy/plan) shows if it is running.
+Check your internet connection and click **Try again**. If that does not help, quit Desktop and open it again: it then looks up where your cloud computer is. If it is running, the [Billing page](https://builder.openstep.academy/plan) says **Running** next to its title.
 
 **Who makes OpenStep Desktop?**  
 OpenStep. It is an unofficial build based on the T3 Code source code. It is not affiliated with or endorsed by T3 Tools Inc.

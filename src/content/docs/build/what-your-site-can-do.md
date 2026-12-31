@@ -41,7 +41,7 @@ Your site can keep its own records, such as the bookings in the coffee shop. You
 
 ## Good to know
 
-- Building, these features and running a site live are all charged in SSU. Each charge is listed on the [Balance](/account/balance/) page. See also [What is SSU](/account/what-is-ssu/).
+- Building, these features and running a site live are all charged in SSU. Each charge is listed on the [Billing page](/account/balance/). See also [What is SSU](/account/what-is-ssu/).
 - If you are not sure a feature exists, ask the builder. It will say what it can and cannot do.
 
 Next: [Environment values](/build/environment-values/).

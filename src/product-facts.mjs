@@ -1,7 +1,7 @@
 // Facts that change, or that only OpenStep's owner can supply. Each one is written here and nowhere else:
 // the pages show them through PlanTable.astro, Fact.astro and LegalNotice.astro, in every language.
 
-// How strong the cloud computer of a plan is, in the words of the pricing page and the Plan page.
+// How strong the cloud computer of a plan is, in the words of the pricing page and the Billing page.
 const POWER = {
   standard: {
     en: 'Standard power',
@@ -38,7 +38,7 @@ export const plans = [
 // `value: null` shows the label as a marked gap on the page. Fill in `value` to close the gap in every language;
 // use an object such as { en: '…', 'zh-TW': '…' } for a value that has to be translated.
 export const facts = {
-  // The plan page, not one installer: its Download Desktop button always gives the newest package.
+  // The Billing page, not one installer: its Download Desktop button always gives the newest package.
   downloadUrl: {
     value: 'https://builder.openstep.academy/plan',
     label: {
@@ -50,13 +50,13 @@ export const facts = {
     },
   },
   legalEntity: {
-    value: null,
+    value: 'Vision Link Limited',
     label: {
-      en: 'legal name of the Canadian company',
-      'zh-TW': '加拿大公司的法定名稱',
-      ja: 'カナダ法人の正式名称',
-      ko: '캐나다 법인의 정식 명칭',
-      fr: 'raison sociale de la société canadienne',
+      en: 'legal name of the company',
+      'zh-TW': '公司的法定名稱',
+      ja: '会社の正式名称',
+      ko: '회사의 정식 명칭',
+      fr: 'raison sociale de la société',
     },
   },
   legalAddress: {

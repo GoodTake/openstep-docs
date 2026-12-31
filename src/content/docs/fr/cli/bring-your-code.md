@@ -328,7 +328,7 @@ try {
   const { chargeId } = await chargeUser({
     headers: req.headers,          // les en-têtes de la requête portent le wallet de l'utilisateur
     amount: '0.1',                 // SSU, sous forme de chaîne décimale
-    action: 'Run sandbox payment', // 64 caractères au plus, affiché sur la page Balance de l'utilisateur
+    action: 'Run sandbox payment', // 64 caractères au plus, affiché sur la page Billing de l'utilisateur
     idempotencyKey: paymentId,     // 8 à 128 caractères, un par paiement
   });
   // Payé : effectuez maintenant l'action payante.
@@ -344,7 +344,7 @@ try {
 - Un nouvel envoi avec le même `idempotencyKey` ne fait rien payer de nouveau et renvoie le même `chargeId`. Réutiliser une clé pour un autre montant, une autre action ou un autre utilisateur échoue avec `idempotency_key_reused`.
 - `unknown_wallet` signifie que le wallet n'a pas de compte OpenStep : demandez à l'utilisateur de se connecter à OpenStep et de faire un Top up. `invalid_request` signifie qu'une valeur manque ou est incorrecte, par exemple quand aucun wallet d'utilisateur connecté n'accompagne la requête.
 - Le wallet n'arrive à votre serveur que si l'utilisateur est connecté (voir Connexion par wallet plus haut). Dans Preview, il n'est envoyé que si l'accès de l'agent est **Learners only** ou si l'agent a des rôles et des missions. Sous `openstep dev`, le paiement est pris sur votre propre wallet.
-- Le paiement apparaît sur la page Balance de l'utilisateur avec le nom de l'agent et l'action. OpenStep partage le revenu avec le partenaire de cours, qui voit chaque paiement sur la page **Partner earnings**.
+- Le paiement apparaît sur la page Billing de l'utilisateur avec le nom de l'agent et l'action. OpenStep partage le revenu avec le partenaire de cours, qui voit chaque paiement sur la page **Partner earnings**.
 
 ### Données
 
@@ -421,7 +421,7 @@ L'adresse en ligne de l'App est `https://app-<id>.openstep.academy`, où `<id>` 
 
 ## À savoir
 
-- Les appels d'IA, les e-mails, les actions on-chain et le temps pendant lequel votre App publiée tourne sont facturés en SSU au propriétaire de l'agent. Voir [Vérifier votre solde](/fr/account/balance/).
+- Les appels d'IA, les e-mails, les actions on-chain et le temps pendant lequel votre App publiée tourne sont facturés en SSU au propriétaire de l'agent. Voir [La page Billing](/fr/account/balance/).
 - `openstep pull` et chaque push remettent dans votre dossier la version actuelle des fichiers de la plateforme. Modifiez vos propres fichiers et importez depuis ceux de la plateforme.
 - Une fois votre site dans l'App, vous pouvez aussi le modifier depuis la discussion de la page de travail ou avec `openstep agent chat`. Le builder travaille sur le même code.
 

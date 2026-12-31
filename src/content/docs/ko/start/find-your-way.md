@@ -20,10 +20,10 @@ sidebar:
 - **My agents**: 내가 소유했거나 협업하는 모든 Agent가 최근 활동순으로 나옵니다. **Building**이나 **Live** 같은 상태로 거를 수 있습니다. [Agent 관리하기](/ko/agent/manage-agents/)를 참고하세요.
 - **Campus Earth**: 초대받은 코스처럼 참여 중인 학습 경험입니다. 내가 만든 Agent는 **My agents**에 있습니다.
 - **Members**(**WORKSPACE** 아래): 이 워크스페이스에서 협업하는 사람들을 보여 주며, **Invite member**로 초대할 수 있습니다. [다른 사람과 함께 작업하기](/ko/agent/work-with-others/)를 참고하세요.
-- **Settings**(**WORKSPACE** 아래): 워크스페이스 이름, 사용량과 잔액, OpenStep CLI를 승인한 기기, 소유권 이전입니다.
+- **Settings**(**WORKSPACE** 아래): 워크스페이스 이름, OpenStep CLI를 승인한 기기, 소유권 이전입니다.
 - **RECENT AGENTS**: 최근 Agent로, 왼쪽 레일에서 한 번 클릭하면 열립니다.
-- 맨 아래의 **Balance**: SSU 잔액입니다. 클릭하면 Balance 페이지가 열립니다. [잔액 확인](/ko/account/balance/)을 참고하세요.
-- **Balance** 아래의 내 지갑: 계정 메뉴를 엽니다.
+- 맨 아래의 SSU: 내가 가진 SSU입니다. 클릭하면 Billing 페이지가 열립니다. [Billing 페이지](/ko/account/balance/)를 참고하세요.
+- SSU 아래의 내 계정: 계정 메뉴를 엽니다.
 
 ## Home
 
@@ -35,10 +35,9 @@ sidebar:
 
 ## 계정 메뉴
 
-왼쪽 레일 맨 아래의 지갑을 클릭합니다. 메뉴에는 다음이 있습니다.
+왼쪽 레일 맨 아래의 계정을 클릭합니다. 메뉴에는 다음이 있습니다.
 
-- **Balance**: 왼쪽 레일의 **Balance**와 같은 페이지입니다.
-- **Purchase SSU**: SSU를 구매합니다. [SSU 받기](/ko/start/get-ssu/)를 참고하세요.
+- **Billing**: 플랜, 쓸 수 있는 SSU, 모든 차감 내역을 봅니다. SSU도 여기에서 구매합니다. [Billing 페이지](/ko/account/balance/)를 참고하세요.
 - **+ Redeem a code**: 코스 코드를 사용합니다. [코드 사용](/ko/account/redeem/)을 참고하세요.
 - **Disconnect**: 로그아웃합니다.
 

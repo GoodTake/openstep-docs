@@ -36,7 +36,6 @@ Agent의 복제, 이동, 이전, 삭제는 소유자만 할 수 있습니다. **
 왼쪽 레일의 **WORKSPACE** 아래에서 **Settings**를 클릭합니다. 페이지에 “Manage the workspace that holds your agents.”라고 나옵니다. 레일 맨 위의 워크스페이스 메뉴에서 **Workspace settings**로도 들어갈 수 있습니다.
 
 - **GENERAL**에는 워크스페이스의 **Name**과 **Slug**가 있습니다. 팀 워크스페이스에서는 소유자가 이름을 바꾸고 **Save**를 클릭할 수 있습니다. 개인 워크스페이스의 이름은 고정되어 있습니다.
-- **Usage & balance**는 SSU 단위의 **Available balance**와 이 워크스페이스의 **Your agents** 수를 보여 줍니다.
 - **CLI ACCESS**는 openstep 명령줄로 나를 대신해 동작하도록 승인한 기기를 나열하며, 각각 **Revoke**가 있습니다. [설치와 로그인](/ko/cli/install/)을 참고하세요.
 - **TRANSFER OWNERSHIP**은 팀 워크스페이스를 다른 활성 멤버에게 넘깁니다. **New owner**를 고르고 **Transfer ownership**을 클릭한 뒤 **Transfer**로 확인합니다.
 - **DANGER ZONE**은 팀 워크스페이스에만 있습니다. 소유자는 이름을 입력해 확인한 뒤 **Delete workspace**로 워크스페이스와 그 안의 모든 Agent를 영구 삭제할 수 있습니다. 다른 멤버에게는 대신 **Leave workspace**가 보입니다.

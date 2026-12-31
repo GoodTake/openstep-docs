@@ -79,7 +79,7 @@ The rest of the App, such as its pages and files, is served as it is. An App wit
 ## Good to know
 
 - It is real data. A local run uses the same development data as the App's preview on the work page. SQL you run changes that data. It is not a throwaway copy. See [Site data](/build/data/).
-- It costs SSU. Platform abilities such as AI, email and chain calls are charged as usual, even when the App runs on your computer. See [Check your balance](/account/balance/).
+- It costs SSU. Platform abilities such as AI, email and chain calls are charged as usual, even when the App runs on your computer. See [The Billing page](/account/balance/).
 - Your server sees you as the visitor. Each `/api` request carries the wallet you signed in to the CLI with, in the `x-steps-user-address` header. Connect the same wallet in the browser.
 - The address the CLI prints answers 403, with no warning, to any request from another site, one whose `Origin` is not that address, and to the address under another name, such as `localhost` instead of `127.0.0.1`. This keeps other pages from using your local credentials.
 - Do not put secrets in source. The CLI gives each run its own credentials and the environment values for that App. To set a value, see [Apps, data and contracts](/cli/apps-data-contracts/) and [Environment values](/build/environment-values/).

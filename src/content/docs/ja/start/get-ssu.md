@@ -1,35 +1,45 @@
 ---
 title: SSU を入手する
-description: USDC またはカードで SSU を購入する、ウォレット内の SSU からチャージする、またはコースコードを引き換えます。
+description: カードまたは USDC で SSU を購入する、ウォレットの SSU を移す・戻す、またはコースコードを引き換えます。
 sidebar:
   order: 4
 ---
 
-SSU は、構築、App が使うプラットフォーム機能、そして App の公開運用に対して OpenStep が課金する残高です。入手方法は 3 つあります。**Purchase SSU** で購入する、ウォレットにすでにある SSU からチャージする、コースコードを引き換える、です。
+SSU は、構築、App が使うプラットフォーム機能、そして App の公開運用に対して OpenStep が課金する残高です。入手方法は 3 つあります。購入する、ウォレットにすでにある SSU を移す、コースコードを引き換える、です。
 
 ## SSU を購入する
 
-1. 左レール下部のアカウントメニューを開き、**Purchase SSU** を選びます。ページの右上に **Base mainnet** と表示されます。
-2. **SSU AMOUNT** に金額を入力するか、クイック選択の **100**、**500**、**1,000**、**5,000** をクリックします。一度に購入できるのは 100 〜 10,000 SSU（整数）です。
-3. **PAYMENT** で **USDC**（**On Base**）か **Card**（**Stripe**）を選びます。
-4. 概要を確認します。**You pay** と **You receive** です。支払う前にページに価格が表示されます。**Destination** は **Builder Smart Account** で、SSU はここに届きます。
-5. 選んだ方法のボタンをクリックします。
-   - **Recharge with USDC**：ウォレットで、ちょうどその USDC 額の承認（**Approve exact USDC**）と **Confirm purchase** を求められます。ページには **Switching to Base**、**Confirming on Base**、**Sending SSU** の順に進行が表示され、最後に **The destination balance is ready.** と表示されます。
-   - **Continue to Stripe**：Stripe Checkout が開き、カードで支払います。支払いが完了するまでページを開いたままにしてください。キャンセルした場合、ページに **Stripe Checkout was cancelled. No charge was made.** と表示されます。
+1. [Billing ページ](https://builder.openstep.academy/plan) で **Buy SSU** をクリックします。**Home** の **+ Top up** ボタンも同じページを開きます。
+2. **To** で、SSU の送り先を選びます。
+   - **OpenStep balance**：OpenStep の残高です。構築、アプリ、プランの支払いに使えます。ほとんどの場合はこちらを選びます。
+   - **A wallet**：Base 上のウォレットに SSU を送ります。コースのアプリで支払うときなどに使います。
+3. **Amount** に量を入力するか、**100**、**500**、**1,000**、**5,000** のいずれかをクリックします。1 回に 100 から 10,000 SSU を購入できます。100 SSU は US$1 です。
+4. **Pay with** で、カードで支払うには **Stripe** を選びます。SSU をウォレットに送る場合は、**USDC** も選べます。
+5. **You pay**（支払う額）と **You get**（受け取る量）を確認し、**Pay 10.00 USD** のように額が書かれたボタンをクリックします。
+   - カードの場合は、Stripe のページが開きます。支払うと Buy SSU ページに戻り、SSU が届くと知らせてくれます。支払わずに戻った場合は、何も請求されません。
+   - USDC の場合は、ちょうどその額の承認と、続いて購入の確認をウォレットで求められます。
 
-![SSU を 500 入力して USDC を選んだ、支払い前の Purchase SSU ページ。](/images/start/get-ssu-1.webp)
+プランのために SSU を購入した場合は、SSU が届いたら上部の **Back to Billing** をクリックします。いつでも戻るには、左上の **← Billing** をクリックします。
 
-購入が完了すると残高が更新されます。[Balance](/ja/account/balance/) ページで確認できます。
+## ウォレットの SSU を移す
 
-## ウォレット内の SSU からチャージする
+ウォレットにすでに SSU がある場合は、OpenStep の残高に移せます。
 
-ウォレットにすでに SSU がある場合は、プラットフォームの残高に移せます。
-
-1. 左レール下部の **Balance** をクリックします。
-2. **Top up** の **TOP UP AMOUNT** に金額を入力するか、**Max** をクリックします。**Wallet balance** も表示されます。
+1. Buy SSU ページで、**To** は **OpenStep balance** のままにします。**Pay with** で **Wallet SSU** を選びます。ウォレットにある SSU の量が表示されます。
+2. 量を入力するか、**Max** をクリックします。
 3. **Top up** をクリックし、ウォレットで送金を承認します。
 
-SSU をすでに自分で送った場合は、**Already sent? Paste transaction hash** にトランザクションハッシュを貼り付けて **Submit** をクリックします。
+使えるのは、サインインに使ったウォレットです。別のネットワークになっている場合は、先に **Switch to Base** をクリックします。
+
+SSU をすでに自分で送った場合は、**Top up SSU** の横の **⋯** メニューを開き、**Already sent SSU?** を選びます。トランザクションハッシュを貼り付けて **Check transfer** をクリックします。
+
+## SSU をウォレットに戻す
+
+購入してまだ使っていない SSU は、アカウントのウォレットに戻せます。プランに付いてきた SSU と贈られた SSU は、ウォレットに送れません。
+
+1. Buy SSU ページで、残高の横の **Details** を開き、**Send back to wallet** をクリックします。
+2. 量を入力するか、**Max** をクリックします。送れる量の上限が表示されます。
+3. 量が書かれたボタンをクリックします。移すのは SSU であり、お金ではありません。
 
 ## コースコードを引き換える
 
@@ -37,10 +47,10 @@ SSU をすでに自分で送った場合は、**Already sent? Paste transaction 
 
 ## 知っておくこと
 
-- USDC で購入するには、Base 上のウォレットに USDC と、ガス用の少量の ETH（Base 上）が必要です。どちらかが足りないと、ページに **Your wallet does not have enough USDC.** または **Your wallet needs more ETH on Base for gas.** と表示されます。
-- **Card details stay with Stripe.** カード情報は OpenStep ではなく、Stripe Checkout のページで入力します。
-- 構築や App の呼び出しが実行されている間、SSU の一部は **Held for running work** になります。各課金は [Balance](/ja/account/balance/) ページの **Activity** に表示されます。
-- 購入してまだ使っていない SSU は、[Balance](/ja/account/balance/) ページからウォレットに返金できます。
+- USDC で購入するには、Base 上のウォレットに USDC と、ガス用の少量の ETH（Base 上）が必要です。
+- カード情報は OpenStep ではなく、Stripe のページで入力します。OpenStep がカード番号の全体を受け取ることはありません。
+- ウォレットに SSU を送る場合は、サインインしなくても購入できます。[Buy SSU ページ](https://builder.openstep.academy/credits) を開き、アドレスを入力します。ウォレットに送った SSU は取り戻せないので、アドレスを確認してください。
+- 構築や App の呼び出しが実行されている間、SSU の一部はそのために確保されます。各課金は [Billing ページ](/ja/account/balance/) の **Activity** に表示されます。
 - 購入した SSU に期限はありません。月額プランにも毎月 SSU が付いてきますが、その残りは支払い済みの月の終わりに失効します。[SSU とは](/ja/account/what-is-ssu/) を参照してください。
 
 次へ：[最初の agent を作る](/ja/start/create-agent/)。

@@ -49,6 +49,6 @@ CLI 沿用和工作頁相同的角色。
 - 所有指令都要在 `agent checkout` 建立的 Agent 資料夾中執行。不要在 App 資料夾裡面執行指令。
 - `openstep --help` 會列出所有指令。`openstep <command> --help` 會顯示單一指令與它的選項，例如 `openstep agent chat --help`。
 - 在指令後加上 `--json`，可取得機器可讀的輸出。
-- 在本機執行 App 會使用你真實的開發資料，而 AI 和電子郵件等平台功能照常花費 SSU。見 [在本機執行 App](/zh-tw/cli/dev/) 和 [查看餘額](/zh-tw/account/balance/)。
+- 在本機執行 App 會使用你真實的開發資料，而 AI 和電子郵件等平台功能照常花費 SSU。見 [在本機執行 App](/zh-tw/cli/dev/) 和 [Billing 頁面](/zh-tw/account/balance/)。
 
 下一步：[安裝與登入](/zh-tw/cli/install/)。

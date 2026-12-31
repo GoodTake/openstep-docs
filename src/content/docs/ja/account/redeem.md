@@ -11,6 +11,6 @@ sidebar:
 2. サインインしていない場合、ページに **Code checked. Sign in below to claim it.** と表示されます。**Step 2 · Sign in** の下でメールアドレスを入力するか、ウォレットを選びます。サインイン済みの場合は、**Redeem code** をクリックします。
 3. 成功すると、ページに **Workspace created** と表示され、コース名と受け取る SSU が示されます。**Open your workspace** をクリックします。
 
-SSU は、ワークスペースの準備ができたあと、少し遅れて届くことがあります。**Refresh status** をクリックして確認してください。届くと、[Balance](/ja/account/balance/) ページに表示されます。
+SSU は、ワークスペースの準備ができたあと、少し遅れて届くことがあります。**Refresh status** をクリックして確認してください。届くと、[Billing ページ](/ja/account/balance/) に表示されます。
 
 先に agent を作る必要はありません。コードが無効または失効している、別のウォレットがすでに使用した、一時的に使えない、といった場合は、ページに理由が表示されます。何度も試しすぎると、1 分待つよう求められます。SSU を入手するほかの方法は、[SSU を入手する](/ja/start/get-ssu/) にあります。

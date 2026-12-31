@@ -46,7 +46,7 @@ sidebar:
 
 ## 알아 두기
 
-- 앱을 라이브로 운영하는 데도 빌드와 마찬가지로 SSU 잔액이 차감됩니다. 각 차감 내역은 [잔액 확인](/ko/account/balance/) 페이지의 **Activity** 아래에 표시됩니다.
+- 앱을 라이브로 운영하는 데도 빌드와 마찬가지로 SSU 잔액이 차감됩니다. 각 차감 내역은 [Billing 페이지](/ko/account/balance/)의 **Activity** 아래에 표시됩니다.
 - 다른 사람은 내가 추가해야만 Agent를 바꿀 수 있습니다. [다른 사람과 함께 작업하기](/ko/agent/work-with-others/)를 참고하세요.
 
 다음: [다른 사람과 함께 작업하기](/ko/agent/work-with-others/).

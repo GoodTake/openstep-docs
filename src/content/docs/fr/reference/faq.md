@@ -27,7 +27,7 @@ Publiez l'agent, puis envoyez-leur l'adresse. Vous choisissez qui peut l'ouvrir,
 Non. Le paiement in-app se fait uniquement en SSU. Voir [Qu'est-ce que le SSU](/fr/account/what-is-ssu/).
 
 **Où est passé mon SSU ?**  
-Cliquez sur **Balance** dans le rail gauche. **Activity** liste chaque débit pour la construction, pour les fonctions de plateforme que vos apps utilisent et pour l'exécution d'une app en ligne. Si vous avez une formule mensuelle, **Plan SSU ended** est ce qui restait du SSU de la formule à la fin du mois que vous avez payé. Voir [Vérifier votre solde](/fr/account/balance/).
+Ouvrez le menu du compte et choisissez **Billing**. **Activity** liste chaque débit pour la construction, pour les fonctions de plateforme que vos apps utilisent et pour l'exécution d'une app en ligne. Si vous avez une formule mensuelle, **Plan SSU ended** est ce qui restait du SSU de la formule à la fin du mois que vous avez payé. Voir [La page Billing](/fr/account/balance/).
 
 **Puis-je travailler sur un agent depuis mon propre ordinateur ?**  
 Oui, avec la CLI OpenStep. Voir [Ce que fait la CLI](/fr/cli/what-it-does/).

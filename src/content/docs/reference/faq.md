@@ -27,7 +27,7 @@ Publish the agent, then send them the address. You choose who can open it, anyon
 No. In-app payment is SSU only. See [What is SSU](/account/what-is-ssu/).
 
 **Where did my SSU go?**  
-Click **Balance** in the left rail. **Activity** lists every charge for building, for the platform features your apps use, and for running an app live. If you have a monthly plan, **Plan SSU ended** is what was left of the plan's SSU when your paid month ended. See [Check your balance](/account/balance/).
+Open the account menu and choose **Billing**. **Activity** lists every charge for building, for the platform features your apps use, and for running an app live. If you have a monthly plan, **Plan SSU ended** is what was left of the plan's SSU when your paid month ended. See [The Billing page](/account/balance/).
 
 **Can I work on an agent from my own computer?**  
 Yes, with the OpenStep CLI. See [What the CLI does](/cli/what-it-does/).

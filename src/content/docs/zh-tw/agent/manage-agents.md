@@ -36,7 +36,6 @@ sidebar:
 點選左側欄 **WORKSPACE** 底下的 **Settings**。頁面寫著「Manage the workspace that holds your agents.」你也可以從側欄頂部的工作區選單，在 **Workspace settings** 底下進入。
 
 - **GENERAL** 有工作區的 **Name** 和 **Slug**。在團隊工作區，擁有者可以變更名稱並點選 **Save**。個人工作區的名稱是固定的。
-- **Usage & balance** 顯示你以 SSU 計的 **Available balance**，以及這個工作區中 **Your agents** 的數量。
 - **CLI ACCESS** 列出你已授權、透過 openstep 命令列以你的身分操作的裝置，每個都有 **Revoke**。見 [安裝與登入](/zh-tw/cli/install/)。
 - **TRANSFER OWNERSHIP** 把團隊工作區交給另一位活躍的成員：選擇 **New owner**，點選 **Transfer ownership**，再用 **Transfer** 確認。
 - **DANGER ZONE** 只在團隊工作區才有。擁有者可以 **Delete workspace**，它會永久刪除工作區和其中的每個 Agent，需先輸入工作區名稱確認。其他成員看到的則是 **Leave workspace**。

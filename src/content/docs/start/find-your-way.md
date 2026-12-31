@@ -20,10 +20,10 @@ From top to bottom:
 - **My agents**: everything you own or collaborate on, newest activity first. Filter it by status, such as **Building** or **Live**. See [Manage your agents](/agent/manage-agents/).
 - **Campus Earth**: the learning experiences you joined, such as a course you were invited to. Your own agents stay in **My agents**.
 - **Members** (under **WORKSPACE**): the people who collaborate in this workspace, and **Invite member**. See [Work with others](/agent/work-with-others/).
-- **Settings** (under **WORKSPACE**): the workspace name, your usage and balance, the devices authorized for the OpenStep CLI, and transfer of ownership.
+- **Settings** (under **WORKSPACE**): the workspace name, the devices authorized for the OpenStep CLI, and transfer of ownership.
 - **RECENT AGENTS**: your latest agents, one click from the left rail.
-- **Balance**, at the bottom: your SSU balance. Click it to open the Balance page. See [Check your balance](/account/balance/).
-- Your wallet, below **Balance**: opens the account menu.
+- Your SSU, at the bottom: how much you have. Click it to open Billing. See [The Billing page](/account/balance/).
+- Your account, below your SSU: opens the account menu.
 
 ## Home
 
@@ -35,10 +35,9 @@ From top to bottom:
 
 ## The account menu
 
-Click your wallet at the bottom of the left rail. The menu includes:
+Click your account at the bottom of the left rail. The menu includes:
 
-- **Balance**: the same page as **Balance** in the left rail.
-- **Purchase SSU**: buy SSU. See [Get SSU](/start/get-ssu/).
+- **Billing**: your plan, the SSU you can use, and every charge. This is also where you buy SSU. See [The Billing page](/account/balance/).
 - **+ Redeem a code**: use a course code. See [Redeem a code](/account/redeem/).
 - **Disconnect**: sign out.
 

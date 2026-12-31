@@ -41,7 +41,7 @@ sidebar:
 
 ## 注意事項
 
-- 建造、這些功能，以及讓網站上線運作，全都以 SSU 計費。每一筆扣款都會列在 [Balance](/zh-tw/account/balance/) 頁面。另見 [SSU 是什麼](/zh-tw/account/what-is-ssu/)。
+- 建造、這些功能，以及讓網站上線運作，全都以 SSU 計費。每一筆扣款都會列在 [Billing 頁面](/zh-tw/account/balance/)。另見 [SSU 是什麼](/zh-tw/account/what-is-ssu/)。
 - 如果你不確定某項功能是否存在，請問 builder。它會說明哪些做得到、哪些做不到。
 
 下一步：[環境值](/zh-tw/build/environment-values/)。

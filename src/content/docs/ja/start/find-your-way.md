@@ -20,10 +20,10 @@ sidebar:
 - **My agents**：自分が所有または共同作業しているものすべてを、最近動いた順に表示します。**Building** や **Live** などの状態で絞り込めます。[agent を管理する](/ja/agent/manage-agents/) を参照してください。
 - **Campus Earth**：参加した学習体験です。たとえば招待されたコースがここに並びます。自分の agent は **My agents** に残ります。
 - **Members**（**WORKSPACE** の下）：このワークスペースで共同作業する人たちと、**Invite member** です。[他の人と作業する](/ja/agent/work-with-others/) を参照してください。
-- **Settings**（**WORKSPACE** の下）：ワークスペース名、利用状況と残高、OpenStep CLI に許可したデバイス、所有権の移譲があります。
+- **Settings**（**WORKSPACE** の下）：ワークスペース名、OpenStep CLI に許可したデバイス、所有権の移譲があります。
 - **RECENT AGENTS**：最近の agent です。左レールからワンクリックで開けます。
-- **Balance**（下部）：SSU の残高です。クリックすると Balance ページが開きます。[残高を確認する](/ja/account/balance/) を参照してください。
-- **Balance** の下のウォレット：アカウントメニューを開きます。
+- SSU（下部）：いま持っている SSU です。クリックすると Billing ページが開きます。[Billing ページ](/ja/account/balance/) を参照してください。
+- SSU の下のアカウント：アカウントメニューを開きます。
 
 ## Home
 
@@ -35,10 +35,9 @@ sidebar:
 
 ## アカウントメニュー
 
-左レール下部のウォレットをクリックします。メニューには次が含まれます。
+左レール下部のアカウントをクリックします。メニューには次が含まれます。
 
-- **Balance**：左レールの **Balance** と同じページです。
-- **Purchase SSU**：SSU を購入します。[SSU を入手する](/ja/start/get-ssu/) を参照してください。
+- **Billing**：プラン、使える SSU、すべての課金を確認できます。SSU の購入もここから行います。[Billing ページ](/ja/account/balance/) を参照してください。
 - **+ Redeem a code**：コースコードを使います。[コードを引き換える](/ja/account/redeem/) を参照してください。
 - **Disconnect**：サインアウトします。
 

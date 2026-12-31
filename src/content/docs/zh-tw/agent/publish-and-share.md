@@ -46,7 +46,7 @@ sidebar:
 
 ## 注意事項
 
-- 讓 App 上線運行，和建造一樣，會從你的 SSU 餘額扣款。每筆費用都會出現在 [查看餘額](/zh-tw/account/balance/) 頁面的 **Activity** 底下。
+- 讓 App 上線運行，和建造一樣，會從你的 SSU 餘額扣款。每筆費用都會出現在 [Billing 頁面](/zh-tw/account/balance/) 的 **Activity** 底下。
 - 除非你把其他人加進來，否則他們無法變更這個 Agent。見 [與他人協作](/zh-tw/agent/work-with-others/)。
 
 下一步：[與他人協作](/zh-tw/agent/work-with-others/)。

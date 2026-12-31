@@ -20,10 +20,10 @@ sidebar:
 - **My agents**：你擁有或協作的所有 Agent，最近有動作的排在最前面。可以依狀態篩選，例如 **Building** 或 **Live**。見 [管理你的 Agent](/zh-tw/agent/manage-agents/)。
 - **Campus Earth**：你加入的學習體驗，例如受邀參加的課程。你自己的 Agent 仍在 **My agents**。
 - **Members**（在 **WORKSPACE** 底下）：在這個工作區協作的人，以及 **Invite member**。見 [與他人協作](/zh-tw/agent/work-with-others/)。
-- **Settings**（在 **WORKSPACE** 底下）：工作區名稱、你的用量與餘額、已授權使用 OpenStep CLI 的裝置，以及所有權轉移。
+- **Settings**（在 **WORKSPACE** 底下）：工作區名稱、已授權使用 OpenStep CLI 的裝置，以及所有權轉移。
 - **RECENT AGENTS**：你最近的 Agent，從左側欄點一下就能進入。
-- 底部的 **Balance**：你的 SSU 餘額。點選它即可開啟餘額頁。見 [查看餘額](/zh-tw/account/balance/)。
-- **Balance** 下方是你的錢包：點選它會開啟帳號選單。
+- 底部的數字是你的 SSU。點選它即可開啟 Billing 頁面。見 [Billing 頁面](/zh-tw/account/balance/)。
+- SSU 下方是你的帳號：點選它會開啟帳號選單。
 
 ## Home
 
@@ -35,10 +35,9 @@ sidebar:
 
 ## 帳號選單
 
-點選左側欄底部的錢包。選單包含：
+點選左側欄底部的帳號。選單包含：
 
-- **Balance**：與左側欄的 **Balance** 是同一個頁面。
-- **Purchase SSU**：購買 SSU。見 [取得 SSU](/zh-tw/start/get-ssu/)。
+- **Billing**：你的方案、能用的 SSU 和每一筆扣款，也在這裡購買 SSU。見 [Billing 頁面](/zh-tw/account/balance/)。
 - **+ Redeem a code**：使用課程代碼。見 [兌換代碼](/zh-tw/account/redeem/)。
 - **Disconnect**：登出。
 

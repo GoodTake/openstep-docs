@@ -328,7 +328,7 @@ try {
   const { chargeId } = await chargeUser({
     headers: req.headers,          // 請求標頭帶著使用者的錢包
     amount: '0.1',                 // SSU，十進位字串
-    action: 'Run sandbox payment', // 最多 64 個字元，會顯示在使用者的 Balance 頁面
+    action: 'Run sandbox payment', // 最多 64 個字元，會顯示在使用者的 Billing 頁面
     idempotencyKey: paymentId,     // 8 到 128 個字元，每筆收費一個
   });
   // 已收費：現在執行付費動作。
@@ -344,7 +344,7 @@ try {
 - 用相同的 `idempotencyKey` 再送一次，不會再收費，並回傳同一個 `chargeId`。同一個 key 用在不同的金額、動作或使用者上，會以 `idempotency_key_reused` 失敗。
 - `unknown_wallet` 表示這個錢包沒有 OpenStep 帳戶：請使用者登入 OpenStep 並儲值。`invalid_request` 表示有值缺少或不正確，例如請求裡沒有已登入使用者的錢包。
 - 只有使用者已登入時，錢包才會送到你的伺服器（見上方的「錢包登入」）。在 Preview 裡，只有 Agent 的存取設定是 **Learners only**，或 Agent 有角色與任務時才會送出。在 `openstep dev` 下，收費會從你自己的錢包扣除。
-- 這筆收費會以 Agent 名稱和動作名稱，顯示在使用者的 Balance 頁面。OpenStep 會與課程合作方分享這筆收入，合作方可以在 **Partner earnings** 頁面看到每一筆收費。
+- 這筆收費會以 Agent 名稱和動作名稱，顯示在使用者的 Billing 頁面。OpenStep 會與課程合作方分享這筆收入，合作方可以在 **Partner earnings** 頁面看到每一筆收費。
 
 ### 資料
 
@@ -421,7 +421,7 @@ App 的上線網址是 `https://app-<id>.openstep.academy`，其中 `<id>` 是 `
 
 ## 注意事項
 
-- AI 呼叫、電子郵件、鏈上操作，以及你已發布的 App 的執行時間，都以 SSU 向 Agent 的擁有者計費。見 [查看餘額](/zh-tw/account/balance/)。
+- AI 呼叫、電子郵件、鏈上操作，以及你已發布的 App 的執行時間，都以 SSU 向 Agent 的擁有者計費。見 [Billing 頁面](/zh-tw/account/balance/)。
 - `openstep pull` 和每一次 push，都會把平台檔案的目前版本放回你的資料夾。請編輯你自己的檔案，並從平台檔案匯入。
 - 等你的網站進了 App 之後，你也可以在工作頁的對話中，或用 `openstep agent chat` 來修改它。builder 處理的是同一份程式碼。
 

@@ -328,7 +328,7 @@ try {
   const { chargeId } = await chargeUser({
     headers: req.headers,          // リクエストヘッダーにユーザーのウォレットが入っている
     amount: '0.1',                 // SSU、10 進数の文字列
-    action: 'Run sandbox payment', // 64 文字まで。ユーザーの Balance ページに表示される
+    action: 'Run sandbox payment', // 64 文字まで。ユーザーの Billing ページに表示される
     idempotencyKey: paymentId,     // 8〜128 文字。課金ごとに 1 つ
   });
   // 課金済み：ここで有料の操作を行う。
@@ -344,7 +344,7 @@ try {
 - 同じ `idempotencyKey` で再度送っても新たな課金はされず、同じ `chargeId` が返ります。同じキーを別の金額、操作、ユーザーに使うと `idempotency_key_reused` で失敗します。
 - `unknown_wallet` は、そのウォレットに OpenStep アカウントがないことを意味します。ユーザーに OpenStep へのサインインと Top up を頼んでください。`invalid_request` は値が欠けているか正しくないことを意味します。たとえば、サインインしたユーザーのウォレットがリクエストに含まれていない場合です。
 - ウォレットがサーバーに届くのは、ユーザーがサインインしているときだけです（上の「ウォレットでのサインイン」を参照）。Preview では、agent のアクセスが **Learners only** のとき、または agent にロールとミッションがあるときだけ送られます。`openstep dev` では、自分のウォレットから課金されます。
-- 課金はユーザーの Balance ページに、agent の名前と操作名で表示されます。OpenStep は収益をコースパートナーと分け合い、パートナーは **Partner earnings** ページで各課金を確認できます。
+- 課金はユーザーの Billing ページに、agent の名前と操作名で表示されます。OpenStep は収益をコースパートナーと分け合い、パートナーは **Partner earnings** ページで各課金を確認できます。
 
 ### データ
 
@@ -421,7 +421,7 @@ App の公開アドレスは `https://app-<id>.openstep.academy` です。`<id>`
 
 ## 知っておくこと
 
-- AI の呼び出し、メール、オンチェーン操作、そして公開した App が動いている時間は、agent のオーナーに SSU で課金されます。[残高を確認する](/ja/account/balance/) を参照してください。
+- AI の呼び出し、メール、オンチェーン操作、そして公開した App が動いている時間は、agent のオーナーに SSU で課金されます。[Billing ページ](/ja/account/balance/) を参照してください。
 - `openstep pull` を実行したときと、push のたびに、プラットフォームのファイルの現在のバージョンが、フォルダーに戻されます。自分のファイルを編集し、プラットフォームのファイルからはインポートして使ってください。
 - サイトが App に入ったあとは、作業ページのチャットや `openstep agent chat` からも変更できます。builder は同じコードを扱います。
 

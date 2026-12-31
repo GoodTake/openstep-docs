@@ -46,7 +46,7 @@ Publishing never does this. If the button is greyed out, the page says "There is
 
 ## Good to know
 
-- Running an app live is charged to your SSU balance, like building. Each charge appears under **Activity** on the [Balance](/account/balance/) page.
+- Running an app live is charged to your SSU balance, like building. Each charge appears under **Activity** on the [Billing page](/account/balance/).
 - Other people can only change the agent if you add them. See [Work with others](/agent/work-with-others/).
 
 Next: [Work with others](/agent/work-with-others/).

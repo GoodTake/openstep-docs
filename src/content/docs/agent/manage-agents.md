@@ -36,7 +36,6 @@ Only the owner can duplicate, move, transfer or delete an agent. **Access** and 
 Click **Settings** in the left rail, under **WORKSPACE**. The page says "Manage the workspace that holds your agents." You can also reach it from the workspace menu at the top of the rail, under **Workspace settings**.
 
 - **GENERAL** has the workspace **Name** and its **Slug**. In a team workspace the owner can change the name and click **Save**. The name of a personal workspace is fixed.
-- **Usage & balance** shows your **Available balance** in SSU and the number of **Your agents** in this workspace.
 - **CLI ACCESS** lists the devices you have authorized to act as you through the openstep command line, each with **Revoke**. See [Install and sign in](/cli/install/).
 - **TRANSFER OWNERSHIP** gives a team workspace to another active member: choose a **New owner**, click **Transfer ownership** and confirm with **Transfer**.
 - **DANGER ZONE** is only in team workspaces. The owner can **Delete workspace**, which permanently deletes it and every agent in it, after typing its name to confirm. Other members see **Leave workspace** instead.

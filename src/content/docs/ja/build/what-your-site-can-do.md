@@ -41,7 +41,7 @@ sidebar:
 
 ## 知っておくこと
 
-- 構築、これらの機能、そしてサイトの公開運用は、すべて SSU で課金されます。各課金は [Balance](/ja/account/balance/) ページに一覧されます。[SSU とは](/ja/account/what-is-ssu/) も参照してください。
+- 構築、これらの機能、そしてサイトの公開運用は、すべて SSU で課金されます。各課金は [Billing ページ](/ja/account/balance/) に一覧されます。[SSU とは](/ja/account/what-is-ssu/) も参照してください。
 - ある機能があるかわからないときは、builder に聞いてください。できることとできないことを答えてくれます。
 
 次へ：[環境値](/ja/build/environment-values/)。

@@ -46,7 +46,7 @@ Publier ne fait jamais cela. Si le bouton est grisé, la page dit « There is no
 
 ## À savoir
 
-- Faire tourner une app en ligne est facturé sur votre solde de SSU, comme la construction. Chaque débit apparaît sous **Activity** sur la page [Balance](/fr/account/balance/).
+- Faire tourner une app en ligne est facturé sur votre solde de SSU, comme la construction. Chaque débit apparaît sous **Activity** sur la [page Billing](/fr/account/balance/).
 - Les autres personnes ne peuvent modifier l'agent que si vous les ajoutez. Voir [Travailler à plusieurs](/fr/agent/work-with-others/).
 
 Suite : [Travailler à plusieurs](/fr/agent/work-with-others/).

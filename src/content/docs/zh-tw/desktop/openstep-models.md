@@ -33,7 +33,7 @@ Desktop 裡的 **OpenStep** 項目提供 DeepSeek 和 GLM 兩個系列的開放�
 - 如果你中途停止回答，仍然要付費，最多到完整回答的費用，因為模型可能已經在寫了。
 - 如果請求失敗，而且模型沒有回報用量，你不會被扣款。
 
-餘額顯示在 Desktop 左下角，每分鐘更新一次。要查看扣款，請開啟 [Credits 頁面](https://builder.openstep.academy/credits?tab=balance)，在 **Activity** 底下選擇 **Spending**。每個模型每天合成一行。
+餘額顯示在 Desktop 左下角，每分鐘更新一次。要查看扣款，請開啟 [Billing 頁面](https://builder.openstep.academy/plan)，在 **Activity** 底下選擇 **Spending**。每個模型每天合成一行。
 
 ## 餘額不夠時
 
@@ -43,7 +43,7 @@ Desktop 裡的 **OpenStep** 項目提供 DeepSeek 和 GLM 兩個系列的開放�
 
 ## 儲值
 
-1. 點選 Desktop 左下角的 **Top up**。瀏覽器會開啟 Credits 頁面。
+1. 點選 Desktop 左下角的 **Top up**。瀏覽器會開啟 Buy SSU 頁面。
 2. 在 **To** 底下保留 **OpenStep balance**。送到 **A wallet** 的 SSU，要先轉到你的餘額才能用來付模型的費用。
 3. 輸入數量，選擇付款方式。
 

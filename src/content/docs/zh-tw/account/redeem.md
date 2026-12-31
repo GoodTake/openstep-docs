@@ -11,6 +11,6 @@ sidebar:
 2. 如果你還沒登入，頁面會顯示 **Code checked. Sign in below to claim it.** 在 **Step 2 · Sign in** 底下輸入電子郵件或選擇一個錢包。如果你已登入，請點選 **Redeem code**。
 3. 成功時頁面會顯示 **Workspace created**，附上課程名稱和給你的 SSU。點選 **Open your workspace**。
 
-SSU 可能會比工作區準備好稍晚一點到帳。點選 **Refresh status** 確認。到帳之後，你的 [Balance](/zh-tw/account/balance/) 頁面就會顯示。
+SSU 可能會比工作區準備好稍晚一點到帳。點選 **Refresh status** 確認。到帳之後，[Billing 頁面](/zh-tw/account/balance/) 就會顯示。
 
 你不需要先有 Agent。如果代碼無效或已被撤銷、已被另一個錢包使用，或暫時無法使用，頁面會顯示原因。如果你嘗試太多次，它會請你等一分鐘。其他取得 SSU 的方式見 [取得 SSU](/zh-tw/start/get-ssu/)。

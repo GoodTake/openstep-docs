@@ -172,6 +172,6 @@ openstep capabilities enable contract --app admin
 
 - CLI 絕不會替你編譯合約。它只讀取你給它的 JSON 檔。
 - 機密值和 token 不應該放在原始碼檔案中。請使用環境值。
-- 任何會花費 SSU 的操作都會顯示在你的餘額中。見 [查看餘額](/zh-tw/account/balance/)。
+- 任何會花費 SSU 的操作都會顯示在你的餘額中。見 [Billing 頁面](/zh-tw/account/balance/)。
 
 下一步：[帶入你現有的程式碼](/zh-tw/cli/bring-your-code/)。

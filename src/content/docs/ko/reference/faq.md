@@ -27,7 +27,7 @@ Agent를 게시한 뒤 주소를 보냅니다. 링크가 있는 누구나 열 �
 아니요. 앱 내 결제는 SSU만 가능합니다. [SSU란](/ko/account/what-is-ssu/) 페이지를 참고하세요.
 
 **내 SSU는 어디로 갔나요?**  
-왼쪽 레일의 **Balance**를 클릭합니다. **Activity**에 빌드, 앱이 쓰는 플랫폼 기능, 앱의 라이브 운영에 대한 모든 차감이 나열됩니다. 월간 플랜이 있다면 **Plan SSU ended**는 결제한 달이 끝날 때 남아 있던 플랜의 SSU입니다. [잔액 확인](/ko/account/balance/)을 참고하세요.
+계정 메뉴를 열고 **Billing**을 선택합니다. **Activity**에 빌드, 앱이 쓰는 플랫폼 기능, 앱의 라이브 운영에 대한 모든 차감이 나열됩니다. 월간 플랜이 있다면 **Plan SSU ended**는 결제한 달이 끝날 때 남아 있던 플랜의 SSU입니다. [Billing 페이지](/ko/account/balance/)을 참고하세요.
 
 **내 컴퓨터에서 Agent를 작업할 수 있나요?**  
 네, OpenStep CLI로 할 수 있습니다. [CLI가 하는 일](/ko/cli/what-it-does/)을 참고하세요.

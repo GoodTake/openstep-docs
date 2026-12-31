@@ -36,7 +36,6 @@ agent の複製、移動、譲渡、削除ができるのは、オーナーだ�
 左レールの **WORKSPACE** の下にある **Settings** をクリックします。ページには「Manage the workspace that holds your agents.」と表示されます。レール上部のワークスペースメニューの **Workspace settings** からも開けます。
 
 - **GENERAL** には、ワークスペースの **Name** と **Slug** があります。チームワークスペースでは、オーナーが名前を変更して **Save** をクリックできます。個人ワークスペースの名前は固定です。
-- **Usage & balance** には、SSU での **Available balance** と、このワークスペースの **Your agents** の数が表示されます。
 - **CLI ACCESS** には、openstep コマンドラインを通じて自分として動くことを許可したデバイスが一覧され、それぞれに **Revoke** があります。[インストールとサインイン](/ja/cli/install/) を参照してください。
 - **TRANSFER OWNERSHIP** は、チームワークスペースを別のアクティブなメンバーに渡します。**New owner** を選び、**Transfer ownership** をクリックして、**Transfer** で確定します。
 - **DANGER ZONE** はチームワークスペースにだけあります。オーナーは **Delete workspace** で、名前を入力して確認すると、ワークスペースとその中のすべての agent を完全に削除できます。ほかのメンバーには、代わりに **Leave workspace** が表示されます。

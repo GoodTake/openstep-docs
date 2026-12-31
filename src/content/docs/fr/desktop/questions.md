@@ -23,6 +23,9 @@ Oui. Poussez souvent votre code vers un hébergeur Git. Les sauvegardes d'OpenSt
 **Puis-je utiliser Desktop sans formule payante ?**  
 Non. Desktop a besoin d'un ordinateur cloud, et seules les formules payantes en comprennent un. Sans formule, vous pouvez utiliser tout ce qu'offre le [builder web](/fr/start/what-is/) et payer à l'usage. Les formules sont dans [Qu'est-ce qu'OpenStep Desktop](/fr/desktop/what-is/#quelles-formules-lincluent).
 
+**Comment payer une formule ?**  
+Par carte ou avec le SSU que vous avez acheté, chaque mois jusqu'à ce que vous annuliez. Au moment de l'achat, la page indique laquelle des deux façons vous pouvez utiliser. Voir [Choisir une formule et se connecter](/fr/desktop/connect/#choisir-une-formule).
+
 **Puis-je l'utiliser sur deux Mac ?**  
 Oui. Connectez-vous au même compte sur les deux. Ils ouvrent le même ordinateur cloud, avec les mêmes fichiers et les mêmes conversations.
 
@@ -39,7 +42,7 @@ OpenStep ne se connecte jamais à votre place et ne lit pas ces informations de 
 Avant qu'un message quitte le chat, OpenStep compare son texte aux règles d'utilisation, et l'arrête s'il les enfreint clairement. OpenStep ne conserve pas le texte. Ce que vous tapez dans le terminal n'est pas vérifié. Les règles sont dans les [Conditions d'utilisation](/fr/legal/terms/#ce-que-vous-navez-pas-le-droit-de-faire), et ce que deviennent vos données est expliqué dans la [Politique de confidentialité](/fr/legal/privacy/).
 
 **Desktop indique qu'il ne peut pas joindre mon espace de travail.**  
-Vérifiez votre connexion Internet et cliquez sur **Try again**. Si cela ne suffit pas, quittez Desktop et rouvrez-le : il recherche alors où se trouve votre ordinateur cloud. La ligne **Cloud computer** de la [page Plan](https://builder.openstep.academy/plan) indique s'il est en marche.
+Vérifiez votre connexion Internet et cliquez sur **Try again**. Si cela ne suffit pas, quittez Desktop et rouvrez-le : il recherche alors où se trouve votre ordinateur cloud. S'il est en marche, la [page Billing](https://builder.openstep.academy/plan) affiche **Running** à côté de son titre.
 
 **Qui fait OpenStep Desktop ?**  
 OpenStep. C'est une version non officielle fondée sur le code source de T3 Code. Elle n'est ni affiliée à T3 Tools Inc. ni approuvée par cette société.

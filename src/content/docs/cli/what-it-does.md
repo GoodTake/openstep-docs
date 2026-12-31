@@ -49,6 +49,6 @@ See [Work with others](/agent/work-with-others/) for how people get these roles.
 - Run every command from the agent folder that `agent checkout` created. Do not run commands from inside an App folder.
 - `openstep --help` lists every command. `openstep <command> --help` shows one command and its options, for example `openstep agent chat --help`.
 - Add `--json` to a command for machine-readable output.
-- Running an App locally uses your real development data, and platform abilities such as AI and email cost SSU as usual. See [Run apps locally](/cli/dev/) and [Check your balance](/account/balance/).
+- Running an App locally uses your real development data, and platform abilities such as AI and email cost SSU as usual. See [Run apps locally](/cli/dev/) and [The Billing page](/account/balance/).
 
 Next: [Install and sign in](/cli/install/).

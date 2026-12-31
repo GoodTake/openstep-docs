@@ -1,35 +1,45 @@
 ---
 title: 取得 SSU
-description: 用 USDC 或信用卡購買 SSU、用錢包裡的 SSU 儲值，或兌換課程代碼。
+description: 用信用卡或 USDC 購買 SSU、把錢包裡的 SSU 轉進來或轉回去，或兌換課程代碼。
 sidebar:
   order: 4
 ---
 
-SSU 是 OpenStep 用來計費的餘額：建造、你的 App 所使用的平台功能，以及 App 上線運作，都會從中扣款。取得的方式有三種：在 **Purchase SSU** 購買、用你錢包裡已有的 SSU 儲值，或兌換課程代碼。
+SSU 是 OpenStep 用來計費的餘額：建造、你的 App 所使用的平台功能，以及 App 上線運作，都會從中扣款。取得的方式有三種：購買、把錢包裡已有的 SSU 轉進來，或兌換課程代碼。
 
 ## 購買 SSU
 
-1. 開啟左側欄底部的帳號選單，選擇 **Purchase SSU**。頁面右上角會顯示 **Base mainnet**。
-2. 在 **SSU AMOUNT** 底下輸入數量，或點選快速選項：**100**、**500**、**1,000** 或 **5,000**。每次可以購買 100 到 10,000 個整數 SSU。
-3. 在 **PAYMENT** 底下，選擇 **USDC**（**On Base**）或 **Card**（**Stripe**）。
-4. 確認摘要：**You pay** 與 **You receive**。付款前頁面會先顯示價格。**Destination** 是你的 **Builder Smart Account**，SSU 會送到這裡。
-5. 依你選的方式點選按鈕：
-   - **Recharge with USDC**：你的錢包會請你核准確切的 USDC 金額（**Approve exact USDC**），接著按 **Confirm purchase** 確認。頁面會依序顯示 **Switching to Base**、**Confirming on Base** 和 **Sending SSU**，最後顯示 **The destination balance is ready.**，也就是目的地的餘額已經就緒。
-   - **Continue to Stripe**：Stripe Checkout 會開啟，讓你用信用卡付款。付款完成前請保持頁面開啟。如果你取消，頁面會顯示 **Stripe Checkout was cancelled. No charge was made.**
+1. 在 [Billing 頁面](https://builder.openstep.academy/plan) 點選 **Buy SSU**。**Home** 上的 **+ Top up** 按鈕會開啟同一個頁面。
+2. 在 **To** 底下，選擇 SSU 送到哪裡：
+   - **OpenStep balance**：你的 OpenStep 餘額，用來支付建造、你的 App 和方案。大多數情況選這個。
+   - **A wallet**：把 SSU 送到 Base 上的錢包，例如用來在課程 App 裡付款。
+3. 在 **Amount** 底下輸入數量，或點選 **100**、**500**、**1,000** 或 **5,000**。每次可以購買 100 到 10,000 SSU。100 SSU 等於 US$1。
+4. 在 **Pay with** 底下，選擇 **Stripe** 用信用卡付款。如果 SSU 送到錢包，也可以選擇 **USDC**。
+5. 確認 **You pay**（你付多少）與 **You get**（你得到多少），再點選寫著金額的按鈕，例如 **Pay 10.00 USD**。
+   - 用信用卡時，Stripe 的頁面會開啟。付款後你會回到 Buy SSU 頁面，SSU 到帳時它會告訴你。如果你沒有付款就返回，不會被收費。
+   - 用 USDC 時，你的錢包會請你核准確切的金額，再請你確認購買。
 
-![Purchase SSU 頁面，已輸入 500 SSU 並選了 USDC，尚未付款。](/images/start/get-ssu-1.webp)
+如果你是為了買方案而來購買 SSU，SSU 到帳後請點選上方的 **Back to Billing**。想隨時返回，請點選左上角的 **← Billing**。
 
-購買完成後，你的餘額會更新。請到 [Balance](/zh-tw/account/balance/) 頁面查看。
+## 把錢包裡的 SSU 轉進來
 
-## 用錢包裡的 SSU 儲值
+如果你的錢包裡已經有 SSU，可以把它轉到你的 OpenStep 餘額：
 
-如果你的錢包裡已經有 SSU，可以把它轉到你的平台餘額：
-
-1. 點選左側欄底部的 **Balance**。
-2. 在 **Top up** 底下，於 **TOP UP AMOUNT** 輸入數量，或點選 **Max**。頁面會顯示你的 **Wallet balance**。
+1. 在 Buy SSU 頁面，**To** 底下保留 **OpenStep balance**。在 **Pay with** 底下選擇 **Wallet SSU**，它會顯示你的錢包裡有多少。
+2. 輸入數量，或點選 **Max**。
 3. 點選 **Top up**，並在錢包裡核准這筆轉帳。
 
-如果你已經自己送出了 SSU，請把交易雜湊貼到 **Already sent? Paste transaction hash** 底下，然後點選 **Submit**。
+這裡使用的是你登入時所用的錢包。如果它在其他網路，請先點選 **Switch to Base**。
+
+如果你已經自己送出了 SSU，請開啟 **Top up SSU** 旁邊的 **⋯** 選單，選擇 **Already sent SSU?**，貼上交易雜湊，再點選 **Check transfer**。
+
+## 把 SSU 轉回錢包
+
+你購買而尚未花掉的 SSU，可以轉回你帳號的錢包。方案附送或贈送的 SSU 不能轉到錢包。
+
+1. 在 Buy SSU 頁面，開啟餘額旁邊的 **Details**，點選 **Send back to wallet**。
+2. 輸入數量，或點選 **Max**。頁面會顯示你最多可以轉多少。
+3. 點選寫著數量的按鈕。轉的是 SSU，不是錢。
 
 ## 兌換課程代碼
 
@@ -37,10 +47,10 @@ SSU 是 OpenStep 用來計費的餘額：建造、你的 App 所使用的平台�
 
 ## 注意事項
 
-- 用 USDC 購買需要你的錢包在 Base 上有 USDC，以及少量 Base 上的 ETH 作為 gas。如果任一項不足，頁面會顯示 **Your wallet does not have enough USDC.** 或 **Your wallet needs more ETH on Base for gas.**
-- **Card details stay with Stripe.** 信用卡資料由 Stripe 保管：你是在 Stripe Checkout 頁面輸入，不是在 OpenStep。
-- 在建造或 App 呼叫進行期間，你的一部分 SSU 會被預留給進行中的工作，頁面上顯示為 **Held for running work**。每一筆扣款都會出現在 [Balance](/zh-tw/account/balance/) 頁面的 **Activity** 底下。
-- 你可以在 [Balance](/zh-tw/account/balance/) 頁面，把你購買而尚未花掉的 SSU 退回你的錢包。
+- 用 USDC 購買需要你的錢包在 Base 上有 USDC，以及少量 Base 上的 ETH 作為 gas。
+- 你在 Stripe 的頁面輸入信用卡資料，不是在 OpenStep。OpenStep 永遠不會收到你的完整卡號。
+- 要把 SSU 送到錢包，不登入也可以。開啟 [Buy SSU 頁面](https://builder.openstep.academy/credits)，輸入地址。送到錢包的 SSU 無法收回，請先核對地址。
+- 在建造或 App 呼叫進行期間，你的一部分 SSU 會為它預留。每一筆扣款都會出現在 [Billing 頁面](/zh-tw/account/balance/) 的 **Activity** 底下。
 - 你購買的 SSU 不會過期。月費方案每月也附送 SSU，但沒用完的會在你已付款的那個月結束時失效。見 [SSU 是什麼](/zh-tw/account/what-is-ssu/)。
 
 下一步：[建立你的第一個 Agent](/zh-tw/start/create-agent/)。

@@ -20,15 +20,20 @@ Si le navigateur ne s'est pas ouvert, cliquez sur **Rouvrir la page** dans Deskt
 
 Si votre compte n'a pas encore d'ordinateur cloud, Desktop l'indique et affiche **Choose a plan**.
 
-1. Cliquez sur **Choose a plan**. La [page Plan](https://builder.openstep.academy/plan) s'ouvre dans votre navigateur. Vous pouvez aussi l'ouvrir depuis le menu du compte : choisissez **Plan**.
-2. Cliquez sur le bouton situé sous la formule que vous voulez. Les formules sont comparées dans [Qu'est-ce qu'OpenStep Desktop](/fr/desktop/what-is/#quelles-formules-lincluent).
-3. Une fenêtre affiche ce que vous payez aujourd'hui et ce qu'il vous reste du SSU que vous avez acheté (**SSU you bought**). 100 SSU valent 1 $ US. Si cela suffit, cliquez sur **Pay**. Le SSU reçu en cadeau, ou avec une formule précédente, ne peut pas payer une formule.
-4. Si cela ne suffit pas, le bouton affiche **Top up** (recharger). Cliquez dessus. La page Credits s'ouvre avec le montant déjà saisi. Choisissez **Stripe** pour payer par carte, ou **Wallet SSU** si vous avez déjà du SSU dans votre wallet. Quand le SSU est arrivé, cliquez sur **Back to your plan** (retour à votre formule) en haut de la page, puis sur **Pay**.
-5. Sur la page Plan, la ligne **Cloud computer** affiche **Setting up. This usually takes a few minutes.** (préparation en cours, cela prend en général quelques minutes).
+1. Cliquez sur **Choose a plan**. La [page Billing](https://builder.openstep.academy/plan) s'ouvre dans votre navigateur. Vous pouvez aussi l'ouvrir depuis le menu du compte : choisissez **Billing**.
+2. Sous la formule que vous voulez, cliquez sur **Get** suivi du nom de la formule, par exemple **Get Starter**. Les formules sont comparées dans [Qu'est-ce qu'OpenStep Desktop](/fr/desktop/what-is/#quelles-formules-lincluent).
+3. Payez. La page indique comment vous pouvez payer :
+   - **Par carte** : la page de Stripe s'ouvre avec le prix d'un mois. Saisissez votre carte et confirmez. Votre carte est débitée aujourd'hui, puis le même jour chaque mois jusqu'à ce que vous annuliez.
+   - **Avec le SSU que vous avez acheté** : une fenêtre affiche ce que vous payez aujourd'hui et ce qu'il vous reste du SSU que vous avez acheté (**SSU you bought**). 100 SSU valent 1 $ US. Cliquez sur **Pay**. Le prix est prélevé sur votre solde aujourd'hui, puis le même jour chaque mois jusqu'à ce que vous annuliez.
+4. Vous revenez sur la page Billing. Elle indique que votre ordinateur cloud est en préparation, ce qui prend quelques minutes.
+
+Si vous pouvez payer par carte et que le SSU que vous avez acheté couvre aussi un mois entier, une fenêtre vous laisse choisir. Cliquez sur **Pay by card** (payer par carte), ou sur le lien en dessous pour utiliser le SSU de votre solde. Le lien ne prélève encore rien : il faut ensuite cliquer sur **Pay** dans la fenêtre suivante.
+
+Si vous ne pouvez payer qu'avec le SSU que vous avez acheté et qu'il ne suffit pas, le bouton affiche **Top up** (recharger) au lieu de **Pay**. Cliquez dessus. La page Buy SSU s'ouvre avec le montant déjà saisi. Choisissez **Stripe** pour payer par carte, ou **Wallet SSU** si vous avez déjà du SSU dans votre wallet. Quand le SSU est arrivé, cliquez sur **Back to Billing** (retour à Billing) en haut de la page, puis sur **Pay**.
 
 ## Établir la connexion
 
-1. Attendez que la ligne **Cloud computer** affiche **Running** (en marche).
+1. Attendez que la page Billing affiche **Running** (en marche) à côté de son titre.
 2. Retournez dans OpenStep Desktop. La connexion se fait automatiquement. Sinon, cliquez sur **Check again**.
 3. Cliquez sur **Start without a project** pour l'essayer tout de suite, ou sur **Add project** pour choisir un dossier sur votre ordinateur cloud.
 
@@ -36,10 +41,12 @@ Choisissez ensuite ce qui fait le travail : [vos propres outils IA](/fr/desktop/
 
 ## À savoir
 
-- Un paiement par carte permet d'acheter de 100 à 10 000 SSU. S'il vous en faut plus, la fenêtre indique en combien de fois recharger.
+- Si vous avez acheté une formule avant de vous être jamais connecté à Desktop, trois étapes en haut de la page Billing montrent ce qu'il reste à faire. Quand votre ordinateur cloud est prêt, cliquez-y sur **Download Desktop**.
+- Le SSU reçu en cadeau, ou avec une formule précédente, ne peut pas payer une formule.
+- Vous pouvez acheter de 100 à 10 000 SSU à la fois. S'il vous en faut plus pour une formule, la fenêtre indique en combien de fois recharger.
 - Vous saisissez votre carte sur la page de Stripe. OpenStep ne reçoit jamais votre numéro de carte complet.
 - Si une formule affiche **Sold out** (épuisée), il n'y a pas de place libre en ce moment pour un nouvel ordinateur cloud avec cette formule. Rien ne vous est facturé.
-- Si vous avez payé et que la page affiche **We are adding a machine for you** (nous ajoutons une machine pour vous), votre ordinateur cloud s'ouvre automatiquement dès qu'il y a de la place. Vous n'avez rien à faire.
-- Si la page affiche **We are looking at your computer by hand** (nous examinons votre ordinateur manuellement), cliquez sur **Contact us** à côté si vous voulez poser une question à ce sujet.
+- Si vous avez payé et que la page affiche **Waiting for a machine, opens by itself** (en attente d'une machine, ouverture automatique), votre ordinateur cloud s'ouvre dès qu'il y a de la place. Vous n'avez rien à faire.
+- Si la page affiche **We are looking at it by hand** (nous l'examinons manuellement), cliquez sur **Contact us** à côté si vous voulez poser une question à ce sujet.
 - Si **Requesting device** n'est pas votre Mac, ou si vous ne venez pas de cliquer sur **Sign in with OpenStep**, fermez la page sans approuver.
 - Pour vous déconnecter, ouvrez **Settings** dans Desktop, puis **Account**, et cliquez sur **Sign out**. Votre formule et vos fichiers restent tels quels.

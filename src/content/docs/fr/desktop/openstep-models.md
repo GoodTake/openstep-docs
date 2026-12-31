@@ -33,7 +33,7 @@ Un seul message peut demander plusieurs requêtes, car l'IA lit des fichiers, ex
 - Si vous arrêtez une réponse, elle vous est quand même débitée, jusqu'au coût de la réponse complète, car le modèle est peut-être déjà en train de l'écrire.
 - Si une requête échoue et que le modèle ne signale aucune utilisation, rien ne vous est débité.
 
-Votre solde est en bas à gauche de Desktop et s'actualise chaque minute. Pour voir les débits, ouvrez la [page Credits](https://builder.openstep.academy/credits?tab=balance) et choisissez **Spending** (dépenses) sous **Activity**. Chaque modèle a une ligne par jour.
+Votre solde est en bas à gauche de Desktop et s'actualise chaque minute. Pour voir les débits, ouvrez la [page Billing](https://builder.openstep.academy/plan) et choisissez **Spending** (dépenses) sous **Activity**. Chaque modèle a une ligne par jour.
 
 ## Si votre solde ne suffit pas
 
@@ -43,7 +43,7 @@ Le montant demandé est un maximum. La plupart des requêtes coûtent beaucoup m
 
 ## Recharger
 
-1. Cliquez sur **Top up** en bas à gauche de Desktop. La page Credits s'ouvre dans votre navigateur.
+1. Cliquez sur **Top up** en bas à gauche de Desktop. La page Buy SSU s'ouvre dans votre navigateur.
 2. Sous **To** (destination), gardez **OpenStep balance** (votre solde OpenStep). Le SSU que vous envoyez vers **A wallet** ne peut pas payer les modèles tant que vous ne l'avez pas déplacé vers votre solde.
 3. Saisissez un montant et choisissez comment payer.
 

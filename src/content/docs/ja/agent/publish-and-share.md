@@ -46,7 +46,7 @@ sidebar:
 
 ## 知っておくこと
 
-- 公開したアプリを動かす費用は、構築と同じく、SSU の残高から引かれます。それぞれの課金は、[Balance](/ja/account/balance/) ページの **Activity** に表示されます。
+- 公開したアプリを動かす費用は、構築と同じく、SSU の残高から引かれます。それぞれの課金は、[Billing ページ](/ja/account/balance/) の **Activity** に表示されます。
 - ほかの人が agent を変更できるのは、あなたが追加したときだけです。[他の人と作業する](/ja/agent/work-with-others/) を参照してください。
 
 次へ：[他の人と作業する](/ja/agent/work-with-others/)。

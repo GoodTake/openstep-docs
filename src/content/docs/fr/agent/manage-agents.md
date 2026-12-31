@@ -36,7 +36,6 @@ Seul le propriétaire peut dupliquer, déplacer, transférer ou supprimer un age
 Cliquez sur **Settings** dans le rail gauche, sous **WORKSPACE**. La page dit « Manage the workspace that holds your agents. » Vous pouvez aussi y accéder depuis le menu du workspace en haut du rail, sous **Workspace settings**.
 
 - **GENERAL** contient le **Name** du workspace et son **Slug**. Dans un workspace d'équipe, le propriétaire peut changer le nom et cliquer sur **Save**. Le nom d'un workspace personnel est fixe.
-- **Usage & balance** montre votre **Available balance** en SSU et le nombre de **Your agents** dans ce workspace.
 - **CLI ACCESS** liste les appareils que vous avez autorisés à agir en votre nom via la ligne de commande openstep, chacun avec **Revoke**. Voir [Installer et se connecter](/fr/cli/install/).
 - **TRANSFER OWNERSHIP** donne un workspace d'équipe à un autre membre actif : choisissez un **New owner**, cliquez sur **Transfer ownership** et confirmez avec **Transfer**.
 - **DANGER ZONE** n'existe que dans les workspaces d'équipe. Le propriétaire peut **Delete workspace**, ce qui supprime définitivement le workspace et chaque agent qu'il contient, après avoir saisi son nom pour confirmer. Les autres membres voient **Leave workspace** à la place.

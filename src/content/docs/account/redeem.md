@@ -11,6 +11,6 @@ Open `/redeem`, or choose **+ Redeem a code** in the account menu at the bottom 
 2. If you are not signed in, the page says **Code checked. Sign in below to claim it.** Under **Step 2 · Sign in**, use your email or pick a wallet. If you are signed in, click **Redeem code**.
 3. On success the page says **Workspace created**, with the course name and the SSU it gives you. Click **Open your workspace**.
 
-The SSU can arrive a little after the workspace is ready. Click **Refresh status** to check. Your [Balance](/account/balance/) page shows it once it is in.
+The SSU can arrive a little after the workspace is ready. Click **Refresh status** to check. Your [Billing page](/account/balance/) shows it once it is in.
 
 You do not need an agent first. If the code is invalid or revoked, already used by another wallet, or temporarily unavailable, the page shows the reason. If you try too many times it asks you to wait a minute. Other ways to get SSU are in [Get SSU](/start/get-ssu/).
