@@ -25,7 +25,7 @@ La nouvelle formule commence tout de suite, et le SSU supplémentaire pour les j
 
 Si le SSU que vous avez acheté ne suffit pas, le bouton affiche **Top up** au lieu de **Pay**. Rechargez, cliquez sur **Back to your plan**, puis reprenez à l'étape 1. D'ici là, vous gardez la formule que vous avez.
 
-Votre ordinateur cloud redémarre une fois, ce qui arrête les tâches en cours. S'il doit passer sur une machine plus grande, vous vous connectez de nouveau à Claude Code, Codex et Antigravity. Vos fichiers restent.
+Votre ordinateur cloud redémarre une fois, ce qui arrête les tâches en cours. S'il doit passer sur une machine plus grande, vous vous connectez de nouveau à Claude Code, Codex, Antigravity et Grok Build. Vos fichiers restent.
 
 ## Passer à une formule inférieure
 

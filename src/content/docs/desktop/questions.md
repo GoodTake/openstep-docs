@@ -30,7 +30,7 @@ Yes. Sign in to the same account on both. They open the same cloud computer, wit
 Not now. See [Install OpenStep Desktop](/desktop/install/).
 
 **Do I need a Claude, ChatGPT or Google account?**  
-Yes, for now: Desktop works with Claude Code, Codex or Antigravity and your own account. [OpenStep's models](/desktop/openstep-models/), which need no other account, are not open yet.
+Yes, for now: Desktop works with Claude Code, Codex, Antigravity or Grok Build and your own account. [OpenStep's models](/desktop/openstep-models/), which need no other account, are not open yet.
 
 **Can OpenStep see my Claude, ChatGPT or Google sign-in?**  
 OpenStep never signs in for you and does not read those sign-ins. See [Use your own AI tools](/desktop/own-tools/#what-openstep-does-and-does-not-do).

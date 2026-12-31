@@ -54,6 +54,6 @@ SSU の購入について詳しくは、[SSU を入手する](/ja/start/get-ssu/
 - プランに付いてくる SSU もここで使えます。購入した SSU より先に使われます。
 - プランに付いてきた SSU の残りは、プランが更新される場合も、支払い済みの月の終わりに失効します。購入した SSU に期限はなく、プランが終了したあとも残ります。
 - これらのモデルはクラウドコンピューターでのみ動くので、Desktop で使うには有料プランが必要です。
-- 自分のアカウントで使う Claude Code、Codex、Antigravity が、あなたの SSU を使うことはありません。[自分の AI ツールを使う](/ja/desktop/own-tools/) を参照してください。
+- 自分のアカウントで使う Claude Code、Codex、Antigravity、Grok Build が、あなたの SSU を使うことはありません。[自分の AI ツールを使う](/ja/desktop/own-tools/) を参照してください。
 
 次へ：[プランを変更または解約する](/ja/desktop/manage-plan/)。

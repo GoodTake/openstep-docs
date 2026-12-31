@@ -30,7 +30,7 @@ sidebar:
 지금은 없습니다. [OpenStep Desktop 설치](/ko/desktop/install/)를 참고하세요.
 
 **Claude, ChatGPT 또는 Google 계정이 필요한가요?**  
-지금은 필요합니다. Desktop에서는 Claude Code, Codex 또는 Antigravity를 본인 계정으로 사용합니다. [OpenStep의 모델](/ko/desktop/openstep-models/)은 다른 계정이 필요 없지만 아직 열리지 않았습니다.
+지금은 필요합니다. Desktop에서는 Claude Code, Codex, Antigravity 또는 Grok Build를 본인 계정으로 사용합니다. [OpenStep의 모델](/ko/desktop/openstep-models/)은 다른 계정이 필요 없지만 아직 열리지 않았습니다.
 
 **OpenStep이 내 Claude, ChatGPT 또는 Google 로그인 정보를 볼 수 있나요?**  
 OpenStep은 절대 대신 로그인하지 않으며 그 로그인 정보를 읽지 않습니다. [내 AI 도구 사용](/ko/desktop/own-tools/#openstep이-하는-일과-하지-않는-일)을 참고하세요.

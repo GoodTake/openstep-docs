@@ -25,7 +25,7 @@ The new plan starts right away, and the extra SSU for the days left is added to 
 
 If the SSU you bought is not enough, the button says **Top up** instead of **Pay**. Top up, click **Back to your plan**, and start again from step 1. Until then you keep the plan you have.
 
-Your cloud computer restarts once, which stops tasks that are running. If it has to move to a larger machine, you sign in to Claude Code, Codex and Antigravity again. Your files stay.
+Your cloud computer restarts once, which stops tasks that are running. If it has to move to a larger machine, you sign in to Claude Code, Codex, Antigravity and Grok Build again. Your files stay.
 
 ## Move down
 

@@ -54,6 +54,6 @@ Vous en saurez plus sur l'achat de SSU dans [Obtenir du SSU](/fr/start/get-ssu/)
 - Le SSU fourni avec votre formule peut être utilisé ici. Il est dépensé avant le SSU que vous avez acheté.
 - Ce qui reste du SSU fourni avec votre formule expire à la fin du mois que vous avez payé, même si la formule se renouvelle. Le SSU que vous avez acheté n'expire pas et reste après la fin de votre formule.
 - Ces modèles fonctionnent uniquement sur un ordinateur cloud : il vous faut donc une formule payante pour les utiliser dans Desktop.
-- Claude Code, Codex et Antigravity avec votre propre compte n'utilisent jamais votre SSU. Voir [Utiliser vos propres outils IA](/fr/desktop/own-tools/).
+- Claude Code, Codex, Antigravity et Grok Build avec votre propre compte n'utilisent jamais votre SSU. Voir [Utiliser vos propres outils IA](/fr/desktop/own-tools/).
 
 Suite : [Modifier ou annuler votre formule](/fr/desktop/manage-plan/).

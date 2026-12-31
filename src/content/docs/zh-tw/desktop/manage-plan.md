@@ -25,7 +25,7 @@ sidebar:
 
 如果你購買的 SSU 不夠，按鈕會顯示 **Top up**，而不是 **Pay**。請先儲值，點選 **Back to your plan**，再從步驟 1 重新開始。在那之前，你會保留原來的方案。
 
-你的雲端電腦會重新啟動一次，正在執行的工作會中斷。如果需要搬到更大的機器，你要重新登入 Claude Code、Codex 和 Antigravity。你的檔案都會保留。
+你的雲端電腦會重新啟動一次，正在執行的工作會中斷。如果需要搬到更大的機器，你要重新登入 Claude Code、Codex、Antigravity 和 Grok Build。你的檔案都會保留。
 
 ## 降級
 
