@@ -35,7 +35,7 @@ sidebar:
 2. 輸入該值。機密值在你輸入時會被隱藏。
 3. 點選 **Provide and continue**。建造會自動繼續。
 
-如果你點選 **Not now**，建造會等待。對話中會留下一則說明「The builder needs … to continue.」，並附上 **Provide** 按鈕，可以再次開啟對話框。仍在等你提供的值，也會列在 Console → **Environment** 中 **Requested by the build** 底下。
+如果你點選 **Not now**，建造會等待。對話中會留下一則說明「The AI needs … to continue.」，並附上 **Provide** 按鈕，可以再次開啟對話框。仍在等你提供的值，也會列在 Console → **Environment** 中 **Requested by the build** 底下。
 
 有時它會改成請你在幾個選項中選一個，而你可以在寫著「Or write your own answer」的框裡寫下自己的答案。
 

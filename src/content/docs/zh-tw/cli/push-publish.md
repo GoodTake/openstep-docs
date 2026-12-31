@@ -11,7 +11,7 @@ sidebar:
 
 ## 儲存你的變更
 
-1. 查看改了什麼。這會針對每個 App，把你的資料夾與 Agent 已接受的原始碼做比較。它也會顯示自你上次同步之後，Agent 是否有變動，例如 builder 完成了一輪。
+1. 查看改了什麼。這會針對每個 App，把你的資料夾與 Agent 已接受的原始碼做比較。它也會顯示自你上次同步之後，Agent 是否有變動，例如 AI 完成了一輪。
 
    ```sh
    openstep diff
@@ -110,7 +110,7 @@ openstep republish --note "Bring back the last live version"
 ## 注意事項
 
 - 推送、stage 和回復是擁有者和編輯者的工作。發布、下線與重新上線是擁有者的工作。
-- builder 正在執行已規劃的建造時，Agent 是唯讀的。請等它完成，然後 `pull`，再推送。
+- AI 正在執行已規劃的建造時，Agent 是唯讀的。請等它完成，然後 `pull`，再推送。
 - `diff`、`push` 和 `pull` 會略過 App 資料夾裡的 `.gitignore` 檔案所忽略的檔案，例如 `dist/`，除非 Agent 已接受的原始碼本來就有這些檔案，這和 Git 對待已追蹤檔案的方式一樣。發布時，它們也不算尚未推送的編輯。要把這樣的檔案從已接受的原始碼中移除，請在你的資料夾裡刪除它，然後推送。
 - 名稱以 `.env` 開頭的檔案、`.npmrc`、金鑰檔案等，會讓 `diff`、`pull` 和 `push` 停止，即使 `.gitignore` 列出的正是這些檔案本身也一樣。訊息會指出路徑和原因，開頭是 `Local source path refused:`。被 `.gitignore` 忽略、而且從未推送過的資料夾，裡面的檔案不會被查看。見 [把你的程式碼搬進 App](/zh-tw/cli/bring-your-code/#3-把你的程式碼搬進-app)。
 

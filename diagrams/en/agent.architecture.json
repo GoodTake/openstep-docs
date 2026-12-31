@@ -14,7 +14,7 @@
         "label": "Florist: one sentence to a paying app",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "c-agents",
           "c-plan",
           "modelhub",
@@ -30,14 +30,14 @@
           "appdb",
           "contracts"
         ],
-        "note": "Ask for a flower shop that takes SSU and gives coupons: the builder reads its plan, reasons, uses three skills, then edits and runs code."
+        "note": "Ask for a flower shop that takes SSU and gives coupons: the AI reads its plan, reasons, uses three skills, then edits and runs code."
       },
       {
         "id": "design",
         "label": "Build a page from a design",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "mcphub",
           "m-figma",
           "m-pencil",
@@ -57,7 +57,7 @@
         "label": "Add a product video",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "skillhub",
           "s-video",
           "s-media",
@@ -67,7 +67,7 @@
           "appcode",
           "frontend"
         ],
-        "note": "Ask for a 30-second intro video: video and image skills guide the builder; it renders the video and adds it to the frontend."
+        "note": "Ask for a 30-second intro video: video and image skills guide the AI; it renders the video and adds it to the frontend."
       }
     ]
   },
@@ -115,9 +115,9 @@
       ]
     },
     {
-      "id": "builder",
+      "id": "ai",
       "type": "backend",
-      "label": "builder",
+      "label": "AI",
       "sublabel": "think → act → check",
       "pos": [
         142,
@@ -744,7 +744,7 @@
       "kind": "region",
       "label": "Agent",
       "wraps": [
-        "builder",
+        "ai",
         "ctxhub",
         "modelhub",
         "skillhub",
@@ -874,42 +874,42 @@
   ],
   "connections": [
     {
-      "id": "people-builder",
+      "id": "people-ai",
       "from": "people",
-      "to": "builder",
+      "to": "ai",
       "label": "Talk",
       "variant": "emphasis"
     },
     {
-      "id": "ctx-builder",
+      "id": "ctx-ai",
       "from": "ctxhub",
-      "to": "builder"
+      "to": "ai"
     },
     {
-      "id": "builder-model",
-      "from": "builder",
+      "id": "ai-model",
+      "from": "ai",
       "to": "modelhub",
       "label": "Reason",
       "fromSide": "right",
       "toSide": "left"
     },
     {
-      "id": "skill-builder",
+      "id": "skill-ai",
       "from": "skillhub",
-      "to": "builder",
+      "to": "ai",
       "fromSide": "left",
       "toSide": "right"
     },
     {
-      "id": "builder-mcp",
-      "from": "builder",
+      "id": "ai-mcp",
+      "from": "ai",
       "to": "mcphub",
       "fromSide": "right",
       "toSide": "left"
     },
     {
-      "id": "builder-tool",
-      "from": "builder",
+      "id": "ai-tool",
+      "from": "ai",
       "to": "toolhub",
       "fromSide": "right",
       "toSide": "left"
@@ -949,8 +949,8 @@
       "label": "Data"
     },
     {
-      "id": "builder-orch",
-      "from": "builder",
+      "id": "ai-orch",
+      "from": "ai",
       "to": "orchestrator",
       "label": "Done · hand back",
       "fromSide": "top",

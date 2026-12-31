@@ -11,7 +11,7 @@ Both act on the whole agent, so every App moves together.
 
 ## Save your changes
 
-1. See what changed. This compares your folder with the agent's accepted source, for each App. It also shows whether the agent changed since you last synchronized, for example because the builder finished a turn.
+1. See what changed. This compares your folder with the agent's accepted source, for each App. It also shows whether the agent changed since you last synchronized, for example because the AI finished a turn.
 
    ```sh
    openstep diff
@@ -110,7 +110,7 @@ If a push or publish is cut off, for example by a network drop, you may not know
 ## Good to know
 
 - Pushing, staging and rolling back are for owners and editors. Publishing, unpublishing and republishing are for owners.
-- While the builder is running a planned build, the agent is read-only. Wait for it to finish, then `pull`, then push.
+- While the AI is running a planned build, the agent is read-only. Wait for it to finish, then `pull`, then push.
 - `diff`, `push` and `pull` leave out files that the `.gitignore` files in an App's folder ignore, such as `dist/`, unless the agent's accepted source already has them, as Git does with files it already tracks. They don't count as edits you have not pushed when you publish, either. To remove such a file from the accepted source, delete it in your folder and push.
 - Files whose names start with `.env`, `.npmrc`, key files and the like stop `diff`, `pull` and `push`, even when `.gitignore` lists the files themselves. The message names the path and why, starting with `Local source path refused:`. Files inside a folder that `.gitignore` ignores, and that was never pushed, are not looked at. See [Move your code into the App](/cli/bring-your-code/#3-move-your-code-into-the-app).
 

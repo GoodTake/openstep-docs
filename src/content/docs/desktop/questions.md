@@ -21,7 +21,7 @@ When you change plan, and sometimes when OpenStep updates or repairs it. A resta
 Yes. Push your code to a Git host often. OpenStep's backups are there to repair a broken machine. You cannot open them yourself.
 
 **Can I use Desktop without a paid plan?**  
-No. Desktop needs a cloud computer, and only the paid plans have one. Without a plan you can use everything in the [web builder](/start/what-is/) and pay by usage. The plans are in [What is OpenStep Desktop](/desktop/what-is/#which-plans-include-it).
+No. Desktop needs a cloud computer, and only the paid plans have one. Without a plan you can use everything in [OpenStep Studio](/start/what-is/) and pay by usage. The plans are in [What is OpenStep Desktop](/desktop/what-is/#which-plans-include-it).
 
 **How do I pay for a plan?**  
 By card, every month until you cancel, or from the SSU you bought. When you buy, the page shows which of the two you can use. See [Choose a plan and connect](/desktop/connect/#choose-a-plan).

@@ -137,7 +137,7 @@
     {
       "id": "sandbox",
       "type": "cloud",
-      "label": "builder 샌드박스",
+      "label": "AI 샌드박스",
       "sublabel": "Agent마다 컨테이너 하나",
       "pos": [
         890,

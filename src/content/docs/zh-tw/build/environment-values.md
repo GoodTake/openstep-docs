@@ -20,7 +20,7 @@ sidebar:
 
 - **Frontend** 值會被建進網頁裡。每位訪客都讀得到，所以只能放公開的東西，例如網站名稱。這類值的名稱以 `VITE_` 開頭，表單會自動替你加上前綴。
 - **Backend** 值只留在伺服器上，永遠不會到達瀏覽器。外部服務的金鑰放在這裡。
-- **Builder** 值是 builder 在建造時可以讀取的變數。機密值永遠不會提供給 builder。
+- **AI** 值是 AI 在建造時可以讀取的變數。機密值永遠不會提供給 AI。
 
 ## 變數或機密值
 
@@ -33,14 +33,14 @@ sidebar:
 - **Production** 的機密值在你儲存後，會顯示 **Available to the live backend runtime**，也就是上線的後端執行環境已經讀得到它。機密值永遠不屬於已發布版本的一部分，所以[回復](/zh-tw/build/go-live/)不會帶回舊的機密值。
 - 擁有者和編輯者設定開發值。只有擁有者能更改上線值。
 
-## 當 builder 向你要一個值
+## 當 AI 向你要一個值
 
-有些功能需要只有你能提供的東西，例如電子郵件服務的金鑰。這時會開啟一個對話框，列出該值的名稱與用途。輸入該值並點選 **Provide and continue**：它會同時儲存為開發與上線的值，builder 繼續進行。點選 **Not now** 可以延後。這時對話中會說明 builder 需要該值，並附上 **Provide** 按鈕。已核准的計畫要求、而你還沒提供的值，也會列在 **Environment** 頂部的 **Requested by the build** 底下，並附有 **View request** 按鈕。計畫的部分，見 [核准計畫](/zh-tw/agent/approve-plan/)。
+有些功能需要只有你能提供的東西，例如電子郵件服務的金鑰。這時會開啟一個對話框，列出該值的名稱與用途。輸入該值並點選 **Provide and continue**：它會同時儲存為開發與上線的值，AI 繼續進行。點選 **Not now** 可以延後。這時對話中會說明 AI 需要該值，並附上 **Provide** 按鈕。已核准的計畫要求、而你還沒提供的值，也會列在 **Environment** 頂部的 **Requested by the build** 底下，並附有 **View request** 按鈕。計畫的部分，見 [核准計畫](/zh-tw/agent/approve-plan/)。
 
 ## 注意事項
 
-- 螢幕截圖中的值是 builder 自己建立的：網站名稱，以及一個公開的錢包連線 id。它只會詢問它無從得知的東西。
-- 你永遠不需要把機密值貼進對話。請使用 **Environment**，或 builder 開啟的對話框。
+- 螢幕截圖中的值是 AI 自己建立的：網站名稱，以及一個公開的錢包連線 id。它只會詢問它無從得知的東西。
+- 你永遠不需要把機密值貼進對話。請使用 **Environment**，或 AI 開啟的對話框。
 - 可能需要值的功能（例如電子郵件），在 [你的網站能做什麼](/zh-tw/build/what-your-site-can-do/) 中說明。
 
 下一步：[讓網站上線](/zh-tw/build/go-live/)。

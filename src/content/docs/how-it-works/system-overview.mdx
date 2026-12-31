@@ -21,13 +21,13 @@ OpenStep turns a sentence into a running full-stack App. This page shows the mai
 
 | Part | What it does |
 |---|---|
-| Users and visitors | Builders who chat with an Agent, instructors who run a class, learners who use a published App. |
-| Edge | Receives every request over HTTPS and routes it by domain: the builder site or a published App. |
+| Users and visitors | People who build by chatting with an Agent, instructors who run a class, learners who use a published App. |
+| Edge | Receives every request over HTTPS and routes it by domain: OpenStep Studio or a published App. |
 | Platform services | The web UI and the API: sign-in, Agents, conversations, Publish and the course pages. |
 | Platform database | PostgreSQL. Holds Agents, conversations, every turn and every build run. |
 | Agent framework | Product → Agent → App. A frozen Product version fixes the rules, method and Skills; an Agent created from it has a control plane, which holds its conversation and plan, and one or more Apps. |
 | Build orchestration | Runs a big request as a plan: plan, human approval, then build · check · review · fix for each task, then a final review. |
-| Builder sandbox | One isolated container per Agent. It gets the code on loan for each turn and hands it back. It holds no keys and no git history. |
+| AI sandbox | One isolated container per Agent. It gets the code on loan for each turn and hands it back. It holds no keys and no git history. |
 | Model gateway | Every model call goes through the platform, which picks a model tier per task — frontier models such as GPT-6, Opus and DeepSeek. |
 | App runtime | Preview while you build, live once you publish. The frontend is served as static files; the backend runs in an on-demand container. |
 | App database | Each App has its own data, with development and live kept apart. Publish always keeps data. |
@@ -42,8 +42,8 @@ The interactive diagram plays each of these step by step under **Guided views**.
 
 1. Someone types one sentence on an Agent.
 2. The platform checks the turn (permissions, balance, no build already running) and records it.
-3. The Agent framework assembles the instructions, Skills and MCP for this turn and lends the code to the builder sandbox.
-4. The builder calls a model through the model gateway, edits the code and checks the preview.
+3. The Agent framework assembles the instructions, Skills and MCP for this turn and lends the code to the AI sandbox.
+4. The AI calls a model through the model gateway, edits the code and checks the preview.
 5. When the turn ends, the code goes back to the platform, which commits it.
 
 ### Learner: taking a course
@@ -62,6 +62,6 @@ The interactive diagram plays each of these step by step under **Guided views**.
 
 ## Design principles
 
-- **One structure for every Agent.** Every experience a user can start is an Agent Product. Authors freeze rules, method and Skills into a version; each turn the platform assembles them for the builder.
+- **One structure for every Agent.** Every experience a user can start is an Agent Product. Authors freeze rules, method and Skills into a version; each turn the platform assembles them for the AI.
 - **Two levels of control.** One sentence is one model tool loop. A big request is a plan the platform schedules step by step. All of an Agent's Apps go live together, and Publish never deletes data.
 - **A hard security boundary.** The sandbox only gets code on loan. Keys, git commits and upstream model keys stay on the platform, and outside account tokens are only used through the platform.

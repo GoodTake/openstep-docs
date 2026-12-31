@@ -39,7 +39,7 @@ cd my-site
 openstep apps list
 ```
 
-`agent create` prints the new agent as JSON; its `id` is the agent ID. Without `--product`, the agent uses **Web builder**. `agent checkout` copies the agent's Apps into `apps/<app-key>/`; a new agent has one, usually `apps/app/`. The examples below use `app` as the App key; use the one `apps list` shows.
+`agent create` prints the new agent as JSON; its `id` is the agent ID. Without `--product`, the agent uses **Web app**. `agent checkout` copies the agent's Apps into `apps/<app-key>/`; a new agent has one, usually `apps/app/`. The examples below use `app` as the App key; use the one `apps list` shows.
 
 The App starts with a small working site and the platform files your code will use. You replace the site with yours in step 3 and keep the platform files.
 
@@ -141,7 +141,7 @@ Publish runs `functions/` exactly as you pushed it, without `npm install`. So pu
    const { express } = require('./vendor.cjs');
    ```
 
-Bundle again before you push whenever you add or update a package. Publish takes up to 128 MiB for all of `functions/`, `vendor.cjs` included, but keep every single file, `vendor.cjs` too, under 25 MiB: a larger file makes the App's preview on the work page and the builder's turns fail. Check that the App's `.gitignore` does not ignore `functions/vendor.cjs`, for example with a `*.cjs` line: push leaves out the files it ignores, so the bundle would never reach the platform.
+Bundle again before you push whenever you add or update a package. Publish takes up to 128 MiB for all of `functions/`, `vendor.cjs` included, but keep every single file, `vendor.cjs` too, under 25 MiB: a larger file makes the App's preview on the work page and the AI's turns fail. Check that the App's `.gitignore` does not ignore `functions/vendor.cjs`, for example with a `*.cjs` line: push leaves out the files it ignores, so the bundle would never reach the platform.
 
 ## 4. Run it on your computer
 
@@ -423,6 +423,6 @@ The App's live address is `https://app-<id>.openstep.academy`, where `<id>` is t
 
 - AI calls, emails, on-chain actions and the time your published App runs are charged in SSU to the agent's owner. See [The Billing page](/account/balance/).
 - `openstep pull` and every push put the platform's current version of the platform files back into your folder. Edit your own files and import from the platform ones.
-- Once your site is in the App, you can also change it from the chat on the work page or with `openstep agent chat`. The builder works on the same code.
+- Once your site is in the App, you can also change it from the chat on the work page or with `openstep agent chat`. The AI works on the same code.
 
 Next: [What is SSU](/account/what-is-ssu/).

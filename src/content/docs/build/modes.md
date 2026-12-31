@@ -15,21 +15,21 @@ Every message you send runs in one of two modes. **Build** changes the site dire
 
 ## Build
 
-The builder reads your request, changes the site, checks its work and tells you what it did. It does not write a plan or wait for approval, even for the first message. It looks at every App in the agent and decides which ones to change. The changes appear in Preview. The live site stays as it is until you **Publish**.
+The AI reads your request, changes the site, checks its work and tells you what it did. It does not write a plan or wait for approval, even for the first message. It looks at every App in the agent and decides which ones to change. The changes appear in Preview. The live site stays as it is until you **Publish**.
 
 Use **Build** when you know what you want and the change is small or clear: a first small site like the coffee shop, a new page, a different heading, another opening time.
 
 ## Brainstorm
 
-The builder asks you questions, in one or more rounds. It then drafts a plan and stops until you approve it. After you approve, it builds the plan task by task, checks each task, and finishes with a final review, ready to **Publish**. See [Answer its questions](/agent/answer-questions/) for the questions and [Approve the plan](/agent/approve-plan/) for the plan.
+The AI asks you questions, in one or more rounds. It then drafts a plan and stops until you approve it. After you approve, it builds the plan task by task, checks each task, and finishes with a final review, ready to **Publish**. See [Answer its questions](/agent/answer-questions/) for the questions and [Approve the plan](/agent/approve-plan/) for the plan.
 
 Use **Brainstorm** when the idea is still open, or the site is big enough to want a plan, for example a coffee shop that also takes orders and sends confirmation emails.
 
-A small edit that only changes existing text, names, numbers, colors or images needs no plan. Even in **Brainstorm** the builder makes it at once.
+A small edit that only changes existing text, names, numbers, colors or images needs no plan. Even in **Brainstorm** the AI makes it at once.
 
 ## Good to know
 
-- You can change the mode between messages, but not while the builder is working. The chip is greyed out until the turn ends.
+- You can change the mode between messages, but not while the AI is working. The chip is greyed out until the turn ends.
 - A **Brainstorm** build has its own controls, **Pause** and **Stop**, and its own progress. See [Follow progress](/build/progress/).
 - You can start in **Build** and switch to **Brainstorm** later when a change turns out bigger than you thought.
 

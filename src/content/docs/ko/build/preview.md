@@ -7,7 +7,7 @@ sidebar:
 
 **Preview**는 작업 페이지의 오른쪽 영역입니다. 사이트의 현재 모습을 보여 주므로, 다른 사람이 보기 전에 직접 눌러 보며 써 볼 수 있습니다.
 
-1. 오른쪽 위의 **Preview**를 클릭합니다. builder가 작업하는 동안에는 **Building your The Cozy Coffee Table…** 카드가, 이어서 **Opening your The Cozy Coffee Table…** 카드가 보이고, 그다음에 사이트가 나타납니다.
+1. 오른쪽 위의 **Preview**를 클릭합니다. AI가 작업하는 동안에는 **Building your The Cozy Coffee Table…** 카드가, 이어서 **Opening your The Cozy Coffee Table…** 카드가 보이고, 그다음에 사이트가 나타납니다.
 2. 페이지 선택기로 페이지를 고릅니다. 선택기는 **Home**에서 시작합니다. 커피숍에는 **Home**, **Menu**, **Book a table**이 나열됩니다.
 3. 기기 선택기에서 **Desktop** 또는 **Mobile**을 골라 두 크기 중 하나로 사이트를 봅니다.
 4. 방문자가 쓰는 것처럼 사이트를 씁니다. **Book a table**에서 양식을 채우고 **Book a table**을 클릭하면, 사이트가 예약을 저장하고 확인 화면을 보여 줍니다.

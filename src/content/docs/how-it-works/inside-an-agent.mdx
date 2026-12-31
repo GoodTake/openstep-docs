@@ -7,7 +7,7 @@ sidebar:
 
 import ArchDiagram from '../../../components/ArchDiagram.astro';
 
-An Agent is set up by a frozen Agent Product version. At its center is the **builder**: an AI loop that thinks, acts with tools and checks the result. Around it sit what it reads, the models it reasons with, and what it can call. What it produces are Apps.
+An Agent is set up by a frozen Agent Product version. At its center is **the AI**: a loop that thinks, acts with tools and checks the result. Around it sit what it reads, the models it reasons with, and what it can call. What it produces are Apps.
 
 <ArchDiagram
   src="/architecture/en/agent.html"
@@ -17,9 +17,9 @@ An Agent is set up by a frozen Agent Product version. At its center is the **bui
   ratio="16 / 10"
 />
 
-## The builder
+## The AI
 
-The builder works inside the Agent's isolated sandbox. In each turn it thinks with a model, acts with tools and looks at what happened, again and again until the job is done. Then it hands the code back to the platform.
+The AI works inside the Agent's isolated sandbox. In each turn it thinks with a model, acts with tools and looks at what happened, again and again until the job is done. Then it hands the code back to the platform.
 
 ## Context and memory
 
@@ -33,11 +33,11 @@ There is no hidden notebook: long-term memory is the code itself plus these file
 
 ## Models
 
-Every model call goes through the platform's model router, which picks a tier for each task. The builder works with frontier models such as **GPT-6**, **Opus** and **DeepSeek**. Upstream model keys never enter the sandbox.
+Every model call goes through the platform's model router, which picks a tier for each task. The AI works with frontier models such as **GPT-6**, **Opus** and **DeepSeek**. Upstream model keys never enter the sandbox.
 
 ## Skills
 
-Skills are written know-how. The builder reads one only when the task needs it. The base set and the product's own Skills are mirrored in on every turn.
+Skills are written know-how. The AI reads one only when the task needs it. The base set and the product's own Skills are mirrored in on every turn.
 
 | Skill | Helps with |
 |---|---|
@@ -56,7 +56,7 @@ Skills are written know-how. The builder reads one only when the task needs it. 
 
 ## MCP
 
-MCP servers give the builder read-only tools on outside systems. The platform calls them on the builder's behalf, so account tokens never enter the sandbox.
+MCP servers give the AI read-only tools on outside systems. The platform calls them on the AI's behalf, so account tokens never enter the sandbox.
 
 | MCP | Used for |
 |---|---|
@@ -89,7 +89,7 @@ An Agent has one or more Apps. Each App has its own:
 - **Backend** — an on-demand container that starts on the first request.
 - **Database** — development and live kept apart. Publish always keeps data.
 - **Contracts** — on Base, deployed by the Agent's owner.
-- **Code and preview** — the builder edits the code in the sandbox and runs it in the preview.
+- **Code and preview** — the AI edits the code in the sandbox and runs it in the preview.
 
 ## Who keeps it in check
 
@@ -101,6 +101,6 @@ An Agent has one or more Apps. Each App has its own:
 
 The interactive diagram plays these under **Guided views**:
 
-- **Florist: one sentence to a paying app.** "Build a flower shop where customers pay in SSU and get coupons." The builder reads its instructions and plan, reasons with a model, reads the Wallet & pay, Data and Contracts Skills, edits files and runs commands, and ships a frontend, backend, database and coupon contract.
-- **Build a page from a design.** "Build the home page from the Figma file and the Linear ticket." Through MCP the builder reads the design and the ticket, follows the UI design and Design Skills, edits files and checks the preview with Playwright.
-- **Add a product video.** "Add a 30-second intro video to the home page." The builder reads the HyperFrames, AI video and AI & images Skills, renders the video and adds it to the frontend.
+- **Florist: one sentence to a paying app.** "Build a flower shop where customers pay in SSU and get coupons." The AI reads its instructions and plan, reasons with a model, reads the Wallet & pay, Data and Contracts Skills, edits files and runs commands, and ships a frontend, backend, database and coupon contract.
+- **Build a page from a design.** "Build the home page from the Figma file and the Linear ticket." Through MCP the AI reads the design and the ticket, follows the UI design and Design Skills, edits files and checks the preview with Playwright.
+- **Add a product video.** "Add a 30-second intro video to the home page." The AI reads the HyperFrames, AI video and AI & images Skills, renders the video and adds it to the frontend.

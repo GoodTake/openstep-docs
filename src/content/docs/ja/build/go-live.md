@@ -7,7 +7,7 @@ sidebar:
 
 **Publish** は、Preview で見ているものを、独自のアドレスを持つ公開サイトにします。agent のすべての App をまとめて公開し、実行できるのはオーナーだけです。公開するまで、サイトは Preview の中にしかありません。
 
-1. builder の作業が終わるまで待ちます。作業中は、ヘッダーの **Publish** がグレー表示です。
+1. AI の作業が終わるまで待ちます。作業中は、ヘッダーの **Publish** がグレー表示です。
 2. ヘッダーの **Publish** をクリックします。ダイアログ **Publish your agent** が開き、**Every app of this agent goes live together.** と表示されます。次に起きること（**Check**、**Build**、**Go live**）と、**Publish 1 app · Data and learner progress stay as they are.** のような行が表示されます。各 App は状態付きで一覧され、初回の公開では **Not live yet**、2 回目以降は **Code changed** または **No changes** です。
 3. ダイアログの **Publish** をクリックします。**Check your agent**、**Build and test every app**、**Switch every app live together** のステップがあるカードで進行が追えます。実行中も作業を続けられます。ある App では約 2 分かかりました。
 4. 完了すると、カードに **Your agent is live** と App のアドレス、開くボタン、コピーするボタンが表示されます。
@@ -21,7 +21,7 @@ sidebar:
 ## Publish がすること、しないこと
 
 - すべての App がまとめて公開されます。どれか 1 つの App が失敗すると、Publish 全体が失敗し、何も変わらず、公開中のサイトはそのままです。ステータスには何が問題だったかが書かれ、**The live version did not change.** で終わります。
-- チェックで App に問題が見つかった場合、builder が自分で修正して再度公開することがあります。値など、あなたから必要なものがあるときは、ステータスに **Publishing waits for you.** と表示されます。
+- チェックで App に問題が見つかった場合、AI が自分で修正して再度公開することがあります。値など、あなたから必要なものがあるときは、ステータスに **Publishing waits for you.** と表示されます。
 - Publish はデータと学習者の進捗を保持し、新しいセッションを始めることもありません。予約など、公開中のレコードは残ります。更新によってデータが消える場合、たとえば新しいバージョンにはもうないテーブルやフィールドがあるときは、公開する前に Publish ダイアログが警告します。そのように削除されたデータは、元に戻せません。
 - 公開後も、Preview は引き続き下書きです。あとの変更は、もう一度公開するまで公開中のサイトには届きません。
 - サイトを開ける人（**Anyone with the link** か **Learners only**）は、agent の設定です。[公開と共有](/ja/agent/publish-and-share/) を参照してください。

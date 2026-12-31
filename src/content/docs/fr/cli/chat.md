@@ -1,17 +1,17 @@
 ---
 title: Discuter depuis le terminal
-description: Parlez au builder, répondez à ses questions, approuvez les plans, et mettez en pause ou arrêtez une construction sans quitter le terminal.
+description: Parlez à l'IA, répondez à ses questions, approuvez les plans, et mettez en pause ou arrêtez une construction sans quitter le terminal.
 sidebar:
   order: 4
 ---
 
-`openstep agent chat` envoie un message au builder de l'agent, le même builder que celui avec lequel vous parlez sur la page de travail. La CLI affiche le tour au fur et à mesure. Elle s'arrête quand le tour se termine, ou quand le builder a besoin de quelque chose de votre part : une question, un plan à approuver ou une valeur à fournir.
+`openstep agent chat` envoie un message à l'IA de l'agent, la même que celle avec laquelle vous parlez sur la page de travail. La CLI affiche le tour au fur et à mesure. Elle s'arrête quand le tour se termine, ou quand l'IA a besoin de quelque chose de votre part : une question, un plan à approuver ou une valeur à fournir.
 
 Vous devez être propriétaire ou éditeur de l'agent. Les constructions coûtent du SSU, comme sur la page de travail.
 
 ## Envoyer un message
 
-1. Choisissez un mode. Utilisez `brainstorm` pour d'abord discuter de ce que vous voulez. Utilisez `build` pour laisser le builder modifier l'agent tout de suite. Voir [Build et Brainstorm](/fr/build/modes/).
+1. Choisissez un mode. Utilisez `brainstorm` pour d'abord discuter de ce que vous voulez. Utilisez `build` pour laisser l'IA modifier l'agent tout de suite. Voir [Build et Brainstorm](/fr/build/modes/).
 
    ```sh
    openstep agent chat "Add a page where guests can book a table" --mode brainstorm
@@ -19,7 +19,7 @@ Vous devez être propriétaire ou éditeur de l'agent. Les constructions coûten
 
    Sans `--mode`, le message s'exécute en `build`.
 
-2. Pour indiquer au builder l'App et le fichier que vous regardez, ajoutez `--app` et `--path`. C'est une indication, pas une limite. Le builder peut aussi modifier d'autres Apps.
+2. Pour indiquer à l'IA l'App et le fichier que vous regardez, ajoutez `--app` et `--path`. C'est une indication, pas une limite. L'IA peut aussi modifier d'autres Apps.
 
    ```sh
    openstep agent chat "Make this header sticky" --mode build --app web --path src/App.tsx
@@ -29,7 +29,7 @@ Vous devez être propriétaire ou éditeur de l'agent. Les constructions coûten
 
 ## Répondre aux questions
 
-En Brainstorm, le builder pose une série de questions. L'événement de question dans la sortie contient un ID de requête.
+En Brainstorm, l'IA pose une série de questions. L'événement de question dans la sortie contient un ID de requête.
 
 ```sh
 openstep agent question --turn <turn-id> --request <request-id> --answers '[["Option A"],["Yes"]]'
@@ -39,7 +39,7 @@ openstep agent question --turn <turn-id> --request <request-id> --answers '[["Op
 
 ## Approuver le plan
 
-Quand le builder présente un plan qui attend votre décision, la sortie inclut le plan et son hash. Approuvez-le, ou demandez des changements.
+Quand l'IA présente un plan qui attend votre décision, la sortie inclut le plan et son hash. Approuvez-le, ou demandez des changements.
 
 ```sh
 openstep agent plan approve --hash <plan-hash>
@@ -62,7 +62,7 @@ Pour en fournir une, exécutez la commande suivante et saisissez la valeur quand
 openstep agent plan value <name> --app <app-key>
 ```
 
-Le builder peut aussi s'arrêter et demander une entrée au milieu d'une construction. Répondez avec l'ID de la demande d'entrée figurant dans la sortie :
+L'IA peut aussi s'arrêter et demander une entrée au milieu d'une construction. Répondez avec l'ID de la demande d'entrée figurant dans la sortie :
 
 ```sh
 openstep agent input <input-request-id> --choice <option>
@@ -104,7 +104,7 @@ openstep agent chat --history true
 
 ## À savoir
 
-- Quand le builder a terminé, exécutez `openstep pull` pour amener ses changements dans votre dossier. Ne poussez vos propres modifications qu'ensuite. Voir [Push et publication](/fr/cli/push-publish/).
+- Quand l'IA a terminé, exécutez `openstep pull` pour amener ses changements dans votre dossier. Ne poussez vos propres modifications qu'ensuite. Voir [Push et publication](/fr/cli/push-publish/).
 - Ajoutez `--json` pour obtenir un seul résultat lisible par une machine au lieu du flux.
 
 Suite : [Exécuter des apps en local](/fr/cli/dev/).

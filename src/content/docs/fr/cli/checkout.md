@@ -23,9 +23,9 @@ Passez cette partie si vous avez déjà l'agent voulu.
    openstep agent create "My Agent" --product <product-key>
    ```
 
-   Omettez `--product` pour partir de Web builder. Ajoutez `--workspace <workspace-slug>` pour créer l'agent dans un workspace d'équipe.
+   Omettez `--product` pour partir de Web app. Ajoutez `--workspace <workspace-slug>` pour créer l'agent dans un workspace d'équipe.
 
-Créer un agent n'envoie aucun message au builder. La commande vous donne l'ID de l'agent. L'agent se met au travail quand vous [discutez avec lui](/fr/cli/chat/).
+Créer un agent n'envoie aucun message à l'IA. La commande vous donne l'ID de l'agent. L'agent se met au travail quand vous [discutez avec lui](/fr/cli/chat/).
 
 ## Récupérer l'agent
 

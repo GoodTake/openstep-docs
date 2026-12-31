@@ -39,7 +39,7 @@ cd my-site
 openstep apps list
 ```
 
-`agent create`는 새 Agent를 JSON으로 출력하며, 그 안의 `id`가 Agent ID입니다. `--product`를 쓰지 않으면 Agent는 **Web builder**를 사용합니다. `agent checkout`은 Agent의 앱들을 `apps/<app-key>/`로 복사하며, 새 Agent에는 앱이 하나 있고 보통 `apps/app/`입니다. 아래 예시는 앱 키로 `app`을 씁니다. `apps list`에 나온 키를 사용하세요.
+`agent create`는 새 Agent를 JSON으로 출력하며, 그 안의 `id`가 Agent ID입니다. `--product`를 쓰지 않으면 Agent는 **Web app**을 사용합니다. `agent checkout`은 Agent의 앱들을 `apps/<app-key>/`로 복사하며, 새 Agent에는 앱이 하나 있고 보통 `apps/app/`입니다. 아래 예시는 앱 키로 `app`을 씁니다. `apps list`에 나온 키를 사용하세요.
 
 앱은 작게 동작하는 사이트와, 내 코드가 쓸 플랫폼 파일을 가진 채로 시작합니다. 3단계에서 사이트를 내 것으로 바꾸고, 플랫폼 파일은 그대로 둡니다.
 
@@ -141,7 +141,7 @@ Publish는 `functions/`를 푸시한 그대로 실행하며 `npm install`을 하
    const { express } = require('./vendor.cjs');
    ```
 
-패키지를 추가하거나 업데이트할 때마다 푸시하기 전에 다시 번들로 묶으세요. Publish는 `vendor.cjs`를 포함한 `functions/` 전체를 최대 128 MiB까지 받지만, 파일 하나하나는 `vendor.cjs`까지 포함해 25 MiB 미만으로 유지하세요. 그보다 큰 파일이 있으면 작업 페이지에서 앱의 Preview와 builder의 턴이 실패합니다. 앱의 `.gitignore`가 `*.cjs` 같은 줄로 `functions/vendor.cjs`를 무시하고 있지 않은지 확인하세요. 푸시는 무시되는 파일을 빼고 올리므로, 그러면 번들이 플랫폼에 닿지 않습니다.
+패키지를 추가하거나 업데이트할 때마다 푸시하기 전에 다시 번들로 묶으세요. Publish는 `vendor.cjs`를 포함한 `functions/` 전체를 최대 128 MiB까지 받지만, 파일 하나하나는 `vendor.cjs`까지 포함해 25 MiB 미만으로 유지하세요. 그보다 큰 파일이 있으면 작업 페이지에서 앱의 Preview와 AI의 턴이 실패합니다. 앱의 `.gitignore`가 `*.cjs` 같은 줄로 `functions/vendor.cjs`를 무시하고 있지 않은지 확인하세요. 푸시는 무시되는 파일을 빼고 올리므로, 그러면 번들이 플랫폼에 닿지 않습니다.
 
 ## 4. 내 컴퓨터에서 실행하기
 
@@ -423,6 +423,6 @@ openstep status <operation-id>
 
 - AI 호출, 이메일, 온체인 동작, 그리고 게시한 앱이 실행되는 시간은 Agent 소유자에게 SSU로 청구됩니다. [Billing 페이지](/ko/account/balance/)을 참고하세요.
 - `openstep pull`과 모든 푸시는 플랫폼 파일을 플랫폼의 현재 버전으로 내 폴더에 되돌려 놓습니다. 내 파일을 편집하고, 플랫폼 파일에서는 가져와서 쓰세요.
-- 사이트가 앱 안에 들어간 뒤에는 작업 페이지의 채팅이나 `openstep agent chat`으로도 바꿀 수 있습니다. builder는 같은 코드를 작업합니다.
+- 사이트가 앱 안에 들어간 뒤에는 작업 페이지의 채팅이나 `openstep agent chat`으로도 바꿀 수 있습니다. AI는 같은 코드를 작업합니다.
 
 다음: [SSU란](/ko/account/what-is-ssu/).

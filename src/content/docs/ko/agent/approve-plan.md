@@ -35,7 +35,7 @@ sidebar:
 2. 값을 입력합니다. 비밀 값은 입력하는 동안 가려집니다.
 3. **Provide and continue**를 클릭합니다. 빌드가 저절로 이어집니다.
 
-**Not now**를 클릭하면 빌드는 기다립니다. 채팅에는 “The builder needs … to continue.”라는 메모와, 대화 상자를 다시 여는 **Provide** 버튼이 남습니다. 아직 입력하지 않은 값은 Console → **Environment**의 **Requested by the build** 아래에도 나열됩니다.
+**Not now**를 클릭하면 빌드는 기다립니다. 채팅에는 “The AI needs … to continue.”라는 메모와, 대화 상자를 다시 여는 **Provide** 버튼이 남습니다. 아직 입력하지 않은 값은 Console → **Environment**의 **Requested by the build** 아래에도 나열됩니다.
 
 가끔은 값 대신 몇 가지 선택지 중에서 고르라고 묻기도 합니다. 이때는 “Or write your own answer”라고 적힌 상자에 직접 답을 쓸 수 있습니다.
 

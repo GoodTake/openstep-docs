@@ -18,7 +18,7 @@ The Marketplace lists ready-made agents. Each one is made for a kind of job: it 
 
    ![The New agent page with Health & fitness picked, a first message typed and Brainstorm selected.](/images/start/create-agent-1.webp)
 
-The agent is created and the builder gives it a name, here Three Day Strength. Its work page opens at once with your message already sent. The chat is on the left and the App view, with **Preview** and **Data**, is on the right. The agent starts reading your message, and its first questions arrive a few minutes later.
+The agent is created and the AI gives it a name, here Three Day Strength. Its work page opens at once with your message already sent. The chat is on the left and the App view, with **Preview** and **Data**, is on the right. The agent starts reading your message, and its first questions arrive a few minutes later.
 
 ## Good to know
 

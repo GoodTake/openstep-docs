@@ -35,7 +35,7 @@ Some plans need something only you can give, such as an API key or a payout wall
 2. Type the value. A secret is hidden as you type.
 3. Click **Provide and continue**. The build goes on by itself.
 
-If you click **Not now**, the build waits. The chat keeps a note, "The builder needs … to continue.", with a **Provide** button that opens the dialog again. Values still waiting for you are also listed under **Requested by the build** in Console → **Environment**.
+If you click **Not now**, the build waits. The chat keeps a note, "The AI needs … to continue.", with a **Provide** button that opens the dialog again. Values still waiting for you are also listed under **Requested by the build** in Console → **Environment**.
 
 Sometimes it asks you to choose between a few options instead, and you can write your own answer in the box that says "Or write your own answer".
 

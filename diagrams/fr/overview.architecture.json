@@ -137,7 +137,7 @@
     {
       "id": "sandbox",
       "type": "cloud",
-      "label": "Bac à sable builder",
+      "label": "Bac à sable de l'IA",
       "sublabel": "Un conteneur par Agent",
       "pos": [
         890,

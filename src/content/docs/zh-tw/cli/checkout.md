@@ -23,9 +23,9 @@ sidebar:
    openstep agent create "My Agent" --product <product-key>
    ```
 
-   省略 `--product` 就會從 Web builder 開始。加上 `--workspace <workspace-slug>` 可在團隊工作區中建立 Agent。
+   省略 `--product` 就會從 Web app 開始。加上 `--workspace <workspace-slug>` 可在團隊工作區中建立 Agent。
 
-建立 Agent 並不會向 builder 送出訊息。指令會給你 Agent 的 ID。當你[與它對話](/zh-tw/cli/chat/)時，Agent 才會開始工作。
+建立 Agent 並不會向 AI 送出訊息。指令會給你 Agent 的 ID。當你[與它對話](/zh-tw/cli/chat/)時，Agent 才會開始工作。
 
 ## 取出 Agent
 

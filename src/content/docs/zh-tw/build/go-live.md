@@ -7,7 +7,7 @@ sidebar:
 
 **Publish** 會把你在 Preview 看到的內容變成有自己網址的線上網站。它會讓 Agent 的每個 App 一起上線，而且只有擁有者能執行。在你發布之前，你的網站只存在於 Preview 中。
 
-1. 等 builder 完成。builder 工作時，標題列的 **Publish** 會呈現灰色。
+1. 等 AI 完成。AI 工作時，標題列的 **Publish** 會呈現灰色。
 2. 點選標題列的 **Publish**。對話框 **Publish your agent** 會開啟，並顯示 **Every app of this agent goes live together.** 它會列出接下來的步驟 **Check**、**Build** 和 **Go live**，以及像 **Publish 1 app · Data and learner progress stay as they are.** 這樣的一行。每個 App 都會連同狀態一起列出：第一次發布是 **Not live yet**，之後的發布則是 **Code changed** 或 **No changes**。
 3. 點選對話框中的 **Publish**。一張包含 **Check your agent**、**Build and test every app** 和 **Switch every app live together** 這幾個步驟的卡片會追蹤進度。執行期間你可以繼續工作。一個 App 大約花了兩分鐘。
 4. 完成後，一張卡片會顯示 **Your agent is live**，附上 App 的網址，以及開啟或複製網址的按鈕。
@@ -21,7 +21,7 @@ sidebar:
 ## Publish 做什麼、不做什麼
 
 - 每個 App 一起上線。只要有任何一個 App 失敗，整次 Publish 就失敗，什麼都不會改變，線上網站維持原樣。狀態會說明出了什麼問題，並以 **The live version did not change.** 結尾。
-- 如果檢查在某個 App 發現問題，builder 可以自己修好並再次發布。如果它需要你提供某樣東西，例如一個值，狀態會顯示 **Publishing waits for you.**
+- 如果檢查在某個 App 發現問題，AI 可以自己修好並再次發布。如果它需要你提供某樣東西，例如一個值，狀態會顯示 **Publishing waits for you.**
 - Publish 會保留你的資料與學習者的進度，而且絕不會開啟新的 session。訂位與其他上線的紀錄都會保留。如果更新會移除資料，例如新版本不再有的資料表或欄位，Publish 對話框會在你發布之前先提出警告，以這種方式移除的資料無法復原。
 - 發布之後，Preview 繼續作為你的草稿。之後的變更在你再次發布之前，不會到達線上網站。
 - 誰可以開啟網站，**Anyone with the link** 或 **Learners only**，是 Agent 的設定。見 [發布與分享](/zh-tw/agent/publish-and-share/)。

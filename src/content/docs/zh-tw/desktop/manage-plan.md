@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-這些都在 [Billing 頁面](https://builder.openstep.academy/plan) 完成。在 builder 裡開啟帳號選單，選擇 **Billing**。和錢有關的完整規則在 [退款與取消](/zh-tw/legal/refunds/)。
+這些都在 [Billing 頁面](https://builder.openstep.academy/plan) 完成。在 OpenStep Studio 裡開啟帳號選單，選擇 **Billing**。和錢有關的完整規則在 [退款與取消](/zh-tw/legal/refunds/)。
 
 | 你想要 | 什麼時候生效 | 你要付多少 |
 | --- | --- | --- |

@@ -21,7 +21,7 @@ Quand vous changez de formule, et parfois quand OpenStep le met à jour ou le r�
 Oui. Poussez souvent votre code vers un hébergeur Git. Les sauvegardes d'OpenStep servent à réparer une machine en panne. Vous ne pouvez pas les ouvrir vous-même.
 
 **Puis-je utiliser Desktop sans formule payante ?**  
-Non. Desktop a besoin d'un ordinateur cloud, et seules les formules payantes en comprennent un. Sans formule, vous pouvez utiliser tout ce qu'offre le [builder web](/fr/start/what-is/) et payer à l'usage. Les formules sont dans [Qu'est-ce qu'OpenStep Desktop](/fr/desktop/what-is/#quelles-formules-lincluent).
+Non. Desktop a besoin d'un ordinateur cloud, et seules les formules payantes en comprennent un. Sans formule, vous pouvez utiliser tout ce qu'offre [OpenStep Studio](/fr/start/what-is/) et payer à l'usage. Les formules sont dans [Qu'est-ce qu'OpenStep Desktop](/fr/desktop/what-is/#quelles-formules-lincluent).
 
 **Comment payer une formule ?**  
 Par carte ou avec le SSU que vous avez acheté, chaque mois jusqu'à ce que vous annuliez. Au moment de l'achat, la page indique laquelle des deux façons vous pouvez utiliser. Voir [Choisir une formule et se connecter](/fr/desktop/connect/#choisir-une-formule).

@@ -20,7 +20,7 @@ Il n'y a plus d'étape Deploy séparée pour le back-end. Les valeurs de dévelo
 
 - Les valeurs **Frontend** sont intégrées à la page web. Chaque visiteur peut les lire : ne mettez donc ici que des choses publiques, comme le nom du site. Leurs noms commencent par `VITE_`, et le formulaire ajoute le préfixe pour vous.
 - Les valeurs **Backend** restent sur le serveur et n'arrivent jamais au navigateur. Les clés pour des services extérieurs vont ici.
-- Les valeurs **Builder** sont des variables que le builder peut lire pendant qu'il construit. Les secrets ne sont jamais disponibles pour le builder.
+- Les valeurs **AI** sont des variables que l'IA peut lire pendant qu'elle construit. Les secrets ne sont jamais disponibles pour l'IA.
 
 ## Variable ou secret
 
@@ -33,14 +33,14 @@ Une **Variable** peut être relue après son enregistrement. Un **Secret** est e
 - Les secrets **Production** sont **Available to the live backend runtime** dès que vous les enregistrez. Un secret ne fait jamais partie d'une version publiée : [revenir en arrière](/fr/build/go-live/) ne ramène donc pas un ancien secret.
 - Le propriétaire et les éditeurs définissent les valeurs de développement. Seul le propriétaire change les valeurs en ligne.
 
-## Quand le builder demande une valeur
+## Quand l'IA demande une valeur
 
-Certaines fonctions ont besoin de quelque chose que vous seul pouvez donner, comme une clé pour un service d'e-mail. Dans ce cas, une boîte de dialogue s'ouvre avec le nom de la valeur et son utilité. Saisissez la valeur et cliquez sur **Provide and continue** : elle est enregistrée pour le développement et la mise en ligne, et le builder continue. Cliquez sur **Not now** pour repousser. Le chat indique alors que le builder a besoin de la valeur, avec un bouton **Provide**. Une valeur qu'un plan approuvé a demandée et que vous n'avez pas encore donnée est aussi listée sous **Requested by the build** en haut d'**Environment**, avec un bouton **View request**. Pour les plans, voir [Approuver le plan](/fr/agent/approve-plan/).
+Certaines fonctions ont besoin de quelque chose que vous seul pouvez donner, comme une clé pour un service d'e-mail. Dans ce cas, une boîte de dialogue s'ouvre avec le nom de la valeur et son utilité. Saisissez la valeur et cliquez sur **Provide and continue** : elle est enregistrée pour le développement et la mise en ligne, et l'IA continue. Cliquez sur **Not now** pour repousser. Le chat indique alors que l'IA a besoin de la valeur, avec un bouton **Provide**. Une valeur qu'un plan approuvé a demandée et que vous n'avez pas encore donnée est aussi listée sous **Requested by the build** en haut d'**Environment**, avec un bouton **View request**. Pour les plans, voir [Approuver le plan](/fr/agent/approve-plan/).
 
 ## À savoir
 
-- Le builder a lui-même créé les valeurs de la capture d'écran : le nom du site et un identifiant public de connexion de wallet. Il ne vous demande que ce qu'il ne peut pas savoir.
-- Vous n'avez jamais besoin de coller un secret dans le chat. Utilisez **Environment**, ou la boîte de dialogue que le builder ouvre.
+- L'IA a créé elle-même les valeurs de la capture d'écran : le nom du site et un identifiant public de connexion de wallet. Elle ne vous demande que ce qu'elle ne peut pas savoir.
+- Vous n'avez jamais besoin de coller un secret dans le chat. Utilisez **Environment**, ou la boîte de dialogue que l'IA ouvre.
 - Les fonctions qui peuvent avoir besoin d'une valeur, comme l'e-mail, sont décrites dans [Ce que votre site peut faire](/fr/build/what-your-site-can-do/).
 
 Suite : [Mettre en ligne](/fr/build/go-live/).

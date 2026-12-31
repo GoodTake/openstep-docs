@@ -18,7 +18,7 @@ Le Marketplace liste des agents prêts à l'emploi. Chacun est conçu pour un ty
 
    ![La page New agent avec Health & fitness choisi, un premier message saisi et Brainstorm sélectionné.](/images/start/create-agent-1.webp)
 
-L'agent est créé et le builder lui donne un nom, ici Three Day Strength. Sa page de travail s'ouvre aussitôt, avec votre message déjà envoyé. Le chat est à gauche, et la vue de l'App, avec **Preview** et **Data**, est à droite. L'agent commence à lire votre message, et ses premières questions arrivent quelques minutes plus tard.
+L'agent est créé et l'IA lui donne un nom, ici Three Day Strength. Sa page de travail s'ouvre aussitôt, avec votre message déjà envoyé. Le chat est à gauche, et la vue de l'App, avec **Preview** et **Data**, est à droite. L'agent commence à lire votre message, et ses premières questions arrivent quelques minutes plus tard.
 
 ## À savoir
 

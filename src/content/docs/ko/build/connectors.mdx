@@ -21,7 +21,7 @@ Connector를 쓰면 사이트가 다른 서비스의 내 계정으로 일할 수
   ]}
 />
 
-builder가 채팅에서 카드로 연결을 요청할 수도 있습니다. 카드의 **Connect**를 누르면 시작합니다.
+AI가 채팅에서 카드로 연결을 요청할 수도 있습니다. 카드의 **Connect**를 누르면 시작합니다.
 
 ## 키는 어디에 있나
 
@@ -92,7 +92,7 @@ builder가 채팅에서 카드로 연결을 요청할 수도 있습니다. 카�
 
 ## 거래 Connector
 
-거래 Connector를 쓰면 builder와 사이트가 거래소의 내 계정으로 일할 수 있습니다. 잔고와 포지션을 읽고, 주문을 내고, 청산합니다. 내 거래소 계정은 **Plugins & connections**에서 연결합니다. 거래소 페이지나 지갑으로 승인하거나, OKX와 Binance라면 내 계정의 API key를 연결 양식에 붙여 넣습니다. 키는 채팅이나 코드에 들어가지 않습니다.
+거래 Connector를 쓰면 AI와 사이트가 거래소의 내 계정으로 일할 수 있습니다. 잔고와 포지션을 읽고, 주문을 내고, 청산합니다. 내 거래소 계정은 **Plugins & connections**에서 연결합니다. 거래소 페이지나 지갑으로 승인하거나, OKX와 Binance라면 내 계정의 API key를 연결 양식에 붙여 넣습니다. 키는 채팅이나 코드에 들어가지 않습니다.
 
 <Flow
   numbered
@@ -100,23 +100,23 @@ builder가 채팅에서 카드로 연결을 요청할 수도 있습니다. 카�
     { title: 'Connect 누르기', text: 'Console → Plugins & connections.' },
     { title: '승인하거나 키 입력', text: '거래소에 로그인, 지갑으로 서명, 또는 API key를 붙여 넣습니다.' },
     { title: 'OpenStep이 연결', text: '승인 결과나 키를 암호화해서 보관합니다.', highlight: true },
-    { title: 'builder와 사이트가 거래', text: '잔고 읽기, 주문, 청산.' },
+    { title: 'AI와 사이트가 거래', text: '잔고 읽기, 주문, 청산.' },
   ]}
 />
 
 :::caution[주문은 실제입니다]
-Preview에서도 사이트는 연결된 계정으로 거래하고, 채팅에서는 요청하면 builder가 주문을 낼 수 있습니다. 만드는 동안에는 거래소에 데모 계정이나 테스트넷이 있으면 그것을 쓰세요.
+Preview에서도 사이트는 연결된 계정으로 거래하고, 채팅에서는 요청하면 AI가 주문을 낼 수 있습니다. 만드는 동안에는 거래소에 데모 계정이나 테스트넷이 있으면 그것을 쓰세요.
 :::
 
 연결에 **Needs reconnect**가 보이면 **Reconnect**를 눌러 다시 승인합니다.
 
 ## 플러그인: MCP servers
 
-플러그인은 채팅 중인 **builder**에게 도구를 더해 줍니다. 예를 들어 파트너 서비스의 데이터를 조회합니다. 플러그인은 플랫폼이 추가하고, Agent의 owner가 **Plugins & connections → MCP servers**에서 켭니다. 플랫폼이 제공할 때만 이 항목이 보입니다.
+플러그인은 채팅 중인 **AI**에게 도구를 더해 줍니다. 예를 들어 파트너 서비스의 데이터를 조회합니다. 플러그인은 플랫폼이 추가하고, Agent의 owner가 **Plugins & connections → MCP servers**에서 켭니다. 플랫폼이 제공할 때만 이 항목이 보입니다.
 
 <Flow
   steps={[
-    { title: '채팅 중인 builder', text: '작업에 필요할 때 도구를 호출합니다.' },
+    { title: '채팅 중인 AI', text: '작업에 필요할 때 도구를 호출합니다.' },
     { title: 'OpenStep', text: '도구가 켜져 있는지 확인하고 키를 붙입니다.', highlight: true },
     { title: 'MCP server', text: '데이터로 답합니다.' },
   ]}

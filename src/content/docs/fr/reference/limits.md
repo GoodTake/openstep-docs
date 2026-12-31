@@ -12,4 +12,4 @@ sidebar:
 - **Publish** met toutes les Apps d'un agent en ligne ensemble. Si une App échoue, rien ne change et la version en ligne reste telle qu'elle était.
 - Pour un domaine personnalisé, utilisez la cible DNS affichée sous **Domains** dans la **Console** à ce moment-là. Chaque App a ses propres domaines. Voir [Domaines](/fr/build/domains/).
 - L'exécution d'une app en ligne et la construction dépensent toutes deux du SSU. Voir [Qu'est-ce que le SSU](/fr/account/what-is-ssu/).
-- Ce site documente le produit builder. Ne traitez pas les spécifications d'ingénierie internes ni les notes de déploiement comme de la documentation utilisateur.
+- Ce site documente OpenStep Studio, OpenStep Desktop et la CLI OpenStep. Ne traitez pas les spécifications d'ingénierie internes ni les notes de déploiement comme de la documentation utilisateur.

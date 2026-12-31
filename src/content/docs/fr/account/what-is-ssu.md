@@ -7,7 +7,7 @@ sidebar:
 
 Le SSU est le jeton qu'OpenStep utilise. Vous en gardez un solde sur la plateforme, et quatre choses le dépensent :
 
-1. La construction. Chaque tour de travail du builder sur un agent est facturé en SSU.
+1. La construction. Chaque tour de travail de l'IA sur un agent est facturé en SSU.
 2. Les fonctions de plateforme que vos apps utilisent, comme les appels d'IA, l'e-mail et les opérations sur les contrats.
 3. L'exécution d'une app en ligne. Une fois un agent publié, le maintien en ligne de ses Apps est lui aussi débité de votre solde.
 4. Une formule mensuelle, si vous en choisissez une et la payez avec le SSU que vous avez acheté.

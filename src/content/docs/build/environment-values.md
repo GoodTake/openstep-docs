@@ -20,7 +20,7 @@ There is no separate Deploy step for the back end any more. Development values a
 
 - **Frontend** values are built into the web page. Every visitor can read them, so only put public things there, such as the site name. Names for these start with `VITE_`, and the form adds the prefix for you.
 - **Backend** values stay on the server and never reach the browser. Keys for outside services go here.
-- **Builder** values are variables that the builder can read while it builds. Secrets are never available to the builder.
+- **AI** values are variables that the AI can read while it builds. Secrets are never available to the AI.
 
 ## Variable or secret
 
@@ -33,14 +33,14 @@ A **Variable** can be read again after you save it. A **Secret** is write-only: 
 - **Production** secrets are **Available to the live backend runtime** as soon as you save them. A secret is never part of a published version, so [rolling back](/build/go-live/) does not bring an old one back.
 - The owner and editors set development values. Only the owner changes live values.
 
-## When the builder asks for a value
+## When the AI asks for a value
 
-Some features need something only you can give, such as a key for an email service. When that happens a dialog opens with the value's name and what it is for. Type the value and click **Provide and continue**: it is saved for development and live, and the builder carries on. Click **Not now** to put it off. The chat then says that the builder needs the value, with a **Provide** button. A value that an approved plan asked for and you have not given yet is also listed under **Requested by the build** at the top of **Environment**, with a **View request** button. For plans, see [Approve the plan](/agent/approve-plan/).
+Some features need something only you can give, such as a key for an email service. When that happens a dialog opens with the value's name and what it is for. Type the value and click **Provide and continue**: it is saved for development and live, and the AI carries on. Click **Not now** to put it off. The chat then says that the AI needs the value, with a **Provide** button. A value that an approved plan asked for and you have not given yet is also listed under **Requested by the build** at the top of **Environment**, with a **View request** button. For plans, see [Approve the plan](/agent/approve-plan/).
 
 ## Good to know
 
-- The builder created the values in the screenshot itself: the site name, and a public wallet-connection id. It asks you only for what it cannot know.
-- You never need to paste a secret into the chat. Use **Environment**, or the dialog the builder opens.
+- The AI created the values in the screenshot itself: the site name, and a public wallet-connection id. It asks you only for what it cannot know.
+- You never need to paste a secret into the chat. Use **Environment**, or the dialog the AI opens.
 - Features that may need a value, such as email, are described in [What your site can do](/build/what-your-site-can-do/).
 
 Next: [Go live](/build/go-live/).

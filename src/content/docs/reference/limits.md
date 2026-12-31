@@ -12,4 +12,4 @@ sidebar:
 - **Publish** puts every App of an agent live together. If one App fails, nothing changes and the live version stays as it was.
 - For a custom domain, use the DNS target shown under **Domains** in the **Console** at the time. Each App has its own domains. See [Domains](/build/domains/).
 - Running an app live and building both spend SSU. See [What is SSU](/account/what-is-ssu/).
-- This site documents the builder product. Do not treat internal engineering specs or deploy notes as user docs.
+- This site documents OpenStep Studio, OpenStep Desktop and the OpenStep CLI. Do not treat internal engineering specs or deploy notes as user docs.

@@ -1,17 +1,17 @@
 ---
 title: Chat from the terminal
-description: Talk to the builder, answer its questions, approve plans, and pause or stop a build without leaving the terminal.
+description: Talk to the AI, answer its questions, approve plans, and pause or stop a build without leaving the terminal.
 sidebar:
   order: 4
 ---
 
-`openstep agent chat` sends one message to the agent's builder, the same builder you talk to on the work page. The CLI shows the turn as it happens. It stops when the turn finishes, or when the builder needs something from you: a question, a plan to approve, or a value to provide.
+`openstep agent chat` sends one message to the agent's AI, the same one you talk to on the work page. The CLI shows the turn as it happens. It stops when the turn finishes, or when the AI needs something from you: a question, a plan to approve, or a value to provide.
 
 You need to be an owner or an editor of the agent. Builds cost SSU, the same as on the work page.
 
 ## Send a message
 
-1. Choose a mode. Use `brainstorm` to talk through what you want first. Use `build` to let the builder change the agent right away. See [Build and Brainstorm](/build/modes/).
+1. Choose a mode. Use `brainstorm` to talk through what you want first. Use `build` to let the AI change the agent right away. See [Build and Brainstorm](/build/modes/).
 
    ```sh
    openstep agent chat "Add a page where guests can book a table" --mode brainstorm
@@ -19,7 +19,7 @@ You need to be an owner or an editor of the agent. Builds cost SSU, the same as 
 
    Without `--mode`, the message runs in `build`.
 
-2. To tell the builder which App and file you are looking at, add `--app` and `--path`. This is a hint, not a limit. The builder may change other Apps too.
+2. To tell the AI which App and file you are looking at, add `--app` and `--path`. This is a hint, not a limit. The AI may change other Apps too.
 
    ```sh
    openstep agent chat "Make this header sticky" --mode build --app web --path src/App.tsx
@@ -29,7 +29,7 @@ You need to be an owner or an editor of the agent. Builds cost SSU, the same as 
 
 ## Answer questions
 
-In Brainstorm, the builder asks a round of questions. The question event in the output carries a request ID.
+In Brainstorm, the AI asks a round of questions. The question event in the output carries a request ID.
 
 ```sh
 openstep agent question --turn <turn-id> --request <request-id> --answers '[["Option A"],["Yes"]]'
@@ -39,7 +39,7 @@ openstep agent question --turn <turn-id> --request <request-id> --answers '[["Op
 
 ## Approve the plan
 
-When the builder shows a plan that waits for you, the output includes the plan and its hash. Approve it, or ask for changes.
+When the AI shows a plan that waits for you, the output includes the plan and its hash. Approve it, or ask for changes.
 
 ```sh
 openstep agent plan approve --hash <plan-hash>
@@ -62,7 +62,7 @@ To provide one, run the next command and type the value when it asks. It does no
 openstep agent plan value <name> --app <app-key>
 ```
 
-The builder can also stop and ask for an input in the middle of a build. Answer it with the input request ID from the output:
+The AI can also stop and ask for an input in the middle of a build. Answer it with the input request ID from the output:
 
 ```sh
 openstep agent input <input-request-id> --choice <option>
@@ -104,7 +104,7 @@ openstep agent chat --history true
 
 ## Good to know
 
-- When the builder finishes, run `openstep pull` to bring its changes into your folder. Push your own edits only after that. See [Push and publish](/cli/push-publish/).
+- When the AI finishes, run `openstep pull` to bring its changes into your folder. Push your own edits only after that. See [Push and publish](/cli/push-publish/).
 - Add `--json` to get one machine-readable result instead of the stream.
 
 Next: [Run apps locally](/cli/dev/).

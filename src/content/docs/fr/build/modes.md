@@ -15,21 +15,21 @@ Chaque message que vous envoyez s'exécute dans l'un de deux modes. **Build** mo
 
 ## Build
 
-Le builder lit votre demande, modifie le site, vérifie son travail et vous dit ce qu'il a fait. Il n'écrit pas de plan et n'attend pas d'approbation, même pour le premier message. Il examine chaque App de l'agent et décide lesquelles modifier. Les changements apparaissent dans Preview. Le site en ligne reste tel quel jusqu'à ce que vous fassiez **Publish**.
+L'IA lit votre demande, modifie le site, vérifie son travail et vous dit ce qu'elle a fait. Elle n'écrit pas de plan et n'attend pas d'approbation, même pour le premier message. Elle examine chaque App de l'agent et décide lesquelles modifier. Les changements apparaissent dans Preview. Le site en ligne reste tel quel jusqu'à ce que vous fassiez **Publish**.
 
 Utilisez **Build** quand vous savez ce que vous voulez et que le changement est petit ou clair : un premier petit site comme le café, une nouvelle page, un autre titre, un autre horaire d'ouverture.
 
 ## Brainstorm
 
-Le builder vous pose des questions, en une ou plusieurs séries. Il rédige ensuite un plan et s'arrête jusqu'à ce que vous l'approuviez. Après votre approbation, il construit le plan tâche par tâche, vérifie chaque tâche, et termine par une revue finale, prêt pour **Publish**. Voir [Répondre à ses questions](/fr/agent/answer-questions/) pour les questions et [Approuver le plan](/fr/agent/approve-plan/) pour le plan.
+L'IA vous pose des questions, en une ou plusieurs séries. Elle rédige ensuite un plan et s'arrête jusqu'à ce que vous l'approuviez. Après votre approbation, elle construit le plan tâche par tâche, vérifie chaque tâche, et termine par une revue finale, prête pour **Publish**. Voir [Répondre à ses questions](/fr/agent/answer-questions/) pour les questions et [Approuver le plan](/fr/agent/approve-plan/) pour le plan.
 
 Utilisez **Brainstorm** quand l'idée est encore ouverte, ou que le site est assez grand pour mériter un plan, par exemple un café qui prend aussi des commandes et envoie des e-mails de confirmation.
 
-Une petite modification qui ne change que du texte, des noms, des nombres, des couleurs ou des images déjà présents n'a pas besoin de plan. Même en **Brainstorm**, le builder la fait tout de suite.
+Une petite modification qui ne change que du texte, des noms, des nombres, des couleurs ou des images déjà présents n'a pas besoin de plan. Même en **Brainstorm**, l'IA la fait tout de suite.
 
 ## À savoir
 
-- Vous pouvez changer de mode entre deux messages, mais pas pendant que le builder travaille. La puce est grisée jusqu'à la fin du tour.
+- Vous pouvez changer de mode entre deux messages, mais pas pendant que l'IA travaille. La puce est grisée jusqu'à la fin du tour.
 - Une construction **Brainstorm** a ses propres commandes, **Pause** et **Stop**, et sa propre progression. Voir [Suivre l'avancement](/fr/build/progress/).
 - Vous pouvez commencer en **Build** et passer plus tard à **Brainstorm** quand un changement se révèle plus gros que prévu.
 

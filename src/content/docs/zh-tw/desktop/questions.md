@@ -21,7 +21,7 @@ sidebar:
 應該。請經常把程式碼推送到 Git 主機。OpenStep 的備份是用來修復故障機器的，你無法自己開啟。
 
 **沒有付費方案，可以使用 Desktop 嗎？**  
-不可以。Desktop 需要雲端電腦，只有付費方案才有。沒有方案時，你可以使用[網頁版 builder](/zh-tw/start/what-is/) 的全部功能，用多少付多少。各方案列在 [OpenStep Desktop 是什麼](/zh-tw/desktop/what-is/#哪些方案包含它)。
+不可以。Desktop 需要雲端電腦，只有付費方案才有。沒有方案時，你可以使用 [OpenStep Studio](/zh-tw/start/what-is/) 的全部功能，用多少付多少。各方案列在 [OpenStep Desktop 是什麼](/zh-tw/desktop/what-is/#哪些方案包含它)。
 
 **方案要怎麼付款？**  
 用信用卡，或用你購買的 SSU，每個月付一次，直到你取消為止。購買時，頁面會顯示你可以使用哪一種。見 [選擇方案並連線](/zh-tw/desktop/connect/#選擇方案)。

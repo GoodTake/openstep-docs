@@ -5,10 +5,10 @@ sidebar:
   order: 10
 ---
 
-Un site peut être plus que des pages et un formulaire. La plateforme propose un ensemble de fonctions que le builder peut brancher sur votre site, et vous n'avez rien à configurer vous-même. Cette page est une carte de ce qui existe, pas un manuel : vous demandez ce que vous voulez dans le chat, et le builder sait comment le construire.
+Un site peut être plus que des pages et un formulaire. La plateforme propose un ensemble de fonctions que l'IA peut brancher sur votre site, et vous n'avez rien à configurer vous-même. Cette page est une carte de ce qui existe, pas un manuel : vous demandez ce que vous voulez dans le chat, et l'IA sait comment le construire.
 
 1. Dites ce que vous voulez en mots simples. Pour le café : *When someone books a table, email them a confirmation.*
-2. Le builder l'ajoute. S'il a besoin d'une valeur que vous seul avez, comme une clé pour un service extérieur, il vous la demande dans une boîte de dialogue. Voir [Valeurs d'environnement](/fr/build/environment-values/).
+2. L'IA l'ajoute. Si elle a besoin d'une valeur que vous seul avez, comme une clé pour un service extérieur, elle vous la demande dans une boîte de dialogue. Voir [Valeurs d'environnement](/fr/build/environment-values/).
 3. Essayez-le dans [Preview](/fr/build/preview/), puis [publiez](/fr/build/go-live/).
 
 ## Fonctions d'IA
@@ -25,7 +25,7 @@ Votre site peut travailler avec des smart contracts sur Base : les lire, y écri
 
 ## Paiements en SSU
 
-Votre site peut encaisser des paiements de ses visiteurs en SSU, pour des produits, des commandes, des pourboires ou des adhésions. Le SSU est le seul canal de paiement d'un site. Ne demandez pas au builder d'ajouter un service de paiement extérieur.
+Votre site peut encaisser des paiements de ses visiteurs en SSU, pour des produits, des commandes, des pourboires ou des adhésions. Le SSU est le seul canal de paiement d'un site. Ne demandez pas à l'IA d'ajouter un service de paiement extérieur.
 
 ## Tâches planifiées
 
@@ -42,6 +42,6 @@ Votre site peut conserver ses propres enregistrements, comme les réservations d
 ## À savoir
 
 - La construction, ces fonctions et l'exécution d'un site en ligne sont tous facturés en SSU. Chaque débit est listé sur la [page Billing](/fr/account/balance/). Voir aussi [Qu'est-ce que le SSU](/fr/account/what-is-ssu/).
-- Si vous n'êtes pas sûr qu'une fonction existe, demandez au builder. Il dira ce qu'il peut faire et ce qu'il ne peut pas faire.
+- Si vous n'êtes pas sûr qu'une fonction existe, demandez à l'IA. Elle dira ce qu'elle peut faire et ce qu'elle ne peut pas faire.
 
 Suite : [Valeurs d'environnement](/fr/build/environment-values/).

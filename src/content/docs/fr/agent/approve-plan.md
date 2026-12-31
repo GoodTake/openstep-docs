@@ -35,9 +35,9 @@ Certains plans ont besoin de quelque chose que vous seul pouvez donner, comme un
 2. Saisissez la valeur. Un secret est masqué pendant la saisie.
 3. Cliquez sur **Provide and continue**. La construction continue toute seule.
 
-Si vous cliquez sur **Not now**, la construction attend. Le chat garde une note, « The builder needs … to continue. », avec un bouton **Provide** qui rouvre la boîte de dialogue. Les valeurs qui vous attendent encore sont aussi listées sous **Requested by the build** dans Console → **Environment**.
+Si vous cliquez sur **Not now**, la construction attend. Le chat garde une note, « The AI needs … to continue. », avec un bouton **Provide** qui rouvre la boîte de dialogue. Les valeurs qui vous attendent encore sont aussi listées sous **Requested by the build** dans Console → **Environment**.
 
-Parfois, il vous demande plutôt de choisir entre quelques options, et vous pouvez écrire votre propre réponse dans la zone qui indique « Or write your own answer ».
+Parfois, elle vous demande plutôt de choisir entre quelques options, et vous pouvez écrire votre propre réponse dans la zone qui indique « Or write your own answer ».
 
 L'agent Health & fitness n'a besoin d'aucune valeur, il n'en demande donc jamais. Les agents qui appellent des services extérieurs, si.
 

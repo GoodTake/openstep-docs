@@ -11,7 +11,7 @@ Les deux agissent sur l'agent entier : toutes les Apps avancent donc ensemble.
 
 ## Enregistrer vos changements
 
-1. Voyez ce qui a changé. Cela compare votre dossier avec le code source accepté de l'agent, pour chaque App. Cela montre aussi si l'agent a changé depuis votre dernière synchronisation, par exemple parce que le builder a terminé un tour.
+1. Voyez ce qui a changé. Cela compare votre dossier avec le code source accepté de l'agent, pour chaque App. Cela montre aussi si l'agent a changé depuis votre dernière synchronisation, par exemple parce que l'IA a terminé un tour.
 
    ```sh
    openstep diff
@@ -110,7 +110,7 @@ Si un push ou une publication est interrompu, par exemple par une coupure résea
 ## À savoir
 
 - Pousser, lancer un stage et revenir en arrière sont réservés aux propriétaires et aux éditeurs. Publier, dépublier et republier sont réservés aux propriétaires.
-- Pendant que le builder exécute une construction planifiée, l'agent est en lecture seule. Attendez qu'il termine, puis faites `pull`, puis push.
+- Pendant que l'IA exécute une construction planifiée, l'agent est en lecture seule. Attendez qu'elle termine, puis faites `pull`, puis push.
 - `diff`, `push` et `pull` laissent de côté les fichiers qu'ignorent les `.gitignore` du dossier d'une App, comme `dist/`, sauf si le code source accepté de l'agent les contient déjà, comme Git le fait pour les fichiers qu'il suit déjà. Ces fichiers ne comptent pas non plus comme des modifications non poussées quand vous publiez. Pour retirer un tel fichier du code source accepté, supprimez-le dans votre dossier, puis poussez.
 - Les fichiers dont le nom commence par `.env`, les fichiers `.npmrc`, les fichiers de clés et les fichiers du même genre bloquent `diff`, `pull` et `push`, même quand `.gitignore` liste ces fichiers eux-mêmes. Le message indique le chemin et la raison, et commence par `Local source path refused:`. Les fichiers situés dans un dossier que `.gitignore` ignore et qui n'a jamais été poussé ne sont pas examinés. Voir [Déplacer votre code dans l'App](/fr/cli/bring-your-code/#3-déplacer-votre-code-dans-lapp).
 

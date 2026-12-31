@@ -13,7 +13,7 @@
         "label": "꽃집: 한 문장에서 결제되는 App까지",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "c-agents",
           "c-plan",
           "modelhub",
@@ -29,14 +29,14 @@
           "appdb",
           "contracts"
         ],
-        "note": "SSU로 결제받고 쿠폰을 주는 꽃집을 요청하면, builder가 계획을 읽고 추론한 뒤 Skill 세 개를 써서 코드를 편집하고 실행합니다."
+        "note": "SSU로 결제받고 쿠폰을 주는 꽃집을 요청하면, AI가 계획을 읽고 추론한 뒤 Skill 세 개를 써서 코드를 편집하고 실행합니다."
       },
       {
         "id": "design",
         "label": "디자인으로 페이지 만들기",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "mcphub",
           "m-figma",
           "m-pencil",
@@ -56,7 +56,7 @@
         "label": "제품 소개 영상 추가",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "skillhub",
           "s-video",
           "s-media",
@@ -66,7 +66,7 @@
           "appcode",
           "frontend"
         ],
-        "note": "30초 소개 영상을 요청하면, 영상·이미지 Skills가 builder를 이끌고 builder가 영상을 렌더링해 프런트엔드에 넣습니다."
+        "note": "30초 소개 영상을 요청하면, 영상·이미지 Skills가 AI를 이끌고 AI가 영상을 렌더링해 프런트엔드에 넣습니다."
       }
     ]
   },
@@ -114,9 +114,9 @@
       ]
     },
     {
-      "id": "builder",
+      "id": "ai",
       "type": "backend",
-      "label": "builder",
+      "label": "AI",
       "sublabel": "생각 → 행동 → 확인",
       "pos": [
         142,
@@ -743,7 +743,7 @@
       "kind": "region",
       "label": "Agent",
       "wraps": [
-        "builder",
+        "ai",
         "ctxhub",
         "modelhub",
         "skillhub",
@@ -873,42 +873,42 @@
   ],
   "connections": [
     {
-      "id": "people-builder",
+      "id": "people-ai",
       "from": "people",
-      "to": "builder",
+      "to": "ai",
       "label": "대화",
       "variant": "emphasis"
     },
     {
-      "id": "ctx-builder",
+      "id": "ctx-ai",
       "from": "ctxhub",
-      "to": "builder"
+      "to": "ai"
     },
     {
-      "id": "builder-model",
-      "from": "builder",
+      "id": "ai-model",
+      "from": "ai",
       "to": "modelhub",
       "label": "추론",
       "fromSide": "right",
       "toSide": "left"
     },
     {
-      "id": "skill-builder",
+      "id": "skill-ai",
       "from": "skillhub",
-      "to": "builder",
+      "to": "ai",
       "fromSide": "left",
       "toSide": "right"
     },
     {
-      "id": "builder-mcp",
-      "from": "builder",
+      "id": "ai-mcp",
+      "from": "ai",
       "to": "mcphub",
       "fromSide": "right",
       "toSide": "left"
     },
     {
-      "id": "builder-tool",
-      "from": "builder",
+      "id": "ai-tool",
+      "from": "ai",
       "to": "toolhub",
       "fromSide": "right",
       "toSide": "left"
@@ -948,8 +948,8 @@
       "label": "데이터"
     },
     {
-      "id": "builder-orch",
-      "from": "builder",
+      "id": "ai-orch",
+      "from": "ai",
       "to": "orchestrator",
       "label": "완료 · 반환",
       "fromSide": "top",

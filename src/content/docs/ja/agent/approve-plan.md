@@ -35,7 +35,7 @@ sidebar:
 2. 値を入力します。シークレットは入力中に隠れます。
 3. **Provide and continue** をクリックします。構築は自動で続きます。
 
-**Not now** をクリックすると、構築は待ちます。チャットには「The builder needs … to continue.」というメモが残り、ダイアログをもう一度開く **Provide** ボタンが付きます。まだ渡していない値は、Console の **Environment** にある **Requested by the build** にも一覧されます。
+**Not now** をクリックすると、構築は待ちます。チャットには「The AI needs … to continue.」というメモが残り、ダイアログをもう一度開く **Provide** ボタンが付きます。まだ渡していない値は、Console の **Environment** にある **Requested by the build** にも一覧されます。
 
 代わりに、いくつかの選択肢から選ぶよう求められることもあります。その場合は「Or write your own answer」と書かれたボックスに、自分の答えを書けます。
 

@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-이 모든 작업은 [Billing 페이지](https://builder.openstep.academy/plan)에서 합니다. builder에서 계정 메뉴를 열고 **Billing**을 선택합니다. 요금에 관한 정확한 규칙은 [환불 및 취소](/ko/legal/refunds/)에 있습니다.
+이 모든 작업은 [Billing 페이지](https://builder.openstep.academy/plan)에서 합니다. OpenStep Studio에서 계정 메뉴를 열고 **Billing**을 선택합니다. 요금에 관한 정확한 규칙은 [환불 및 취소](/ko/legal/refunds/)에 있습니다.
 
 | 원하는 것 | 적용 시점 | 내는 금액 |
 | --- | --- | --- |

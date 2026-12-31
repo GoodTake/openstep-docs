@@ -137,7 +137,7 @@
     {
       "id": "sandbox",
       "type": "cloud",
-      "label": "builder 沙箱",
+      "label": "AI 沙箱",
       "sublabel": "每個 Agent 一個容器",
       "pos": [
         890,

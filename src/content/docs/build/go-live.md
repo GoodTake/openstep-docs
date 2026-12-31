@@ -7,7 +7,7 @@ sidebar:
 
 **Publish** turns what you see in Preview into a live site with its own address. It puts every App of the agent live together, and only the owner can do it. Until you publish, your site exists only in Preview.
 
-1. Wait until the builder has finished. **Publish** in the header is greyed out while it works.
+1. Wait until the AI has finished. **Publish** in the header is greyed out while it works.
 2. Click **Publish** in the header. The dialog **Publish your agent** opens and says **Every app of this agent goes live together.** It shows what happens next, **Check**, **Build** and **Go live**, and a line such as **Publish 1 app · Data and learner progress stay as they are.** Each App is listed with its state: **Not live yet** for a first publish, and for a later one **Code changed** or **No changes**.
 3. Click **Publish** in the dialog. A card with the steps **Check your agent**, **Build and test every app** and **Switch every app live together** follows the progress. You can keep working while it runs. One App took about two minutes.
 4. When it finishes, a card says **Your agent is live** with the App's address, and buttons to open it or copy it.
@@ -21,7 +21,7 @@ Then open **Console** and **Production**. It shows **Live since** with the date,
 ## What Publish does and does not do
 
 - Every App goes live together. If any App fails, the whole Publish fails, nothing changes, and the live site stays as it was. The status says what went wrong and ends with **The live version did not change.**
-- If the check finds a problem in an App, the builder can fix it and publish again by itself. If it needs something from you, such as a value, the status says **Publishing waits for you.**
+- If the check finds a problem in an App, the AI can fix it and publish again by itself. If it needs something from you, such as a value, the status says **Publishing waits for you.**
 - Publish keeps your data and learner progress, and never starts a new session. Bookings and other live records stay. If an update would remove data, for example a table or field the new version no longer has, the Publish dialog warns you before you publish, and data removed that way cannot be brought back.
 - After you publish, Preview carries on as your draft. Later changes do not reach the live site until you publish again.
 - Who may open the site, **Anyone with the link** or **Learners only**, is a setting of the agent. See [Publish and share](/agent/publish-and-share/).

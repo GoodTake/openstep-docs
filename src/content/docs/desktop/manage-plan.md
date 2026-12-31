@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-You do all of this on the [Billing page](https://builder.openstep.academy/plan). In the builder, open the account menu and choose **Billing**. The exact rules about money are in [Refunds and cancellation](/legal/refunds/).
+You do all of this on the [Billing page](https://builder.openstep.academy/plan). In OpenStep Studio, open the account menu and choose **Billing**. The exact rules about money are in [Refunds and cancellation](/legal/refunds/).
 
 | You want to | When it happens | What you pay |
 | --- | --- | --- |

@@ -18,7 +18,7 @@ Marketplace에는 준비된 Agent가 나열되어 있습니다. 각 Agent는 특
 
    ![Health & fitness를 고르고 첫 메시지를 입력했으며 Brainstorm이 선택된 New agent 페이지.](/images/start/create-agent-1.webp)
 
-Agent가 만들어지고 builder가 이름을 붙입니다. 여기서는 Three Day Strength입니다. 보낸 메시지가 이미 전송된 상태로 작업 페이지가 바로 열립니다. 왼쪽이 채팅이고, 오른쪽이 **Preview**와 **Data**가 있는 앱 보기입니다. Agent가 메시지를 읽기 시작하고, 몇 분 뒤 첫 질문이 도착합니다.
+Agent가 만들어지고 AI가 이름을 붙입니다. 여기서는 Three Day Strength입니다. 보낸 메시지가 이미 전송된 상태로 작업 페이지가 바로 열립니다. 왼쪽이 채팅이고, 오른쪽이 **Preview**와 **Data**가 있는 앱 보기입니다. Agent가 메시지를 읽기 시작하고, 몇 분 뒤 첫 질문이 도착합니다.
 
 ## 알아 두기
 

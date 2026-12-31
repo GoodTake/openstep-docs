@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-You never have to read code to build a site, but you can. **Code** shows the files the builder wrote, so you can check what it changed.
+You never have to read code to build a site, but you can. **Code** shows the files the AI wrote, so you can check what it changed.
 
 1. Click **Console** in the header, then **Code**. It shows the files of the App chosen in the header's App switcher.
 2. Open a folder under **FILES** and click a file. For the coffee shop the folders include `migrations`, `public`, `scripts` and `src`, and `src/App.tsx` lists the pages of the site.
@@ -19,8 +19,8 @@ The toolbar above the editor has the buttons **Files**, **Quick Open**, **Search
 ## Good to know
 
 - Code is read only. To change the site, ask in the chat on the left. See [Describe what you want](/build/describe/).
-- **Copy path** is handy when you want to point the builder at a file: paste the path into your message.
-- **Refresh** reloads the list of files, for example after the builder has added some.
+- **Copy path** is handy when you want to point the AI at a file: paste the path into your message.
+- **Refresh** reloads the list of files, for example after the AI has added some.
 - Code shows the draft that Preview shows, not what is live.
 
 Next: [Site data](/build/data/).

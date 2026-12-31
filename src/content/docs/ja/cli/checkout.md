@@ -23,9 +23,9 @@ sidebar:
    openstep agent create "My Agent" --product <product-key>
    ```
 
-   `--product` を省略すると、Web builder から始まります。チームのワークスペースに agent を作成するには、`--workspace <workspace-slug>` を付けます。
+   `--product` を省略すると、Web app から始まります。チームのワークスペースに agent を作成するには、`--workspace <workspace-slug>` を付けます。
 
-agent を作成しても、builder にメッセージは送られません。コマンドは agent の ID を返します。agent が作業を始めるのは、[チャットしたとき](/ja/cli/chat/) です。
+agent を作成しても、AI にメッセージは送られません。コマンドは agent の ID を返します。agent が作業を始めるのは、[チャットしたとき](/ja/cli/chat/) です。
 
 ## agent をチェックアウトする
 

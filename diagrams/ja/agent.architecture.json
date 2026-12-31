@@ -13,7 +13,7 @@
         "label": "花屋: 一文から決済できる App へ",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "c-agents",
           "c-plan",
           "modelhub",
@@ -29,14 +29,14 @@
           "appdb",
           "contracts"
         ],
-        "note": "SSU で支払えてクーポンを配る花屋を頼むと、builder は計画を読んで推論し、3 つの Skill を使ってからコードを編集・実行します。"
+        "note": "SSU で支払えてクーポンを配る花屋を頼むと、AI は計画を読んで推論し、3 つの Skill を使ってからコードを編集・実行します。"
       },
       {
         "id": "design",
         "label": "デザインからページを作る",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "mcphub",
           "m-figma",
           "m-pencil",
@@ -56,7 +56,7 @@
         "label": "製品紹介動画を追加する",
         "focus": [
           "people",
-          "builder",
+          "ai",
           "skillhub",
           "s-video",
           "s-media",
@@ -66,7 +66,7 @@
           "appcode",
           "frontend"
         ],
-        "note": "30 秒の紹介動画を頼むと、動画と画像の Skill が builder を導きます。builder は動画をレンダリングしてフロントエンドに追加します。"
+        "note": "30 秒の紹介動画を頼むと、動画と画像の Skill が AI を導きます。AI は動画をレンダリングしてフロントエンドに追加します。"
       }
     ]
   },
@@ -114,9 +114,9 @@
       ]
     },
     {
-      "id": "builder",
+      "id": "ai",
       "type": "backend",
-      "label": "builder",
+      "label": "AI",
       "sublabel": "思考 → 行動 → 確認",
       "pos": [
         142,
@@ -743,7 +743,7 @@
       "kind": "region",
       "label": "Agent",
       "wraps": [
-        "builder",
+        "ai",
         "ctxhub",
         "modelhub",
         "skillhub",
@@ -873,42 +873,42 @@
   ],
   "connections": [
     {
-      "id": "people-builder",
+      "id": "people-ai",
       "from": "people",
-      "to": "builder",
+      "to": "ai",
       "label": "話す",
       "variant": "emphasis"
     },
     {
-      "id": "ctx-builder",
+      "id": "ctx-ai",
       "from": "ctxhub",
-      "to": "builder"
+      "to": "ai"
     },
     {
-      "id": "builder-model",
-      "from": "builder",
+      "id": "ai-model",
+      "from": "ai",
       "to": "modelhub",
       "label": "推論",
       "fromSide": "right",
       "toSide": "left"
     },
     {
-      "id": "skill-builder",
+      "id": "skill-ai",
       "from": "skillhub",
-      "to": "builder",
+      "to": "ai",
       "fromSide": "left",
       "toSide": "right"
     },
     {
-      "id": "builder-mcp",
-      "from": "builder",
+      "id": "ai-mcp",
+      "from": "ai",
       "to": "mcphub",
       "fromSide": "right",
       "toSide": "left"
     },
     {
-      "id": "builder-tool",
-      "from": "builder",
+      "id": "ai-tool",
+      "from": "ai",
       "to": "toolhub",
       "fromSide": "right",
       "toSide": "left"
@@ -949,8 +949,8 @@
       "label": "データ"
     },
     {
-      "id": "builder-orch",
-      "from": "builder",
+      "id": "ai-orch",
+      "from": "ai",
       "to": "orchestrator",
       "label": "完了・返却",
       "fromSide": "top",

@@ -11,9 +11,9 @@ agent は **New agent** で始めます。ベースを選び、考えている�
    - 左レールの **+ New agent** をクリックします。
    - **Home** の **What would you like to build?** を使います。
    - **Marketplace** のカードで **Use this agent →** をクリックします。その製品が選ばれた状態で **New agent** が開きます。
-2. **Based on** で、agent のベースを確認します。既定は **Web builder** で、説明した内容からウェブサイトやアプリを作ります。用意された agent を使うには、**Based on** メニューを開くか、**A great place to start** の下のカード（たとえば **Health & fitness**）をクリックします。
+2. **Based on** で、agent のベースを確認します。既定は **Web app** で、説明した内容からウェブサイトやアプリを作ります。用意された agent を使うには、**Based on** メニューを開くか、**A great place to start** の下のカード（たとえば **Health & fitness**）をクリックします。
 3. **Describe an app, a learning experience, or your next idea…** と書かれたボックスに、欲しいものを書きます。たとえば、*筋力をつけたい。週 3 日ジムでトレーニングでき、1 回あたり約 45 分。*
-4. **Build** か **Brainstorm** を選びます。選んだ agent に合わせて既定が入ります。**Web builder** は **Build**、**Health & fitness** は **Brainstorm** で始まります。ボックスの下の行に、そのモードで何が起きるかが書かれています。[Build と Brainstorm](/ja/build/modes/) を参照してください。
+4. **Build** か **Brainstorm** を選びます。選んだ agent に合わせて既定が入ります。**Web app** は **Build**、**Health & fitness** は **Brainstorm** で始まります。ボックスの下の行に、そのモードで何が起きるかが書かれています。[Build と Brainstorm](/ja/build/modes/) を参照してください。
 5. モデルは **Auto** のままにするか、別のモデルを選びます。[モデルを選ぶ](/ja/build/choose-model/) を参照してください。
 6. 開始ボタンをクリックします。**Brainstorm** では **Start brainstorming →**、**Build** では **Start building →** と表示されています。
 
@@ -21,13 +21,13 @@ agent は **New agent** で始めます。ベースを選び、考えている�
 
 ## 知っておくこと
 
-- builder が新しい agent に名前を付けます。あとで **My agents**、または左レールの **RECENT AGENTS** から見つけられます。
+- AI が新しい agent に名前を付けます。あとで **My agents**、または左レールの **RECENT AGENTS** から見つけられます。
 - 構築には SSU を使います。残高が空の場合は、先に [SSU を入手](/ja/start/get-ssu/) してください。
-- Marketplace では、既定の agent は **Website or app** と表示されます。**New agent** では、同じ agent が **Web builder** と呼ばれます。
+- Marketplace では、既定の agent は **Website or app** と表示されます。**New agent** では、同じ agent が **Web app** と呼ばれます。
 
 ## 次に読むもの
 
 <div class="home-links not-content">
   <a href="/ja/agent/pick-agent/"><b>用意された agent を使う</b><span class="desc">Marketplace で選び、質問に答え、計画を承認して、構築を見守ります。</span></a>
-  <a href="/ja/build/start-website/"><b>ウェブサイトを作る</b><span class="desc">Web builder から始めて、欲しいサイトを説明します。</span></a>
+  <a href="/ja/build/start-website/"><b>ウェブサイトを作る</b><span class="desc">Web app から始めて、欲しいサイトを説明します。</span></a>
 </div>

@@ -1,17 +1,17 @@
 ---
 title: ターミナルからチャットする
-description: ターミナルを離れずに、builder と話し、質問に答え、計画を承認し、構築を一時停止または停止します。
+description: ターミナルを離れずに、AI と話し、質問に答え、計画を承認し、構築を一時停止または停止します。
 sidebar:
   order: 4
 ---
 
-`openstep agent chat` は、agent の builder に 1 件のメッセージを送ります。作業ページで話しかけるのと同じ builder です。CLI はターンの進行をそのまま表示します。ターンが終わるか、builder があなたから何かを必要としたとき（質問、承認待ちの計画、提供してほしい値）に停止します。
+`openstep agent chat` は、agent の AI に 1 件のメッセージを送ります。作業ページで話しかけるのと同じ AI です。CLI はターンの進行をそのまま表示します。ターンが終わるか、AI があなたから何かを必要としたとき（質問、承認待ちの計画、提供してほしい値）に停止します。
 
 agent のオーナーかエディターである必要があります。構築には、作業ページと同じく SSU がかかります。
 
 ## メッセージを送る
 
-1. モードを選びます。先に作りたいものを話し合うには `brainstorm` を使います。builder にすぐ agent を変更させるには `build` を使います。[Build と Brainstorm](/ja/build/modes/) を参照してください。
+1. モードを選びます。先に作りたいものを話し合うには `brainstorm` を使います。AI にすぐ agent を変更させるには `build` を使います。[Build と Brainstorm](/ja/build/modes/) を参照してください。
 
    ```sh
    openstep agent chat "Add a page where guests can book a table" --mode brainstorm
@@ -19,7 +19,7 @@ agent のオーナーかエディターである必要があります。構築�
 
    `--mode` を付けない場合、メッセージは `build` で実行されます。
 
-2. どの App とファイルを見ているかを builder に伝えるには、`--app` と `--path` を付けます。これはヒントであって制限ではありません。builder はほかの App も変更することがあります。
+2. どの App とファイルを見ているかを AI に伝えるには、`--app` と `--path` を付けます。これはヒントであって制限ではありません。AI はほかの App も変更することがあります。
 
    ```sh
    openstep agent chat "Make this header sticky" --mode build --app web --path src/App.tsx
@@ -29,7 +29,7 @@ agent のオーナーかエディターである必要があります。構築�
 
 ## 質問に答える
 
-Brainstorm では、builder が一連の質問をします。出力の質問イベントにはリクエスト ID が付いています。
+Brainstorm では、AI が一連の質問をします。出力の質問イベントにはリクエスト ID が付いています。
 
 ```sh
 openstep agent question --turn <turn-id> --request <request-id> --answers '[["Option A"],["Yes"]]'
@@ -39,7 +39,7 @@ openstep agent question --turn <turn-id> --request <request-id> --answers '[["Op
 
 ## 計画を承認する
 
-builder が承認待ちの計画を表示すると、出力に計画とそのハッシュが含まれます。承認するか、変更を求めます。
+AI が承認待ちの計画を表示すると、出力に計画とそのハッシュが含まれます。承認するか、変更を求めます。
 
 ```sh
 openstep agent plan approve --hash <plan-hash>
@@ -62,7 +62,7 @@ openstep agent plan values --app <app-key>
 openstep agent plan value <name> --app <app-key>
 ```
 
-builder は、構築の途中で止まって入力を求めることもあります。出力にある入力リクエスト ID で答えます。
+AI は、構築の途中で止まって入力を求めることもあります。出力にある入力リクエスト ID で答えます。
 
 ```sh
 openstep agent input <input-request-id> --choice <option>
@@ -104,7 +104,7 @@ openstep agent chat --history true
 
 ## 知っておくこと
 
-- builder が終わったら、`openstep pull` で変更を手元のフォルダーに取り込みます。自分の編集を push するのは、そのあとにしてください。[push と公開](/ja/cli/push-publish/) を参照してください。
+- AI が終わったら、`openstep pull` で変更を手元のフォルダーに取り込みます。自分の編集を push するのは、そのあとにしてください。[push と公開](/ja/cli/push-publish/) を参照してください。
 - `--json` を付けると、ストリームの代わりに、機械で読める結果が 1 つ返ります。
 
 次へ：[App をローカルで実行する](/ja/cli/dev/)。

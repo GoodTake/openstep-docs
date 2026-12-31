@@ -1,6 +1,6 @@
 # OpenStep docs
 
-User-facing product docs for the OpenStep builder (`builder.openstep.academy`).
+User-facing product docs for OpenStep Studio, OpenStep Desktop and the OpenStep CLI (`builder.openstep.academy`).
 
 English is the source of truth (root URLs, no locale prefix). Translations live
 under `zh-tw/`, `ja/`, `ko/`, and `fr/`. Product UI strings stay English in every locale.

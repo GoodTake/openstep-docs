@@ -18,7 +18,7 @@ Marketplace 列出現成的 Agent。每一個都是為某一類工作而做：�
 
    ![New agent 頁面，已選好 Health & fitness、輸入了第一則訊息，並選了 Brainstorm。](/images/start/create-agent-1.webp)
 
-Agent 建立完成後，builder 會替它取名，這裡是 Three Day Strength。它的工作頁會立刻開啟，你的訊息已經送出。對話在左邊，帶有 **Preview** 和 **Data** 的 App 檢視區在右邊。Agent 開始閱讀你的訊息，最初的問題幾分鐘後就會送達。
+Agent 建立完成後，AI 會替它取名，這裡是 Three Day Strength。它的工作頁會立刻開啟，你的訊息已經送出。對話在左邊，帶有 **Preview** 和 **Data** 的 App 檢視區在右邊。Agent 開始閱讀你的訊息，最初的問題幾分鐘後就會送達。
 
 ## 注意事項
 

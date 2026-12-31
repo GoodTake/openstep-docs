@@ -21,7 +21,7 @@ sidebar:
 네. 코드를 Git 호스트에 자주 푸시하세요. OpenStep의 백업은 고장 난 장비를 복구하기 위한 것입니다. 백업을 직접 열 수는 없습니다.
 
 **유료 플랜 없이 Desktop을 쓸 수 있나요?**  
-아니요. Desktop에는 클라우드 컴퓨터가 필요하며, 클라우드 컴퓨터는 유료 플랜에만 있습니다. 플랜이 없어도 [웹 builder](/ko/start/what-is/)의 모든 기능을 쓰고 사용량만큼 결제할 수 있습니다. 플랜은 [OpenStep Desktop이란](/ko/desktop/what-is/#openstep-desktop이-포함된-플랜) 페이지에 있습니다.
+아니요. Desktop에는 클라우드 컴퓨터가 필요하며, 클라우드 컴퓨터는 유료 플랜에만 있습니다. 플랜이 없어도 [OpenStep Studio](/ko/start/what-is/)의 모든 기능을 쓰고 사용량만큼 결제할 수 있습니다. 플랜은 [OpenStep Desktop이란](/ko/desktop/what-is/#openstep-desktop이-포함된-플랜) 페이지에 있습니다.
 
 **플랜 요금은 어떻게 결제하나요?**  
 취소할 때까지 매월 카드 또는 구매한 SSU로 결제합니다. 둘 중 어느 것을 쓸 수 있는지는 구매할 때 화면에 표시됩니다. [플랜 선택과 연결](/ko/desktop/connect/#플랜-선택)을 참고하세요.

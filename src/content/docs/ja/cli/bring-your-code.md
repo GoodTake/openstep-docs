@@ -39,7 +39,7 @@ cd my-site
 openstep apps list
 ```
 
-`agent create` は新しい agent を JSON で表示し、その `id` が agent の ID です。`--product` を付けないと、agent は **Web builder** を使います。`agent checkout` は、agent の App を `apps/<app-key>/` にコピーします。新しい agent の App は 1 つで、通常は `apps/app/` です。以下の例では App キーを `app` としています。`apps list` に表示されたキーを使ってください。
+`agent create` は新しい agent を JSON で表示し、その `id` が agent の ID です。`--product` を付けないと、agent は **Web app** を使います。`agent checkout` は、agent の App を `apps/<app-key>/` にコピーします。新しい agent の App は 1 つで、通常は `apps/app/` です。以下の例では App キーを `app` としています。`apps list` に表示されたキーを使ってください。
 
 App は、小さく動くサイトと、コードが使うプラットフォームのファイルを持った状態で始まります。手順 3 で、サイトを自分のものに置き換えます。プラットフォームのファイルは残します。
 
@@ -141,7 +141,7 @@ Publish は `functions/` を、push したとおりに、`npm install` なしで
    const { express } = require('./vendor.cjs');
    ```
 
-パッケージを追加または更新したときは、push の前にもう一度バンドルしてください。Publish は `vendor.cjs` を含む `functions/` 全体を最大 128 MiB まで受け付けますが、ファイルは 1 つずつ、`vendor.cjs` も含めて 25 MiB 未満にしてください。それより大きいファイルがあると、作業ページでの App のプレビューと builder のターンが失敗します。App の `.gitignore` が、`*.cjs` という行などで `functions/vendor.cjs` を無視していないか確認してください。push は無視されたファイルを送らないので、バンドルがプラットフォームに届かなくなります。
+パッケージを追加または更新したときは、push の前にもう一度バンドルしてください。Publish は `vendor.cjs` を含む `functions/` 全体を最大 128 MiB まで受け付けますが、ファイルは 1 つずつ、`vendor.cjs` も含めて 25 MiB 未満にしてください。それより大きいファイルがあると、作業ページでの App のプレビューと AI のターンが失敗します。App の `.gitignore` が、`*.cjs` という行などで `functions/vendor.cjs` を無視していないか確認してください。push は無視されたファイルを送らないので、バンドルがプラットフォームに届かなくなります。
 
 ## 4. 自分のコンピューターで実行する
 
@@ -423,6 +423,6 @@ App の公開アドレスは `https://app-<id>.openstep.academy` です。`<id>`
 
 - AI の呼び出し、メール、オンチェーン操作、そして公開した App が動いている時間は、agent のオーナーに SSU で課金されます。[Billing ページ](/ja/account/balance/) を参照してください。
 - `openstep pull` を実行したときと、push のたびに、プラットフォームのファイルの現在のバージョンが、フォルダーに戻されます。自分のファイルを編集し、プラットフォームのファイルからはインポートして使ってください。
-- サイトが App に入ったあとは、作業ページのチャットや `openstep agent chat` からも変更できます。builder は同じコードを扱います。
+- サイトが App に入ったあとは、作業ページのチャットや `openstep agent chat` からも変更できます。AI は同じコードを扱います。
 
 次へ：[SSU とは](/ja/account/what-is-ssu/)。

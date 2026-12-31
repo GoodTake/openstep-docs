@@ -23,9 +23,9 @@ sidebar:
    openstep agent create "My Agent" --product <product-key>
    ```
 
-   `--product`를 생략하면 Web builder에서 시작합니다. 팀 워크스페이스에 Agent를 만들려면 `--workspace <workspace-slug>`를 붙입니다.
+   `--product`를 생략하면 Web app에서 시작합니다. 팀 워크스페이스에 Agent를 만들려면 `--workspace <workspace-slug>`를 붙입니다.
 
-Agent를 만든다고 builder에게 메시지가 전송되지는 않습니다. 명령은 Agent의 ID를 알려 줍니다. [채팅](/ko/cli/chat/)을 시작하면 Agent가 작업을 시작합니다.
+Agent를 만든다고 AI에게 메시지가 전송되지는 않습니다. 명령은 Agent의 ID를 알려 줍니다. [채팅](/ko/cli/chat/)을 시작하면 Agent가 작업을 시작합니다.
 
 ## Agent 체크아웃하기
 

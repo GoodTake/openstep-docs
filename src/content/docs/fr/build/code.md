@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-Vous n'avez jamais besoin de lire du code pour construire un site, mais vous pouvez le faire. **Code** montre les fichiers que le builder a écrits, pour que vous puissiez vérifier ce qu'il a changé.
+Vous n'avez jamais besoin de lire du code pour construire un site, mais vous pouvez le faire. **Code** montre les fichiers que l'IA a écrits, pour que vous puissiez vérifier ce qu'elle a changé.
 
 1. Cliquez sur **Console** dans l'en-tête, puis sur **Code**. Il montre les fichiers de l'App choisie dans le sélecteur d'App de l'en-tête.
 2. Ouvrez un dossier sous **FILES** et cliquez sur un fichier. Pour le café, les dossiers comprennent `migrations`, `public`, `scripts` et `src`, et `src/App.tsx` liste les pages du site.
@@ -19,8 +19,8 @@ La barre d'outils au-dessus de l'éditeur contient les boutons **Files**, **Quic
 ## À savoir
 
 - Code est en lecture seule. Pour changer le site, demandez dans le chat à gauche. Voir [Décrire ce que vous voulez](/fr/build/describe/).
-- **Copy path** est pratique quand vous voulez désigner un fichier au builder : collez le chemin dans votre message.
-- **Refresh** recharge la liste des fichiers, par exemple après que le builder en a ajouté.
+- **Copy path** est pratique quand vous voulez désigner un fichier à l'IA : collez le chemin dans votre message.
+- **Refresh** recharge la liste des fichiers, par exemple après que l'IA en a ajouté.
 - Code montre le brouillon que montre Preview, pas ce qui est en ligne.
 
 Suite : [Données du site](/fr/build/data/).

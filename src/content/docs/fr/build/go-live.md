@@ -7,7 +7,7 @@ sidebar:
 
 **Publish** transforme ce que vous voyez dans Preview en un site en ligne avec sa propre adresse. Il met toutes les Apps de l'agent en ligne ensemble, et seul le propriétaire peut le faire. Tant que vous n'avez pas publié, votre site n'existe que dans Preview.
 
-1. Attendez que le builder ait terminé. **Publish** dans l'en-tête est grisé pendant qu'il travaille.
+1. Attendez que l'IA ait terminé. **Publish** dans l'en-tête est grisé pendant qu'elle travaille.
 2. Cliquez sur **Publish** dans l'en-tête. La boîte de dialogue **Publish your agent** s'ouvre et indique **Every app of this agent goes live together.** Elle montre la suite, **Check**, **Build** et **Go live**, et une ligne comme **Publish 1 app · Data and learner progress stay as they are.** Chaque App est listée avec son état : **Not live yet** pour une première publication, et **Code changed** ou **No changes** pour une publication ultérieure.
 3. Cliquez sur **Publish** dans la boîte de dialogue. Une carte avec les étapes **Check your agent**, **Build and test every app** et **Switch every app live together** suit la progression. Vous pouvez continuer à travailler pendant ce temps. Une App a pris environ deux minutes.
 4. Quand c'est terminé, une carte indique **Your agent is live** avec l'adresse de l'App, et des boutons pour l'ouvrir ou la copier.
@@ -21,7 +21,7 @@ Ouvrez ensuite **Console** puis **Production**. Elle affiche **Live since** avec
 ## Ce que Publish fait et ne fait pas
 
 - Toutes les Apps passent en ligne ensemble. Si une App échoue, tout le Publish échoue, rien ne change, et le site en ligne reste tel qu'il était. Le statut dit ce qui s'est mal passé et se termine par **The live version did not change.**
-- Si la vérification trouve un problème dans une App, le builder peut le corriger et publier à nouveau tout seul. S'il a besoin de quelque chose de votre part, comme une valeur, le statut indique **Publishing waits for you.**
+- Si la vérification trouve un problème dans une App, l'IA peut le corriger et publier à nouveau toute seule. Si elle a besoin de quelque chose de votre part, comme une valeur, le statut indique **Publishing waits for you.**
 - Publish conserve vos données et la progression des apprenants, et ne démarre jamais de nouvelle session. Les réservations et autres enregistrements en ligne restent. Si une mise à jour devait supprimer des données, par exemple une table ou un champ que la nouvelle version n'a plus, la boîte de dialogue Publish vous avertit avant que vous publiiez, et les données supprimées ainsi ne peuvent pas être récupérées.
 - Après la publication, Preview continue comme votre brouillon. Les changements ultérieurs n'atteignent pas le site en ligne tant que vous n'avez pas publié à nouveau.
 - Qui peut ouvrir le site, **Anyone with the link** ou **Learners only**, est un réglage de l'agent. Voir [Publier et partager](/fr/agent/publish-and-share/).

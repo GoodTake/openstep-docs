@@ -18,7 +18,7 @@ Marketplace には、用意された agent が並んでいます。それぞれ�
 
    ![Health & fitness を選び、最初のメッセージを入力して Brainstorm を選択した New agent ページ。](/images/start/create-agent-1.webp)
 
-agent が作成され、builder が名前を付けます。ここでは Three Day Strength です。作業ページがすぐに開き、あなたのメッセージはもう送信済みです。左がチャット、右が **Preview** と **Data** のある App ビューです。agent があなたのメッセージを読み始め、最初の質問は数分後に届きます。
+agent が作成され、AI が名前を付けます。ここでは Three Day Strength です。作業ページがすぐに開き、あなたのメッセージはもう送信済みです。左がチャット、右が **Preview** と **Data** のある App ビューです。agent があなたのメッセージを読み始め、最初の質問は数分後に届きます。
 
 ## 知っておくこと
 

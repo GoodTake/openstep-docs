@@ -138,7 +138,7 @@
     {
       "id": "sandbox",
       "type": "cloud",
-      "label": "Builder sandbox",
+      "label": "AI sandbox",
       "sublabel": "One container per Agent",
       "pos": [
         890,

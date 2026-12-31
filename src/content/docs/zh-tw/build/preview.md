@@ -7,7 +7,7 @@ sidebar:
 
 **Preview** 是工作頁的右側。它顯示你網站目前的樣子，讓你在別人看到之前先點一點、試一試。
 
-1. 點選右側頂部的 **Preview**。builder 工作期間，你會看到一張寫著 **Building your The Cozy Coffee Table…** 的卡片，接著是 **Opening your The Cozy Coffee Table…**，然後才是網站。
+1. 點選右側頂部的 **Preview**。AI 工作期間，你會看到一張寫著 **Building your The Cozy Coffee Table…** 的卡片，接著是 **Opening your The Cozy Coffee Table…**，然後才是網站。
 2. 用頁面選擇器挑選頁面，它從 **Home** 開始。以咖啡店為例，它列出 **Home**、**Menu** 和 **Book a table**。
 3. 從裝置選擇器選擇 **Desktop** 或 **Mobile**，以兩種尺寸之一檢視網站。
 4. 像訪客一樣使用網站。在 **Book a table** 上填寫表單，然後點選 **Book a table**：網站會儲存訂位並顯示確認。

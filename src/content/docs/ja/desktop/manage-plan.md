@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-これらの操作はすべて [Billing ページ](https://builder.openstep.academy/plan) で行います。builder でアカウントメニューを開き、**Billing** を選びます。お金に関する正確なルールは、[返金と解約](/ja/legal/refunds/) にあります。
+これらの操作はすべて [Billing ページ](https://builder.openstep.academy/plan) で行います。OpenStep Studio でアカウントメニューを開き、**Billing** を選びます。お金に関する正確なルールは、[返金と解約](/ja/legal/refunds/) にあります。
 
 | したいこと | いつ変わるか | 支払う額 |
 | --- | --- | --- |

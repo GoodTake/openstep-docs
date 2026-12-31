@@ -39,7 +39,7 @@ cd my-site
 openstep apps list
 ```
 
-`agent create` 會以 JSON 印出新的 Agent，其中的 `id` 就是 Agent 的 ID。沒有 `--product` 時，Agent 使用 **Web builder**。`agent checkout` 會把 Agent 的各個 App 複製到 `apps/<app-key>/`；新的 Agent 有一個，通常是 `apps/app/`。下面的範例以 `app` 作為 App key；請改用 `apps list` 顯示的那一個。
+`agent create` 會以 JSON 印出新的 Agent，其中的 `id` 就是 Agent 的 ID。沒有 `--product` 時，Agent 使用 **Web app**。`agent checkout` 會把 Agent 的各個 App 複製到 `apps/<app-key>/`；新的 Agent 有一個，通常是 `apps/app/`。下面的範例以 `app` 作為 App key；請改用 `apps list` 顯示的那一個。
 
 App 一開始是一個能運作的小網站，加上你的程式碼會用到的平台檔案。你會在第 3 步用自己的網站取代那個小網站，並保留平台檔案。
 
@@ -141,7 +141,7 @@ Publish 會照你推送的原樣執行 `functions/`，不會跑 `npm install`。
    const { express } = require('./vendor.cjs');
    ```
 
-每當你新增或更新套件，請在推送之前再打包一次。Publish 最多接受 128 MiB 的整個 `functions/`（包括 `vendor.cjs`），但每個單一檔案（`vendor.cjs` 也一樣）都要小於 25 MiB：更大的檔案會讓工作頁上該 App 的預覽和 builder 的每一輪都失敗。請確認 App 的 `.gitignore` 沒有忽略 `functions/vendor.cjs`（例如寫了一行 `*.cjs`）：push 會略過它忽略的檔案，打包檔就永遠到不了平台。
+每當你新增或更新套件，請在推送之前再打包一次。Publish 最多接受 128 MiB 的整個 `functions/`（包括 `vendor.cjs`），但每個單一檔案（`vendor.cjs` 也一樣）都要小於 25 MiB：更大的檔案會讓工作頁上該 App 的預覽和 AI 的每一輪都失敗。請確認 App 的 `.gitignore` 沒有忽略 `functions/vendor.cjs`（例如寫了一行 `*.cjs`）：push 會略過它忽略的檔案，打包檔就永遠到不了平台。
 
 ## 4. 在你的電腦上執行
 
@@ -423,6 +423,6 @@ App 的上線網址是 `https://app-<id>.openstep.academy`，其中 `<id>` 是 `
 
 - AI 呼叫、電子郵件、鏈上操作，以及你已發布的 App 的執行時間，都以 SSU 向 Agent 的擁有者計費。見 [Billing 頁面](/zh-tw/account/balance/)。
 - `openstep pull` 和每一次 push，都會把平台檔案的目前版本放回你的資料夾。請編輯你自己的檔案，並從平台檔案匯入。
-- 等你的網站進了 App 之後，你也可以在工作頁的對話中，或用 `openstep agent chat` 來修改它。builder 處理的是同一份程式碼。
+- 等你的網站進了 App 之後，你也可以在工作頁的對話中，或用 `openstep agent chat` 來修改它。AI 處理的是同一份程式碼。
 
 下一步：[SSU 是什麼](/zh-tw/account/what-is-ssu/)。

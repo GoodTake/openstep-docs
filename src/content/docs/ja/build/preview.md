@@ -7,7 +7,7 @@ sidebar:
 
 **Preview** は作業ページの右側です。サイトの現時点の状態が表示されるので、ほかの誰かが開ける前に、クリックして試せます。
 
-1. 右側上部の **Preview** をクリックします。builder が作業している間は **Building your The Cozy Coffee Table…**、続いて **Opening your The Cozy Coffee Table…** と表示されたカードが出て、そのあとサイトが表示されます。
+1. 右側上部の **Preview** をクリックします。AI が作業している間は **Building your The Cozy Coffee Table…**、続いて **Opening your The Cozy Coffee Table…** と表示されたカードが出て、そのあとサイトが表示されます。
 2. ページ選択でページを選びます。最初は **Home** です。コーヒーショップでは **Home**、**Menu**、**Book a table** が並びます。
 3. デバイス選択で **Desktop** か **Mobile** を選ぶと、どちらのサイズでもサイトを確認できます。
 4. 訪問者になったつもりでサイトを使います。**Book a table** でフォームに入力して **Book a table** をクリックすると、サイトが予約を保存して確認を表示します。

@@ -21,7 +21,7 @@ Connector 讓你的網站使用你在其他服務的帳號：把訂位寫進 Goo
   ]}
 />
 
-builder 也可能在對話裡用一張卡片請你連線，點卡片上的 **Connect** 即可。
+AI 也可能在對話裡用一張卡片請你連線，點卡片上的 **Connect** 即可。
 
 ## 金鑰放在哪裡
 
@@ -92,7 +92,7 @@ builder 也可能在對話裡用一張卡片請你連線，點卡片上的 **Con
 
 ## 交易 Connector
 
-交易 Connector 讓 builder 和你的網站使用你的交易所帳戶：讀取餘額和持倉、下單、平倉。你在 **Plugins & connections** 連上自己的交易所帳戶：在交易所頁面上或用錢包授權；OKX 和 Binance 則是把你自己帳戶的 API key 貼進連線表單。金鑰不會進到對話或程式碼裡。
+交易 Connector 讓 AI 和你的網站使用你的交易所帳戶：讀取餘額和持倉、下單、平倉。你在 **Plugins & connections** 連上自己的交易所帳戶：在交易所頁面上或用錢包授權；OKX 和 Binance 則是把你自己帳戶的 API key 貼進連線表單。金鑰不會進到對話或程式碼裡。
 
 <Flow
   numbered
@@ -100,23 +100,23 @@ builder 也可能在對話裡用一張卡片請你連線，點卡片上的 **Con
     { title: '點 Connect', text: 'Console → Plugins & connections。' },
     { title: '授權或填入 key', text: '在交易所登入、用錢包簽名，或貼上 API key。' },
     { title: 'OpenStep 連線', text: '把授權結果或 key 加密保存。', highlight: true },
-    { title: 'builder 和網站交易', text: '讀餘額、下單、平倉。' },
+    { title: 'AI 和網站交易', text: '讀餘額、下單、平倉。' },
   ]}
 />
 
 :::caution[下單是真的]
-在 Preview 裡，網站用你連線的帳戶交易；在對話裡，你一開口 builder 就可能下單。建造時，交易所有模擬盤或測試網的話盡量用它。
+在 Preview 裡，網站用你連線的帳戶交易；在對話裡，你一開口 AI 就可能下單。建造時，交易所有模擬盤或測試網的話盡量用它。
 :::
 
 連線顯示 **Needs reconnect** 時，點 **Reconnect** 重新授權。
 
 ## 外掛：MCP servers
 
-外掛讓 **builder** 在對話中多一些工具可用，例如查詢合作方服務的資料。外掛由平台加入，Agent 的 owner 在 **Plugins & connections → MCP servers** 裡開啟。平台有提供外掛時才會出現這一區。
+外掛讓 **AI** 在對話中多一些工具可用，例如查詢合作方服務的資料。外掛由平台加入，Agent 的 owner 在 **Plugins & connections → MCP servers** 裡開啟。平台有提供外掛時才會出現這一區。
 
 <Flow
   steps={[
-    { title: '對話中的 builder', text: '任務需要時呼叫工具。' },
+    { title: '對話中的 AI', text: '任務需要時呼叫工具。' },
     { title: 'OpenStep', text: '確認工具已開啟，並加上金鑰。', highlight: true },
     { title: 'MCP server', text: '回傳資料。' },
   ]}

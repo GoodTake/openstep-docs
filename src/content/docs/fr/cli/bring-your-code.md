@@ -39,7 +39,7 @@ cd my-site
 openstep apps list
 ```
 
-`agent create` affiche le nouvel agent en JSON ; son `id` est l'ID de l'agent. Sans `--product`, l'agent utilise **Web builder**. `agent checkout` copie les Apps de l'agent dans `apps/<app-key>/` ; un nouvel agent en a une, en général `apps/app/`. Les exemples ci-dessous utilisent `app` comme clé d'App ; utilisez celle que `apps list` affiche.
+`agent create` affiche le nouvel agent en JSON ; son `id` est l'ID de l'agent. Sans `--product`, l'agent utilise **Web app**. `agent checkout` copie les Apps de l'agent dans `apps/<app-key>/` ; un nouvel agent en a une, en général `apps/app/`. Les exemples ci-dessous utilisent `app` comme clé d'App ; utilisez celle que `apps list` affiche.
 
 L'App démarre avec un petit site qui fonctionne et les fichiers de la plateforme que votre code utilisera. Vous remplacez le site par le vôtre à l'étape 3 et vous gardez les fichiers de la plateforme.
 
@@ -141,7 +141,7 @@ Publish exécute `functions/` exactement comme vous l'avez poussé, sans `npm in
    const { express } = require('./vendor.cjs');
    ```
 
-Regroupez de nouveau avant de pousser chaque fois que vous ajoutez ou mettez à jour un paquet. Publish accepte jusqu'à 128 Mio pour l'ensemble de `functions/`, `vendor.cjs` compris, mais gardez chaque fichier, `vendor.cjs` aussi, sous 25 Mio : un fichier plus gros fait échouer l'aperçu de l'App sur la page de travail et les tours du builder. Vérifiez que le `.gitignore` de l'App n'ignore pas `functions/vendor.cjs`, par exemple avec une ligne `*.cjs` : push laisse de côté les fichiers qu'il ignore, et le fichier regroupé n'atteindrait donc jamais la plateforme.
+Regroupez de nouveau avant de pousser chaque fois que vous ajoutez ou mettez à jour un paquet. Publish accepte jusqu'à 128 Mio pour l'ensemble de `functions/`, `vendor.cjs` compris, mais gardez chaque fichier, `vendor.cjs` aussi, sous 25 Mio : un fichier plus gros fait échouer l'aperçu de l'App sur la page de travail et les tours de l'IA. Vérifiez que le `.gitignore` de l'App n'ignore pas `functions/vendor.cjs`, par exemple avec une ligne `*.cjs` : push laisse de côté les fichiers qu'il ignore, et le fichier regroupé n'atteindrait donc jamais la plateforme.
 
 ## 4. L'exécuter sur votre ordinateur
 
@@ -423,6 +423,6 @@ L'adresse en ligne de l'App est `https://app-<id>.openstep.academy`, où `<id>` 
 
 - Les appels d'IA, les e-mails, les actions on-chain et le temps pendant lequel votre App publiée tourne sont facturés en SSU au propriétaire de l'agent. Voir [La page Billing](/fr/account/balance/).
 - `openstep pull` et chaque push remettent dans votre dossier la version actuelle des fichiers de la plateforme. Modifiez vos propres fichiers et importez depuis ceux de la plateforme.
-- Une fois votre site dans l'App, vous pouvez aussi le modifier depuis la discussion de la page de travail ou avec `openstep agent chat`. Le builder travaille sur le même code.
+- Une fois votre site dans l'App, vous pouvez aussi le modifier depuis la discussion de la page de travail ou avec `openstep agent chat`. L'IA travaille sur le même code.
 
 Suite : [Qu'est-ce que le SSU](/fr/account/what-is-ssu/).

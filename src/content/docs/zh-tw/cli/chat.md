@@ -1,17 +1,17 @@
 ---
 title: 在終端機裡對話
-description: 不離開終端機，就能與 builder 交談、回答它的問題、核准計畫，以及暫停或停止建造。
+description: 不離開終端機，就能與 AI 交談、回答它的問題、核准計畫，以及暫停或停止建造。
 sidebar:
   order: 4
 ---
 
-`openstep agent chat` 會向 Agent 的 builder 送出一則訊息，也就是你在工作頁上對話的同一個 builder。CLI 會即時顯示這一輪的過程。這一輪結束時，或 builder 需要你提供某樣東西時（一個問題、一份待核准的計畫，或一個要提供的值），它就會停下來。
+`openstep agent chat` 會向 Agent 的 AI 送出一則訊息，也就是你在工作頁上對話的同一個 AI。CLI 會即時顯示這一輪的過程。這一輪結束時，或 AI 需要你提供某樣東西時（一個問題、一份待核准的計畫，或一個要提供的值），它就會停下來。
 
 你必須是這個 Agent 的擁有者或編輯者。建造會花費 SSU，和在工作頁上一樣。
 
 ## 送出訊息
 
-1. 選擇模式。用 `brainstorm` 先把你想要的東西談清楚。用 `build` 讓 builder 立刻修改 Agent。見 [Build 與 Brainstorm](/zh-tw/build/modes/)。
+1. 選擇模式。用 `brainstorm` 先把你想要的東西談清楚。用 `build` 讓 AI 立刻修改 Agent。見 [Build 與 Brainstorm](/zh-tw/build/modes/)。
 
    ```sh
    openstep agent chat "Add a page where guests can book a table" --mode brainstorm
@@ -19,7 +19,7 @@ sidebar:
 
    沒有 `--mode` 時，訊息會以 `build` 執行。
 
-2. 要告訴 builder 你正在看哪個 App 和哪個檔案，請加上 `--app` 和 `--path`。這是提示，不是限制。builder 也可能修改其他 App。
+2. 要告訴 AI 你正在看哪個 App 和哪個檔案，請加上 `--app` 和 `--path`。這是提示，不是限制。AI 也可能修改其他 App。
 
    ```sh
    openstep agent chat "Make this header sticky" --mode build --app web --path src/App.tsx
@@ -29,7 +29,7 @@ sidebar:
 
 ## 回答問題
 
-在 Brainstorm 中，builder 會問一輪問題。輸出中的問題事件帶有一個 request ID。
+在 Brainstorm 中，AI 會問一輪問題。輸出中的問題事件帶有一個 request ID。
 
 ```sh
 openstep agent question --turn <turn-id> --request <request-id> --answers '[["Option A"],["Yes"]]'
@@ -39,7 +39,7 @@ openstep agent question --turn <turn-id> --request <request-id> --answers '[["Op
 
 ## 核准計畫
 
-當 builder 顯示一份等待你處理的計畫時，輸出會包含該計畫與它的 hash。你可以核准，或要求修改。
+當 AI 顯示一份等待你處理的計畫時，輸出會包含該計畫與它的 hash。你可以核准，或要求修改。
 
 ```sh
 openstep agent plan approve --hash <plan-hash>
@@ -62,7 +62,7 @@ openstep agent plan values --app <app-key>
 openstep agent plan value <name> --app <app-key>
 ```
 
-builder 也可能在建造進行到一半時停下來，要求一個輸入。請用輸出中的 input request ID 來回答：
+AI 也可能在建造進行到一半時停下來，要求一個輸入。請用輸出中的 input request ID 來回答：
 
 ```sh
 openstep agent input <input-request-id> --choice <option>
@@ -104,7 +104,7 @@ openstep agent chat --history true
 
 ## 注意事項
 
-- builder 完成後，請執行 `openstep pull`，把它的變更帶進你的資料夾。之後才推送你自己的編輯。見 [推送與發布](/zh-tw/cli/push-publish/)。
+- AI 完成後，請執行 `openstep pull`，把它的變更帶進你的資料夾。之後才推送你自己的編輯。見 [推送與發布](/zh-tw/cli/push-publish/)。
 - 加上 `--json` 可取得單一的機器可讀結果，而不是串流。
 
 下一步：[在本機執行 App](/zh-tw/cli/dev/)。

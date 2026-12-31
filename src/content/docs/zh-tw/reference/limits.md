@@ -12,4 +12,4 @@ sidebar:
 - **Publish** 會讓 Agent 的每個 App 一起上線。只要有一個 App 失敗，就不會有任何改變，線上版本維持原樣。
 - 自訂網域請使用當時 **Console** 中 **Domains** 底下顯示的 DNS 目標。每個 App 有自己的網域。見 [網域](/zh-tw/build/domains/)。
 - App 上線運作與建造都會花費 SSU。見 [SSU 是什麼](/zh-tw/account/what-is-ssu/)。
-- 本站說明的是 builder 產品。請不要把內部工程規格或部署筆記當作使用者文件。
+- 本站說明的是 OpenStep Studio、OpenStep Desktop 和 OpenStep CLI。請不要把內部工程規格或部署筆記當作使用者文件。

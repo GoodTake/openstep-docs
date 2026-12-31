@@ -7,7 +7,7 @@ sidebar:
 
 **Preview** is the right side of the work page. It shows your site as it is right now, so you can click around and try it before anyone else can.
 
-1. Click **Preview** at the top of the right side. While the builder works you see a card that says **Building your The Cozy Coffee Table…**, then **Opening your The Cozy Coffee Table…**, and then the site.
+1. Click **Preview** at the top of the right side. While the AI works you see a card that says **Building your The Cozy Coffee Table…**, then **Opening your The Cozy Coffee Table…**, and then the site.
 2. Pick a page with the page picker, which starts on **Home**. For the coffee shop it lists **Home**, **Menu** and **Book a table**.
 3. Pick **Desktop** or **Mobile** from the device picker to see the site at either size.
 4. Use the site as a visitor would. On **Book a table**, fill in the form and click **Book a table**: the site saves the booking and shows a confirmation.

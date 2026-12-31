@@ -99,13 +99,19 @@ const FORBIDDEN = [
   /\bprojets?\b/i,
 ];
 
-function walk(dir, acc = []) {
+// The product is called OpenStep Studio, and what does the work is "the AI". The old word stays only in addresses, code
+// blocks and inline code, which hold what the CLI takes and prints.
+const OLD_NAME = /\bbuilders?\b/i;
+const OLD_NAME_KEPT = /^ *```[^\n]*\n[\s\S]*?^ *```|`[^`\n]+`|https?:\/\/[^\s)"'<>]+|\bbuilder\.openstep\.academy\b|\/images\/[^\s)"']+/gm;
+const TEXT_ELSEWHERE = ['src/components', 'src/sections.mjs', 'diagrams', 'public/architecture'];
+
+function walk(dir, types = /\.(md|mdx)$/, acc = []) {
   if (!existsSync(dir)) return acc;
+  if (!statSync(dir).isDirectory()) return types.test(dir) ? [...acc, dir] : acc;
   for (const name of readdirSync(dir)) {
     const full = join(dir, name);
-    const st = statSync(full);
-    if (st.isDirectory()) walk(full, acc);
-    else if (/\.(md|mdx)$/.test(name)) acc.push(full);
+    if (statSync(full).isDirectory()) walk(full, types, acc);
+    else if (types.test(name)) acc.push(full);
   }
   return acc;
 }
@@ -130,6 +136,15 @@ for (const file of walk(docsRoot)) {
     if (localeRel.startsWith('desktop/') && re === DESKTOP_BUTTON_TERM) continue;
     if (re.test(text)) errors.push(`${rel}: forbidden term ${re}`);
   }
+  checkOldName(rel, text);
+}
+
+for (const file of TEXT_ELSEWHERE.flatMap((path) => walk(join(root, path), /\.(astro|mjs|json|html)$/))) {
+  checkOldName(relative(root, file), readFileSync(file, 'utf8'));
+}
+
+function checkOldName(rel, text) {
+  if (OLD_NAME.test(text.replace(OLD_NAME_KEPT, ''))) errors.push(`${rel}: old name ${OLD_NAME}`);
 }
 
 function walkHtml(dir, acc = []) {

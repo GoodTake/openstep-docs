@@ -21,7 +21,7 @@ Un connector permet à votre site de travailler avec l'un de vos comptes sur un 
   ]}
 />
 
-Le builder peut aussi vous le demander dans le chat, avec une carte. Cliquez sur **Connect** sur la carte pour commencer.
+L'IA peut aussi vous le demander dans le chat, avec une carte. Cliquez sur **Connect** sur la carte pour commencer.
 
 ## Où est votre clé
 
@@ -92,7 +92,7 @@ Le fonctionnement du trading : voir [Connectors de trading](#connectors-de-tradi
 
 ## Connectors de trading
 
-Les connectors de trading permettent au builder et à votre site de travailler avec votre compte d'exchange : lire les soldes et les positions, passer et clôturer des ordres. Vous connectez votre propre compte d'exchange dans **Plugins & connections** : approuvez sur la page de l'exchange ou avec votre wallet, ou, pour OKX et Binance, collez une API key de votre compte dans le formulaire de connexion. Les clés n'entrent jamais dans le chat ou le code.
+Les connectors de trading permettent à l'IA et à votre site de travailler avec votre compte d'exchange : lire les soldes et les positions, passer et clôturer des ordres. Vous connectez votre propre compte d'exchange dans **Plugins & connections** : approuvez sur la page de l'exchange ou avec votre wallet, ou, pour OKX et Binance, collez une API key de votre compte dans le formulaire de connexion. Les clés n'entrent jamais dans le chat ou le code.
 
 <Flow
   numbered
@@ -100,23 +100,23 @@ Les connectors de trading permettent au builder et à votre site de travailler a
     { title: 'Cliquez sur Connect', text: 'Console → Plugins & connections.' },
     { title: 'Approuvez ou ajoutez une clé', text: 'Connectez-vous sur l\'exchange, signez avec votre wallet, ou collez une API key.' },
     { title: 'OpenStep se connecte', text: 'Il garde l\'approbation ou la clé, chiffrée.', highlight: true },
-    { title: 'Le builder et le site tradent', text: 'Lire les soldes, passer et clôturer des ordres.' },
+    { title: "L'IA et le site tradent", text: 'Lire les soldes, passer et clôturer des ordres.' },
   ]}
 />
 
 :::caution[Les ordres sont réels]
-En Preview, votre site trade avec le compte connecté, et dans le chat le builder peut passer un ordre si vous le demandez. Pendant la construction, utilisez un compte démo ou testnet quand l'exchange en propose un.
+En Preview, votre site trade avec le compte connecté, et dans le chat l'IA peut passer un ordre si vous le demandez. Pendant la construction, utilisez un compte démo ou testnet quand l'exchange en propose un.
 :::
 
 Quand une connexion affiche **Needs reconnect**, cliquez sur **Reconnect** et approuvez de nouveau.
 
 ## Plugins : MCP servers
 
-Les plugins donnent des outils en plus au **builder** pendant qu'il travaille dans le chat, par exemple pour consulter les données d'un service partenaire. La plateforme les ajoute. Le owner de l'agent les active dans **Plugins & connections → MCP servers**. Cette section n'apparaît que si la plateforme en propose.
+Les plugins donnent des outils en plus à **l'IA** pendant qu'elle travaille dans le chat, par exemple pour consulter les données d'un service partenaire. La plateforme les ajoute. Le owner de l'agent les active dans **Plugins & connections → MCP servers**. Cette section n'apparaît que si la plateforme en propose.
 
 <Flow
   steps={[
-    { title: 'Le builder, dans le chat', text: 'Appelle un outil quand la tâche en a besoin.' },
+    { title: "L'IA, dans le chat", text: 'Appelle un outil quand la tâche en a besoin.' },
     { title: 'OpenStep', text: 'Vérifie que l\'outil est activé et ajoute la clé.', highlight: true },
     { title: 'Le MCP server', text: 'Répond avec les données.' },
   ]}

@@ -7,7 +7,7 @@ sidebar:
 
 **Preview** est le côté droit de la page de travail. Il montre votre site tel qu'il est en ce moment, pour que vous puissiez cliquer partout et l'essayer avant que quiconque d'autre le puisse.
 
-1. Cliquez sur **Preview** en haut du côté droit. Pendant que le builder travaille, vous voyez une carte qui indique **Building your The Cozy Coffee Table…**, puis **Opening your The Cozy Coffee Table…**, puis le site.
+1. Cliquez sur **Preview** en haut du côté droit. Pendant que l'IA travaille, vous voyez une carte qui indique **Building your The Cozy Coffee Table…**, puis **Opening your The Cozy Coffee Table…**, puis le site.
 2. Choisissez une page avec le sélecteur de page, qui démarre sur **Home**. Pour le café, il liste **Home**, **Menu** et **Book a table**.
 3. Choisissez **Desktop** ou **Mobile** dans le sélecteur d'appareil pour voir le site dans l'une ou l'autre taille.
 4. Utilisez le site comme le ferait un visiteur. Sur **Book a table**, remplissez le formulaire et cliquez sur **Book a table** : le site enregistre la réservation et affiche une confirmation.

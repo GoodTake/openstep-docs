@@ -21,7 +21,7 @@ A connector lets your site work with one of your accounts on another service: sa
   ]}
 />
 
-The builder can also ask you in the chat, with a card. Click **Connect** on the card to start.
+The AI can also ask you in the chat, with a card. Click **Connect** on the card to start.
 
 ## Where your key lives
 
@@ -92,7 +92,7 @@ How trading works: see [Trading connectors](#trading-connectors) below.
 
 ## Trading connectors
 
-Trading connectors let the builder and your site work with your exchange account: read balances and positions, place and close orders. You connect your own exchange account in **Plugins & connections**: approve on the exchange's page or with your wallet, or, for OKX and Binance, paste an API key from your own account into the connect form. Keys never go into the chat or the code.
+Trading connectors let the AI and your site work with your exchange account: read balances and positions, place and close orders. You connect your own exchange account in **Plugins & connections**: approve on the exchange's page or with your wallet, or, for OKX and Binance, paste an API key from your own account into the connect form. Keys never go into the chat or the code.
 
 <Flow
   numbered
@@ -100,23 +100,23 @@ Trading connectors let the builder and your site work with your exchange account
     { title: 'Click Connect', text: 'Console → Plugins & connections.' },
     { title: 'Approve or add a key', text: 'Sign in on the exchange, sign with your wallet, or paste an API key.' },
     { title: 'OpenStep connects', text: 'It keeps the approval or key, encrypted.', highlight: true },
-    { title: 'Builder and site trade', text: 'Read balances, place and close orders.' },
+    { title: 'The AI and your site trade', text: 'Read balances, place and close orders.' },
   ]}
 />
 
 :::caution[Orders are real]
-In Preview your site trades with your connected account, and in the chat the builder can place an order when you ask. Build with a demo or testnet account where the exchange offers one.
+In Preview your site trades with your connected account, and in the chat the AI can place an order when you ask. Build with a demo or testnet account where the exchange offers one.
 :::
 
 When a connection shows **Needs reconnect**, click **Reconnect** and approve again.
 
 ## Plugins: MCP servers
 
-Plugins give the **builder** extra tools while it works in the chat, for example to look up data from a partner service. The platform adds them. The agent owner turns them on under **Plugins & connections → MCP servers**. This section shows only when the platform offers some.
+Plugins give the **AI** extra tools while it works in the chat, for example to look up data from a partner service. The platform adds them. The agent owner turns them on under **Plugins & connections → MCP servers**. This section shows only when the platform offers some.
 
 <Flow
   steps={[
-    { title: 'The builder, in chat', text: 'Calls a tool when the task needs it.' },
+    { title: 'The AI, in chat', text: 'Calls a tool when the task needs it.' },
     { title: 'OpenStep', text: 'Checks the tool is turned on and adds the key.', highlight: true },
     { title: 'The MCP server', text: 'Answers with the data.' },
   ]}

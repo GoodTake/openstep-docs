@@ -5,10 +5,10 @@ sidebar:
   order: 10
 ---
 
-A site can be more than pages and a form. The platform offers a set of features that the builder can wire into your site, and you do not set any of them up yourself. This page is a map of what exists, not a manual: you ask for what you want in the chat, and the builder knows how to build it.
+A site can be more than pages and a form. The platform offers a set of features that the AI can wire into your site, and you do not set any of them up yourself. This page is a map of what exists, not a manual: you ask for what you want in the chat, and the AI knows how to build it.
 
 1. Say what you want in plain words. For the coffee shop: *When someone books a table, email them a confirmation.*
-2. The builder adds it. If it needs a value only you have, such as a key for an outside service, it asks you in a dialog. See [Environment values](/build/environment-values/).
+2. The AI adds it. If it needs a value only you have, such as a key for an outside service, it asks you in a dialog. See [Environment values](/build/environment-values/).
 3. Try it in [Preview](/build/preview/), then [publish](/build/go-live/).
 
 ## AI features
@@ -25,7 +25,7 @@ Your site can work with smart contracts on Base: read them, write to them, and l
 
 ## Payments in SSU
 
-Your site can take payment from visitors in SSU, for products, orders, tips or memberships. SSU is the only payment channel a site has. Do not ask the builder to add an outside payment service.
+Your site can take payment from visitors in SSU, for products, orders, tips or memberships. SSU is the only payment channel a site has. Do not ask the AI to add an outside payment service.
 
 ## Scheduled tasks
 
@@ -42,6 +42,6 @@ Your site can keep its own records, such as the bookings in the coffee shop. You
 ## Good to know
 
 - Building, these features and running a site live are all charged in SSU. Each charge is listed on the [Billing page](/account/balance/). See also [What is SSU](/account/what-is-ssu/).
-- If you are not sure a feature exists, ask the builder. It will say what it can and cannot do.
+- If you are not sure a feature exists, ask the AI. It will say what it can and cannot do.
 
 Next: [Environment values](/build/environment-values/).
