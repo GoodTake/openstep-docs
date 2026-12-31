@@ -16,9 +16,9 @@ OpenStep Desktop을 처음 열면 ChatGPT, Claude, Google 중 어떤 계정이 �
 1. **ChatGPT 계정** 옆의 **Codex 열기**를 클릭합니다.
 2. 링크가 나올 때까지 Enter를 누릅니다.
 3. 링크를 클릭하고 브라우저에서 로그인합니다.
-4. OpenStep Desktop으로 돌아갑니다. Codex를 사용할 수 있다고 표시되면 **채팅 시작**을 클릭합니다.
+4. OpenStep Desktop으로 돌아갑니다. Codex가 선택된 상태로 작업 영역이 자동으로 열립니다.
 
-![왼쪽에는 단계가, 오른쪽에는 로그인 링크를 표시한 Codex가 있는 OpenStep Desktop.](/images/desktop/own-tools-1.webp)
+![왼쪽에는 세 단계가, 오른쪽에는 로그인 방법을 묻는 Codex가 있는 OpenStep Desktop.](/images/desktop/own-tools-1.webp)
 
 로그인했는데 브라우저의 페이지가 열리지 않으면 **로그인했는데 페이지가 열리지 않나요?**를 클릭합니다. 그 페이지의 주소 전체(`localhost` 또는 `127.0.0.1`로 시작)를 복사해 붙여 넣고 **보내기**를 클릭합니다.
 
@@ -30,21 +30,27 @@ OpenStep Desktop을 처음 열면 ChatGPT, Claude, Google 중 어떤 계정이 �
 2. 링크가 나올 때까지 Enter를 누릅니다.
 3. 링크를 클릭하고 브라우저에서 로그인합니다.
 4. 웹페이지에 코드가 나오면 복사해서 Claude Code에 붙여 넣습니다.
-5. Claude Code를 사용할 수 있다고 표시되면 **채팅 시작**을 클릭합니다.
+5. Claude Code가 선택된 상태로 작업 영역이 자동으로 열립니다.
 
 [Anthropic의 로그인 안내](https://code.claude.com/docs/en/authentication)를 참고하세요.
 
 ## Antigravity
 
-Antigravity는 별도의 창에서 실행되며 채팅 페이지는 없습니다.
+Antigravity는 별도의 창에서 실행됩니다.
 
 1. **Google 계정** 옆의 **Antigravity 열기**를 클릭합니다.
 2. 링크가 나올 때까지 Enter를 누릅니다.
 3. 링크를 클릭하고 브라우저에서 로그인합니다.
 4. 웹페이지에 코드가 나오면 복사해서 Antigravity에 붙여 넣습니다.
-5. **로그인 완료, 시작하기**를 클릭합니다.
+5. **로그인 완료, 작업 영역 열기**를 클릭합니다.
 
 [Google의 로그인 안내](https://antigravity.google/docs/install)를 참고하세요.
+
+## 다른 도구로 바꾸기
+
+1. 입력란 아래의 모델 이름을 클릭합니다.
+2. 왼쪽에서 Codex나 Claude를 고른 다음 모델을 고릅니다.
+3. 도구에 **로그인 안 됨**라고 표시되면 **Claude Code 열기** 또는 **Codex 열기**를 클릭하고 위의 단계대로 로그인합니다. 그 도구가 선택된 상태로 작업 영역으로 돌아옵니다.
 
 ## OpenStep이 하는 일과 하지 않는 일
 

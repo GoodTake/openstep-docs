@@ -14,7 +14,7 @@ You sign in once, buy a plan in your browser, and Desktop connects by itself.
 3. Check **Requesting device**. It should show the Mac you are using.
 4. Click **Approve**. The page says **Signed in. You can return to OpenStep Desktop.**
 
-If the browser did not open, click **Open the page again** in Desktop.
+If the browser did not open, click **Open the page again** in Desktop. If your wallet or your OpenStep account is in another browser, click **Copy link** and open the link there.
 
 ## Choose a plan
 

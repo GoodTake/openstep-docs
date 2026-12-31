@@ -16,9 +16,9 @@ Codex、Claude Code 和 Antigravity 已經替你裝好。你要用自己的帳�
 1. 在 **ChatGPT account** 旁邊，點選 **Open Codex**。
 2. 按 Enter，直到出現連結。
 3. 點選連結，在瀏覽器裡登入。
-4. 回到 OpenStep Desktop。看到 Codex 可以使用後，點選 **Start chatting**。
+4. 回到 OpenStep Desktop。工作區會自動打開，並且已經選好 Codex。
 
-![OpenStep Desktop 左邊是步驟，右邊是 Codex 和它顯示的登入連結。](/images/desktop/own-tools-1.webp)
+![OpenStep Desktop 左邊是三個步驟，右邊是詢問登入方式的 Codex。](/images/desktop/own-tools-1.webp)
 
 如果你已經登入，但瀏覽器裡的網頁打不開，點選 **Signed in, but the page won't open?**。複製那個網頁的完整網址（開頭是 `localhost` 或 `127.0.0.1`），貼到那裡，再點選 **Send**。
 
@@ -30,21 +30,27 @@ Codex、Claude Code 和 Antigravity 已經替你裝好。你要用自己的帳�
 2. 按 Enter，直到出現連結。
 3. 點選連結，在瀏覽器裡登入。
 4. 如果網頁給你一組代碼，把它複製並貼到 Claude Code。
-5. 看到 Claude Code 可以使用後，點選 **Start chatting**。
+5. 工作區會自動打開，並且已經選好 Claude Code。
 
 見 [Anthropic 的登入說明](https://code.claude.com/docs/en/authentication)。
 
 ## Antigravity
 
-Antigravity 在自己的視窗裡執行，沒有對話頁面。
+Antigravity 在自己的視窗裡執行。
 
 1. 在 **Google account** 旁邊，點選 **Open Antigravity**。
 2. 按 Enter，直到出現連結。
 3. 點選連結，在瀏覽器裡登入。
 4. 如果網頁給你一組代碼，把它複製並貼到 Antigravity。
-5. 點選 **I'm signed in, start**。
+5. 點選 **I'm signed in, open workspace**。
 
 見 [Google 的登入說明](https://antigravity.google/docs/install)。
+
+## 切換到另一個工具
+
+1. 點選輸入框下方的模型名稱。
+2. 在左邊選 Codex 或 Claude，再選一個模型。
+3. 如果工具顯示 **Not signed in**，點選 **Open Claude Code** 或 **Open Codex**，照上面的步驟登入。之後會回到工作區，並且已經選好那個工具。
 
 ## OpenStep 做什麼、不做什麼
 

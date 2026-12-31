@@ -14,7 +14,7 @@ sidebar:
 3. **Requesting device**（リクエスト元のデバイス）を確認します。いま使っている Mac が表示されているはずです。
 4. **Approve**（承認）をクリックします。ページに **Signed in. You can return to OpenStep Desktop.**（サインインしました。OpenStep Desktop に戻れます）と表示されます。
 
-ブラウザーが開かなかった場合は、Desktop で **Open the page again** をクリックします。
+ブラウザーが開かなかった場合は、Desktop で **ページをもう一度開く** をクリックします。ウォレットや OpenStep アカウントが別のブラウザーにある場合は、**リンクをコピー** をクリックし、そのブラウザーでリンクを開きます。
 
 ## プランを選ぶ
 

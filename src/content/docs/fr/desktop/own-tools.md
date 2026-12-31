@@ -16,9 +16,9 @@ Pour passer cette étape, cliquez sur **Plus tard**. Pour y revenir, ouvrez les 
 1. À côté de **Compte ChatGPT**, cliquez sur **Ouvrir Codex**.
 2. Appuyez sur Entrée jusqu'à voir un lien.
 3. Cliquez sur le lien et connectez-vous dans votre navigateur.
-4. Retournez dans OpenStep Desktop. Quand il indique que Codex est prêt, cliquez sur **Commencer à discuter**.
+4. Retournez dans OpenStep Desktop. Votre espace de travail s'ouvre tout seul, avec Codex sélectionné.
 
-![OpenStep Desktop avec les étapes à gauche et, à droite, Codex qui affiche son lien de connexion.](/images/desktop/own-tools-1.webp)
+![OpenStep Desktop avec les trois étapes à gauche et, à droite, Codex qui demande comment se connecter.](/images/desktop/own-tools-1.webp)
 
 Si vous êtes connecté mais que la page ne s'ouvre pas dans votre navigateur, cliquez sur **Connecté, mais la page ne s’ouvre pas ?**. Copiez l'adresse complète de cette page, qui commence par `localhost` ou `127.0.0.1`, collez-la à cet endroit et cliquez sur **Envoyer**.
 
@@ -30,21 +30,27 @@ Voir [le guide de connexion d'OpenAI](https://learn.chatgpt.com/docs/auth).
 2. Appuyez sur Entrée jusqu'à voir un lien.
 3. Cliquez sur le lien et connectez-vous dans votre navigateur.
 4. Si la page web vous donne un code, copiez-le et collez-le dans Claude Code.
-5. Quand OpenStep Desktop indique que Claude Code est prêt, cliquez sur **Commencer à discuter**.
+5. Votre espace de travail s'ouvre tout seul, avec Claude Code sélectionné.
 
 Voir [le guide de connexion d'Anthropic](https://code.claude.com/docs/en/authentication).
 
 ## Antigravity
 
-Antigravity s'ouvre dans sa propre fenêtre. Il n'a pas de page de discussion.
+Antigravity s'ouvre dans sa propre fenêtre.
 
 1. À côté de **Compte Google**, cliquez sur **Ouvrir Antigravity**.
 2. Appuyez sur Entrée jusqu'à voir un lien.
 3. Cliquez sur le lien et connectez-vous dans votre navigateur.
 4. Si la page web vous donne un code, copiez-le et collez-le dans Antigravity.
-5. Cliquez sur **C’est fait, commencer**.
+5. Cliquez sur **C’est fait, ouvrir l’espace de travail**.
 
 Voir [le guide de connexion de Google](https://antigravity.google/docs/install).
+
+## Changer d'outil
+
+1. Cliquez sur le nom du modèle en bas de la zone de message.
+2. Choisissez Codex ou Claude à gauche, puis un modèle.
+3. Si l'outil affiche **Non connecté**, cliquez sur **Ouvrir Claude Code** ou **Ouvrir Codex** et connectez-vous comme ci-dessus. Vous revenez à votre espace de travail avec cet outil sélectionné.
 
 ## Ce qu'OpenStep fait et ne fait pas
 

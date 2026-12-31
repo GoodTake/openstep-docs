@@ -16,9 +16,9 @@ OpenStep Desktop を初めて開くと、ChatGPT、Claude、Google のどのア�
 1. **ChatGPT アカウント** の横の **Codex を開く** をクリックします。
 2. リンクが出るまで Enter キーを押します。
 3. リンクをクリックし、ブラウザーでサインインします。
-4. OpenStep Desktop に戻ります。Codex が使えると表示されたら、**チャットを始める** をクリックします。
+4. OpenStep Desktop に戻ります。Codex が選ばれた状態で、ワークスペースが自動で開きます。
 
-![OpenStep Desktop の左側に手順、右側にサインイン用のリンクを表示した Codex。](/images/desktop/own-tools-1.webp)
+![OpenStep Desktop の左側に 3 つの手順、右側にサインイン方法を尋ねる Codex。](/images/desktop/own-tools-1.webp)
 
 サインインしたのにブラウザーのページが開かない場合は、**サインインしたのにページが開きませんか？** をクリックします。そのページのアドレス全体（`localhost` または `127.0.0.1` で始まります）をコピーして貼り付け、**送信** をクリックします。
 
@@ -30,21 +30,27 @@ OpenStep Desktop を初めて開くと、ChatGPT、Claude、Google のどのア�
 2. リンクが出るまで Enter キーを押します。
 3. リンクをクリックし、ブラウザーでサインインします。
 4. Web ページにコードが表示された場合は、コピーして Claude Code に貼り付けます。
-5. Claude Code が使えると表示されたら、**チャットを始める** をクリックします。
+5. Claude Code が選ばれた状態で、ワークスペースが自動で開きます。
 
 [Anthropic のサインインガイド](https://code.claude.com/docs/en/authentication) を参照してください。
 
 ## Antigravity
 
-Antigravity は専用のウィンドウで動きます。チャット画面はありません。
+Antigravity は専用のウィンドウで動きます。
 
 1. **Google アカウント** の横の **Antigravity を開く** をクリックします。
 2. リンクが出るまで Enter キーを押します。
 3. リンクをクリックし、ブラウザーでサインインします。
 4. Web ページにコードが表示された場合は、コピーして Antigravity に貼り付けます。
-5. **サインイン完了、始める** をクリックします。
+5. **サインイン完了、ワークスペースを開く** をクリックします。
 
 [Google のサインインガイド](https://antigravity.google/docs/install) を参照してください。
+
+## 別のツールに切り替える
+
+1. 入力欄の下にあるモデル名をクリックします。
+2. 左側で Codex か Claude を選び、モデルを選びます。
+3. ツールに **未サインイン** と表示されている場合は、**Claude Code を開く** または **Codex を開く** をクリックし、上の手順でサインインします。そのツールが選ばれた状態でワークスペースに戻ります。
 
 ## OpenStep がすること、しないこと
 

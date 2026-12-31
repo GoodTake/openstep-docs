@@ -14,7 +14,7 @@ sidebar:
 3. **Requesting device**를 확인합니다. 지금 사용 중인 Mac이 표시되어야 합니다.
 4. **Approve**를 클릭합니다. 페이지에 **Signed in. You can return to OpenStep Desktop.** 문구가 나타납니다. 로그인되었으니 Desktop으로 돌아가도 된다는 뜻입니다.
 
-브라우저가 열리지 않았다면 Desktop에서 **Open the page again**을 클릭합니다.
+브라우저가 열리지 않았다면 Desktop에서 **페이지 다시 열기**를 클릭합니다. 지갑이나 OpenStep 계정이 다른 브라우저에 있다면 **링크 복사**를 클릭하고 그 브라우저에서 링크를 엽니다.
 
 ## 플랜 선택
 

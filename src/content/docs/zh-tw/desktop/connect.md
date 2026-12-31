@@ -14,7 +14,7 @@ sidebar:
 3. 檢查 **Requesting device**。它應該顯示你正在使用的 Mac。
 4. 點選 **Approve**。頁面會顯示 **Signed in. You can return to OpenStep Desktop.**，表示已登入，可以回到 Desktop。
 
-如果瀏覽器沒有打開，請在 Desktop 點選 **Open the page again**。
+如果瀏覽器沒有打開，請在 Desktop 點選 **Open the page again**。如果你的錢包或 OpenStep 帳號在另一個瀏覽器，點選 **Copy link**，在那個瀏覽器打開連結。
 
 ## 選擇方案
 

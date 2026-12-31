@@ -14,7 +14,7 @@ Vous vous connectez à votre compte une seule fois, vous achetez une formule dan
 3. Vérifiez **Requesting device** (l'appareil qui fait la demande). Il doit montrer le Mac que vous utilisez.
 4. Cliquez sur **Approve**. La page affiche **Signed in. You can return to OpenStep Desktop.** (vous êtes connecté et pouvez retourner dans OpenStep Desktop).
 
-Si le navigateur ne s'est pas ouvert, cliquez sur **Open the page again** dans Desktop.
+Si le navigateur ne s'est pas ouvert, cliquez sur **Rouvrir la page** dans Desktop. Si votre wallet ou votre compte OpenStep est dans un autre navigateur, cliquez sur **Copier le lien** et ouvrez le lien dans ce navigateur.
 
 ## Choisir une formule
 
