@@ -30,7 +30,7 @@ sidebar:
 目前沒有。見 [安裝 OpenStep Desktop](/zh-tw/desktop/install/)。
 
 **我需要 Claude、ChatGPT 或 Google 帳號嗎？**  
-只有使用 Claude Code、Codex 或 Antigravity 時才需要。[OpenStep 的模型](/zh-tw/desktop/openstep-models/)不需要其他帳號。
+目前需要：Desktop 使用 Claude Code、Codex 或 Antigravity，並用你自己的帳號登入。[OpenStep 的模型](/zh-tw/desktop/openstep-models/)不需要其他帳號，但尚未開放。
 
 **OpenStep 看得到我的 Claude、ChatGPT 或 Google 登入資料嗎？**  
 OpenStep 不會替你登入，也不會讀取這些登入資料。見 [使用你自己的 AI 工具](/zh-tw/desktop/own-tools/#openstep-做什麼不做什麼)。

@@ -5,6 +5,10 @@ sidebar:
   order: 5
 ---
 
+:::note
+이 모델은 아직 열리지 않았습니다. 열릴 때까지는 Desktop에서 [직접 쓰는 AI 도구](/ko/desktop/own-tools/)를 사용하세요.
+:::
+
 Desktop의 **OpenStep** 항목에서는 DeepSeek과 GLM 두 계열의 오픈 모델을 쓸 수 있습니다. 다른 업체의 계정은 필요 없습니다. 요청마다 모델이 읽고 쓰는 텍스트의 양에 따라 SSU 잔액에서 결제됩니다.
 
 100 SSU는 US$1입니다.

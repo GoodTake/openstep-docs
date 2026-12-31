@@ -13,7 +13,7 @@ Un site peut être plus que des pages et un formulaire. La plateforme propose un
 
 ## Fonctions d'IA
 
-Votre site peut demander à une IA d'écrire ou de résoudre quelque chose pendant qu'un visiteur l'utilise. Le café pourrait suggérer une boisson à partir de quelques réponses, ou rédiger une réponse à un message. Le coût en SSU dépend de la quantité de texte que l'IA lit et écrit, après une allocation mensuelle gratuite.
+Votre site peut demander à une IA d'écrire ou de résoudre quelque chose pendant qu'un visiteur l'utilise. Le café pourrait suggérer une boisson à partir de quelques réponses, ou rédiger une réponse à un message. Chaque appel coûte un peu de SSU, après une allocation mensuelle gratuite.
 
 ## E-mail
 

@@ -5,6 +5,10 @@ sidebar:
   order: 5
 ---
 
+:::note
+這些模型尚未開放。開放之前，請在 Desktop 裡使用[你自己的 AI 工具](/zh-tw/desktop/own-tools/)。
+:::
+
 Desktop 裡的 **OpenStep** 項目提供 DeepSeek 和 GLM 兩個系列的開放模型。你不需要其他廠商的帳號。每次請求都從你的 SSU 餘額扣款，依模型讀取和寫出的文字量計算。
 
 100 SSU 等於 US$1。

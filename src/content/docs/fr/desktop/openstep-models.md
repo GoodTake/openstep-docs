@@ -5,6 +5,10 @@ sidebar:
   order: 5
 ---
 
+:::note
+Ces modèles ne sont pas encore ouverts. En attendant, utilisez Desktop avec [vos propres outils d'IA](/fr/desktop/own-tools/).
+:::
+
 L'entrée **OpenStep** de Desktop vous donne deux familles de modèles ouverts, DeepSeek et GLM. Vous n'avez besoin d'aucun compte chez un autre fournisseur. Chaque requête est payée avec votre solde de SSU, selon la quantité de texte que le modèle lit et écrit.
 
 100 SSU valent 1 $ US.

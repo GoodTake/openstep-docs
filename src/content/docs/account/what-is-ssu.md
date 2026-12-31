@@ -7,7 +7,7 @@ sidebar:
 
 SSU is the token OpenStep uses. You keep a balance of it on the platform, and four things spend it:
 
-1. Building. Each turn the builder works on an agent is charged in SSU, by how much text the AI model reads and writes. The chat shows what each reply cost.
+1. Building. Each turn the builder works on an agent is charged in SSU.
 2. Platform features your apps use, such as AI calls, email and contract operations.
 3. Running an app live. After you publish an agent, keeping its Apps online is charged to your balance too.
 4. A monthly plan, if you choose one. Its price is taken from the SSU you bought.
