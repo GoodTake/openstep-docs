@@ -54,6 +54,6 @@ Desktop 裡的 **OpenStep** 項目提供 DeepSeek 和 GLM 兩個系列的開放�
 - 方案附送的 SSU 可以用在這裡，而且會比你購買的 SSU 先花掉。
 - 方案附送的 SSU 如果沒用完，會在你已付款的那個月結束時失效，方案續期也一樣。你購買的 SSU 不會過期，方案結束後也會保留。
 - 這些模型只能在雲端電腦上使用，所以在 Desktop 裡使用它們需要付費方案。
-- 用你自己帳號的 Claude Code、Codex 和 Antigravity 永遠不會用到你的 SSU。見 [使用你自己的 AI 工具](/zh-tw/desktop/own-tools/)。
+- 用你自己帳號的 Claude Code、Codex、Antigravity 和 Grok Build 永遠不會用到你的 SSU。見 [使用你自己的 AI 工具](/zh-tw/desktop/own-tools/)。
 
 下一步：[更改或取消方案](/zh-tw/desktop/manage-plan/)。

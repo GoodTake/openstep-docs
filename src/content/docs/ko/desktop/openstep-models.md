@@ -54,6 +54,6 @@ SSU 구매에 대한 자세한 내용은 [SSU 받기](/ko/start/get-ssu/)에 있
 - 플랜에 포함된 SSU를 여기에서 쓸 수 있습니다. 구매한 SSU보다 먼저 쓰입니다.
 - 플랜에 포함된 SSU 중 남은 것은 플랜이 갱신되더라도 결제한 달이 끝날 때 사라집니다. 구매한 SSU는 만료되지 않으며 플랜이 끝난 뒤에도 남습니다.
 - 이 모델들은 클라우드 컴퓨터에서만 동작하므로, Desktop에서 쓰려면 유료 플랜이 필요합니다.
-- 내 계정으로 쓰는 Claude Code, Codex, Antigravity는 SSU를 절대 쓰지 않습니다. [내 AI 도구 사용](/ko/desktop/own-tools/)을 참고하세요.
+- 내 계정으로 쓰는 Claude Code, Codex, Antigravity, Grok Build는 SSU를 절대 쓰지 않습니다. [내 AI 도구 사용](/ko/desktop/own-tools/)을 참고하세요.
 
 다음: [플랜 변경 또는 취소](/ko/desktop/manage-plan/).

@@ -27,7 +27,7 @@ Si vous payez par carte et que le paiement n'aboutit pas, vous gardez la formule
 
 Si vous payez avec le SSU que vous avez acheté et qu'il ne suffit pas, le bouton affiche **Top up** au lieu de **Pay**. Rechargez, cliquez sur **Back to Billing**, puis sur **Pay**. D'ici là, vous gardez la formule que vous avez.
 
-Votre ordinateur cloud redémarre une fois, ce qui arrête les tâches en cours. S'il doit passer sur une machine plus grande, vous vous connectez de nouveau à Claude Code, Codex et Antigravity. Vos fichiers restent.
+Votre ordinateur cloud redémarre une fois, ce qui arrête les tâches en cours. S'il doit passer sur une machine plus grande, vous vous connectez de nouveau à Claude Code, Codex, Antigravity et Grok Build. Vos fichiers restent.
 
 ## Passer à une formule inférieure
 

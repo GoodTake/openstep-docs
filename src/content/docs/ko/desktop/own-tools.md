@@ -1,19 +1,19 @@
 ---
 title: 내 AI 도구 사용
-description: OpenStep Desktop 안에서 내 계정으로 Codex, Claude Code 또는 Antigravity에 직접 로그인합니다.
+description: OpenStep Desktop 안에서 내 계정으로 Codex, Claude Code, Antigravity 또는 Grok Build에 직접 로그인합니다.
 sidebar:
   order: 4
 ---
 
-Codex, Claude Code, Antigravity는 이미 설치되어 있습니다. 내 계정으로 각 도구에 직접 로그인합니다. 도구마다 한 번만 하면 됩니다.
+Codex, Claude Code, Antigravity, Grok Build는 이미 설치되어 있습니다. 내 계정으로 각 도구에 직접 로그인합니다. 도구마다 한 번만 하면 됩니다.
 
-OpenStep Desktop을 처음 열면 ChatGPT, Claude, Google 중 어떤 계정이 있는지 묻습니다. 하나를 선택하면 단계 옆에 그 도구가 열립니다. 하나만 있으면 시작할 수 있습니다.
+OpenStep Desktop을 처음 열면 ChatGPT, Claude, Google, Grok 중 어떤 계정이 있는지 묻습니다. 하나를 선택하면 단계 옆에 그 도구가 열립니다. 하나만 있으면 시작할 수 있습니다.
 
 건너뛰려면 **나중에**를 클릭합니다. 다시 열려면 설정의 **계정**에서 **AI 계정**을 찾습니다.
 
 ## Codex
 
-1. **ChatGPT 계정** 옆의 **Codex 열기**를 클릭합니다.
+1. **ChatGPT** 옆의 **Codex 열기**를 클릭합니다.
 2. 링크가 나올 때까지 Enter를 누릅니다.
 3. 링크를 클릭하고 브라우저에서 로그인합니다.
 4. OpenStep Desktop으로 돌아갑니다. Codex가 선택된 상태로 작업 영역이 자동으로 열립니다.
@@ -26,7 +26,7 @@ OpenStep Desktop을 처음 열면 ChatGPT, Claude, Google 중 어떤 계정이 �
 
 ## Claude Code
 
-1. **Claude 계정** 옆의 **Claude Code 열기**를 클릭합니다.
+1. **Claude** 옆의 **Claude Code 열기**를 클릭합니다.
 2. 링크가 나올 때까지 Enter를 누릅니다.
 3. 링크를 클릭하고 브라우저에서 로그인합니다.
 4. 웹페이지에 코드가 나오면 복사해서 Claude Code에 붙여 넣습니다.
@@ -36,25 +36,33 @@ OpenStep Desktop을 처음 열면 ChatGPT, Claude, Google 중 어떤 계정이 �
 
 ## Antigravity
 
-Antigravity는 별도의 창에서 실행됩니다.
-
-1. **Google 계정** 옆의 **Antigravity 열기**를 클릭합니다.
+1. **Google** 옆의 **Antigravity 열기**를 클릭합니다.
 2. 링크가 나올 때까지 Enter를 누릅니다.
 3. 링크를 클릭하고 브라우저에서 로그인합니다.
 4. 웹페이지에 코드가 나오면 복사해서 Antigravity에 붙여 넣습니다.
-5. **로그인 완료, 작업 영역 열기**를 클릭합니다.
+5. Antigravity가 선택된 상태로 작업 영역이 자동으로 열립니다.
 
 [Google의 로그인 안내](https://antigravity.google/docs/install)를 참고하세요.
+
+## Grok Build
+
+1. **Grok** 옆의 **Grok Build 열기**를 클릭합니다.
+2. Grok 계정이면 아래쪽 화살표 키로 **Sign in with Grok**을 선택합니다.
+3. 링크가 나올 때까지 Enter를 누릅니다.
+4. 링크를 클릭하고 브라우저에서 로그인합니다. 이 로그인은 Cursor를 거치므로 일부 페이지에 Cursor라고 표시될 수 있습니다.
+5. OpenStep Desktop으로 돌아갑니다. Grok Build가 선택된 상태로 작업 영역이 자동으로 열립니다.
+
+[xAI의 Grok Build 안내](https://docs.grok.com/build/overview)를 참고하세요.
 
 ## 다른 도구로 바꾸기
 
 1. 입력란 아래의 모델 이름을 클릭합니다.
-2. 왼쪽에서 Codex나 Claude를 고른 다음 모델을 고릅니다.
-3. 도구에 **로그인 안 됨**라고 표시되면 **Claude Code 열기** 또는 **Codex 열기**를 클릭하고 위의 단계대로 로그인합니다. 그 도구가 선택된 상태로 작업 영역으로 돌아옵니다.
+2. 왼쪽에서 도구를 고른 다음 모델을 고릅니다. 도구마다 로그인했는지 표시됩니다.
+3. 도구에 **로그인 안 됨**라고 표시되면 **Claude Code 열기**처럼 그 도구를 여는 버튼을 클릭하고 위의 단계대로 로그인합니다. 그 도구가 선택된 상태로 작업 영역으로 돌아옵니다.
 
 ## OpenStep이 하는 일과 하지 않는 일
 
-- OpenStep은 세 도구를 제공업체가 배포한 그대로 설치하고, 클릭하면 엽니다.
+- OpenStep은 네 도구를 제공업체가 배포한 그대로 설치하고, 클릭하면 엽니다.
 - OpenStep은 대신 로그인하지 않으며, 이 도구들의 비밀번호를 절대 묻지 않습니다.
 - OpenStep은 도구가 로그인 정보를 보관하는 파일을 읽거나 복사하지 않습니다. 백업에서도 이 파일은 제외됩니다. Codex 로그인을 마치려고 붙여 넣은 주소는 Codex에만 전달되며 보관하지 않습니다.
 - 채팅에 입력한 메시지가 도구로 전달되기 전에 OpenStep이 그 텍스트를 [이용 규칙](/ko/legal/terms/#하면-안-되는-일)에 따라 확인하며, 텍스트는 보관하지 않습니다. 터미널에 입력한 내용은 확인하지 않습니다.

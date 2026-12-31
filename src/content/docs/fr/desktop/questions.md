@@ -33,7 +33,7 @@ Oui. Connectez-vous au même compte sur les deux. Ils ouvrent le même ordinateu
 Pas pour l'instant. Voir [Installer OpenStep Desktop](/fr/desktop/install/).
 
 **Ai-je besoin d'un compte Claude, ChatGPT ou Google ?**  
-Oui, pour l'instant : Desktop fonctionne avec Claude Code, Codex ou Antigravity et votre propre compte. [Les modèles d'OpenStep](/fr/desktop/openstep-models/), qui ne demandent aucun autre compte, ne sont pas encore ouverts.
+Oui, pour l'instant : Desktop fonctionne avec Claude Code, Codex, Antigravity ou Grok Build et votre propre compte. [Les modèles d'OpenStep](/fr/desktop/openstep-models/), qui ne demandent aucun autre compte, ne sont pas encore ouverts.
 
 **OpenStep peut-il voir mes informations de connexion Claude, ChatGPT ou Google ?**  
 OpenStep ne se connecte jamais à votre place et ne lit pas ces informations de connexion. Voir [Utiliser vos propres outils IA](/fr/desktop/own-tools/#ce-quopenstep-fait-et-ne-fait-pas).

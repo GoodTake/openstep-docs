@@ -54,6 +54,6 @@ There is more about buying SSU in [Get SSU](/start/get-ssu/).
 - The SSU that comes with your plan can be used here. It is spent before the SSU you bought.
 - What is left of the SSU that came with your plan ends when your paid month ends, also if the plan renews. The SSU you bought does not expire, and it stays after your plan ends.
 - These models work only on a cloud computer, so you need a paid plan to use them in Desktop.
-- Claude Code, Codex and Antigravity with your own account never use your SSU. See [Use your own AI tools](/desktop/own-tools/).
+- Claude Code, Codex, Antigravity and Grok Build with your own account never use your SSU. See [Use your own AI tools](/desktop/own-tools/).
 
 Next: [Change or cancel your plan](/desktop/manage-plan/).

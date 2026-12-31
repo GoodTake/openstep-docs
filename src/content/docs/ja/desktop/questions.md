@@ -33,7 +33,7 @@ sidebar:
 いまはありません。[OpenStep Desktop をインストールする](/ja/desktop/install/) を参照してください。
 
 **Claude、ChatGPT、Google のアカウントは必要ですか？**  
-いまは必要です。Desktop では、Claude Code、Codex、Antigravity を自分のアカウントで使います。[OpenStep のモデル](/ja/desktop/openstep-models/) はほかのアカウントが不要ですが、まだ公開していません。
+いまは必要です。Desktop では、Claude Code、Codex、Antigravity、Grok Build を自分のアカウントで使います。[OpenStep のモデル](/ja/desktop/openstep-models/) はほかのアカウントが不要ですが、まだ公開していません。
 
 **OpenStep は、Claude、ChatGPT、Google のサインイン情報を見られますか？**  
 OpenStep があなたの代わりにサインインすることはなく、これらのサインイン情報を読み取ることもありません。[自分の AI ツールを使う](/ja/desktop/own-tools/#openstep-がすることしないこと) を参照してください。
