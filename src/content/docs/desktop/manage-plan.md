@@ -82,11 +82,11 @@ If the SSU you bought does not cover the month within the two weeks, your plan e
 
 ## Change the way you pay
 
-You cannot switch between your card and your SSU while a plan runs. Cancel the plan, and when it has ended, buy a plan again the other way. Your files are kept for at least 30 days, so you go on with the same ones.
+You cannot switch between your card and your SSU while a plan runs. Cancel the plan, and when it has ended, buy a plan again the other way. Your files are kept for at least 30 days, but your place is not. If the machine with your files is full by then, the plan shows **Sold out** and you cannot buy it until there is room.
 
 ## What happens to your files
 
-When a plan ends, your cloud computer closes and you can no longer open it. Your files are kept for at least 30 days. Choose a plan again and you go on with the same files.
+When a plan ends, your cloud computer closes and you can no longer open it. Your files are kept for at least 30 days. Choose a plan again and you go on with the same files. If the machine with your files is full by then, the plan shows **Sold out** and you cannot buy it until there is room.
 
 Copy anything you need before the last day, for example by pushing your code to GitHub. After 30 days, do not count on the files being there.
 

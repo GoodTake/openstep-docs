@@ -49,6 +49,6 @@ CLI는 작업 페이지와 같은 역할을 따릅니다.
 - 모든 명령은 `agent checkout`이 만든 Agent 폴더에서 실행합니다. 앱 폴더 안에서 명령을 실행하지 마세요.
 - `openstep --help`는 모든 명령을 나열합니다. `openstep <command> --help`는 명령 하나와 그 옵션을 보여 줍니다. 예: `openstep agent chat --help`.
 - 명령에 `--json`을 붙이면 기계가 읽을 수 있는 출력이 나옵니다.
-- 앱을 로컬에서 실행하면 실제 개발 데이터를 사용하며, AI나 이메일 같은 플랫폼 기능에는 평소처럼 SSU가 듭니다. [앱을 로컬에서 실행하기](/ko/cli/dev/)와 [Billing 페이지](/ko/account/balance/)을 참고하세요.
+- 앱을 로컬에서 실행하면 실제 개발 데이터를 사용하며, AI나 이메일 같은 플랫폼 기능에는 평소처럼 SSU가 듭니다. [앱을 로컬에서 실행하기](/ko/cli/dev/)와 [Billing 페이지](/ko/account/balance/)를 참고하세요.
 
 다음: [설치와 로그인](/ko/cli/install/).

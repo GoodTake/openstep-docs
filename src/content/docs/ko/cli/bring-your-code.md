@@ -421,7 +421,7 @@ openstep status <operation-id>
 
 ## 알아 두기
 
-- AI 호출, 이메일, 온체인 동작, 그리고 게시한 앱이 실행되는 시간은 Agent 소유자에게 SSU로 청구됩니다. [Billing 페이지](/ko/account/balance/)을 참고하세요.
+- AI 호출, 이메일, 온체인 동작, 그리고 게시한 앱이 실행되는 시간은 Agent 소유자에게 SSU로 청구됩니다. [Billing 페이지](/ko/account/balance/)를 참고하세요.
 - `openstep pull`과 모든 푸시는 플랫폼 파일을 플랫폼의 현재 버전으로 내 폴더에 되돌려 놓습니다. 내 파일을 편집하고, 플랫폼 파일에서는 가져와서 쓰세요.
 - 사이트가 앱 안에 들어간 뒤에는 작업 페이지의 채팅이나 `openstep agent chat`으로도 바꿀 수 있습니다. AI는 같은 코드를 작업합니다.
 
