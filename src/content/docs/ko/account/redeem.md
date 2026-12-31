@@ -8,7 +8,7 @@ sidebar:
 `/redeem`을 열거나, 왼쪽 레일 맨 아래 계정 메뉴에서 **+ Redeem a code**를 선택하거나, 로그인 페이지의 **Have a course code? Redeem it →** 링크를 따라갑니다. 제목은 **Redeem your course code**입니다.
 
 1. **Course code**에 `STEPS-ABCD-EFGH-IJKL` 같은 코드를 입력합니다. 페이지가 코드를 인식하면 **Unlocks** 아래 카드에 코스와 추가되는 SSU가 표시됩니다.
-2. 로그인하지 않았다면 페이지에 **Code checked. Connect a wallet below to claim it.** 문구가 나타납니다. **Step 2 · Connect your wallet** 아래에서 지갑을 고릅니다. 로그인한 상태라면 **Redeem code**를 클릭합니다.
+2. 로그인하지 않았다면 페이지에 **Code checked. Sign in below to claim it.** 문구가 나타납니다. **Step 2 · Sign in** 아래에서 이메일을 입력하거나 지갑을 고릅니다. 로그인한 상태라면 **Redeem code**를 클릭합니다.
 3. 성공하면 페이지에 **Workspace created**와 함께 코스 이름, 받는 SSU가 표시됩니다. **Open your workspace**를 클릭합니다.
 
 SSU는 워크스페이스가 준비된 뒤 조금 늦게 도착할 수 있습니다. **Refresh status**를 클릭해 확인합니다. SSU가 들어오면 [Balance](/ko/account/balance/) 페이지에 표시됩니다.
