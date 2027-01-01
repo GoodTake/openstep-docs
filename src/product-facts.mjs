@@ -49,6 +49,17 @@ export const facts = {
       fr: 'adresse de téléchargement',
     },
   },
+  // Which computers OpenStep Desktop runs on. Every page that says so shows this line.
+  systems: {
+    value: {
+      en: 'a Mac with an Apple chip (M1 or newer) and macOS 13 or newer',
+      'zh-TW': '搭載 Apple 晶片（M1 或更新）、macOS 13 或更新版本的 Mac',
+      ja: 'Apple チップ（M1 以降）と macOS 13 以降を搭載した Mac',
+      ko: 'Apple 칩(M1 이상)과 macOS 13 이상을 갖춘 Mac',
+      fr: 'un Mac avec une puce Apple (M1 ou plus récente) et macOS 13 ou plus récent',
+    },
+    label: { en: 'supported computers', 'zh-TW': '支援的電腦', ja: '対応するコンピューター', ko: '지원되는 컴퓨터', fr: 'ordinateurs compatibles' },
+  },
   legalEntity: {
     value: 'Vision Link Limited',
     label: {

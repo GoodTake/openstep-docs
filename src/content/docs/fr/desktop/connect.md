@@ -9,19 +9,19 @@ Vous vous connectez à votre compte une seule fois, vous achetez une formule dan
 
 ## Se connecter à votre compte
 
-1. Dans OpenStep Desktop, cliquez sur **Sign in with OpenStep**. Votre navigateur ouvre une page intitulée **OpenStep Desktop**.
+1. Dans OpenStep Desktop, cliquez sur **Se connecter avec OpenStep**. Votre navigateur ouvre une page intitulée **OpenStep Desktop**.
 2. Si vous n'êtes pas connecté à OpenStep dans le navigateur, connectez-vous d'abord. Voir [Se connecter](/fr/start/sign-in/).
-3. Vérifiez **Requesting device** (l'appareil qui fait la demande). Il doit montrer le Mac que vous utilisez.
+3. Vérifiez **Requesting device** (l'appareil qui fait la demande). Il doit montrer l'ordinateur que vous utilisez.
 4. Cliquez sur **Approve**. La page affiche **Signed in. You can return to OpenStep Desktop.** (vous êtes connecté et pouvez retourner dans OpenStep Desktop).
 
 Si le navigateur ne s'est pas ouvert, cliquez sur **Rouvrir la page** dans Desktop. Si votre wallet ou votre compte OpenStep est dans un autre navigateur, cliquez sur **Copier le lien** et ouvrez le lien dans ce navigateur.
 
 ## Choisir une formule
 
-Si votre compte n'a pas encore d'ordinateur cloud, Desktop l'indique et affiche **Choose a plan**.
+Si votre compte n'a pas encore d'ordinateur cloud, Desktop l'indique et affiche **Choisir un forfait**.
 
-1. Cliquez sur **Choose a plan**. La [page Billing](https://builder.openstep.academy/plan) s'ouvre dans votre navigateur. Vous pouvez aussi l'ouvrir depuis le menu du compte : choisissez **Billing**.
-2. Sous la formule que vous voulez, cliquez sur **Get** suivi du nom de la formule, par exemple **Get Starter**. Les formules sont comparées dans [Qu'est-ce qu'OpenStep Desktop](/fr/desktop/what-is/#quelles-formules-lincluent).
+1. Cliquez sur **Choisir un forfait**. La [page Billing](https://builder.openstep.academy/plan) s'ouvre dans votre navigateur. Vous pouvez aussi l'ouvrir depuis le menu du compte : choisissez **Billing**.
+2. Sous la formule que vous voulez, cliquez sur **Get** suivi du nom de la formule, par exemple **Get Starter**. Les formules sont comparées dans [Qu'est-ce qu'OpenStep](/fr/start/what-is/#ce-que-comprend-chaque-formule).
 3. Payez. La page indique comment vous pouvez payer :
    - **Par carte** : la page de Stripe s'ouvre avec le prix d'un mois. Saisissez votre carte et confirmez. Votre carte est débitée aujourd'hui, puis le même jour chaque mois jusqu'à ce que vous annuliez.
    - **Avec le SSU que vous avez acheté** : une fenêtre affiche ce que vous payez aujourd'hui et ce qu'il vous reste du SSU que vous avez acheté (**SSU you bought**). 100 SSU valent 1 $ US. Cliquez sur **Pay**. Le prix est prélevé sur votre solde aujourd'hui, puis le même jour chaque mois jusqu'à ce que vous annuliez.
@@ -34,8 +34,8 @@ Si vous ne pouvez payer qu'avec le SSU que vous avez acheté et qu'il ne suffit 
 ## Établir la connexion
 
 1. Attendez que la page Billing affiche **Running** (en marche) à côté de son titre.
-2. Retournez dans OpenStep Desktop. La connexion se fait automatiquement. Sinon, cliquez sur **Check again**.
-3. Cliquez sur **Start without a project** pour l'essayer tout de suite, ou sur **Add project** pour choisir un dossier sur votre ordinateur cloud.
+2. Retournez dans OpenStep Desktop. La connexion se fait automatiquement. Sinon, cliquez sur **Vérifier à nouveau**.
+3. Cliquez sur **＋** à côté de **Projets** et choisissez **Partir de zéro**. Voir le [Démarrage rapide](/fr/desktop/start/#5-créer-un-projet).
 
 Choisissez ensuite ce qui fait le travail : [vos propres outils IA](/fr/desktop/own-tools/) ou [les modèles d'OpenStep](/fr/desktop/openstep-models/).
 
@@ -48,5 +48,5 @@ Choisissez ensuite ce qui fait le travail : [vos propres outils IA](/fr/desktop/
 - Si une formule affiche **Sold out** (épuisée), nous ne la vendons pas en ce moment. Rien ne vous est facturé.
 - Si vous avez payé et que la page affiche **Waiting for a machine, opens by itself** (en attente d'une machine, ouverture automatique), votre ordinateur cloud s'ouvre dès qu'il y a de la place. Vous n'avez rien à faire.
 - Si la page affiche **We are looking at it by hand** (nous l'examinons manuellement), cliquez sur **Contact us** à côté si vous voulez poser une question à ce sujet.
-- Si **Requesting device** n'est pas votre Mac, ou si vous ne venez pas de cliquer sur **Sign in with OpenStep**, fermez la page sans approuver.
-- Pour vous déconnecter, ouvrez **Settings** dans Desktop, puis **Account**, et cliquez sur **Sign out**. Votre formule et vos fichiers restent tels quels.
+- Si **Requesting device** n'est pas votre ordinateur, ou si vous ne venez pas de cliquer sur **Se connecter avec OpenStep**, fermez la page sans approuver.
+- Pour vous déconnecter, ouvrez **Paramètres** dans Desktop, puis **Compte**, et cliquez sur **Se déconnecter**. Votre formule et vos fichiers restent tels quels.

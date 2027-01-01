@@ -53,4 +53,4 @@ If a course gave you a code, redeeming it joins you to the course and gives you 
 - While a build or an app call is running, some of your SSU is set aside for it. Each charge shows up under **Activity** on the [Billing page](/account/balance/).
 - The SSU you buy does not expire. A monthly plan also comes with SSU each month, but what is left of that ends when your paid month ends. See [What is SSU](/account/what-is-ssu/).
 
-Next: [Create your first agent](/start/create-agent/).
+Next: [The Billing page](/account/balance/).

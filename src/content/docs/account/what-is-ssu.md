@@ -16,7 +16,7 @@ If your published app takes payment from its own visitors, in-app payment is SSU
 
 ## SSU from a plan and SSU you bought
 
-A monthly plan comes with SSU each month. It is for use only: it cannot pay for a plan, and what is left ends when your paid month ends. It is spent before the SSU you bought. The SSU you bought does not expire. See [Your two balances](/desktop/manage-plan/#your-two-balances).
+A monthly plan comes with SSU each month. It is for use only: it cannot pay for a plan, and what is left ends when your paid month ends. It is spent before the SSU you bought. The SSU you bought does not expire. See [Your two balances](/account/manage-plan/#your-two-balances).
 
 ## Where you see your SSU
 

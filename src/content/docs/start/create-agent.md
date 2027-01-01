@@ -5,7 +5,22 @@ sidebar:
   order: 5
 ---
 
-You start an agent on **New agent**: choose what it is based on, tell it what you have in mind, and start. The agent is created and its work page opens with your message already sent.
+You say what you want, and OpenStep makes an Agent for it. You can do this in Desktop or in the browser. It is the same Agent in both.
+
+## In Desktop
+
+1. Click **＋** beside **My agents**.
+2. Choose what the Agent is based on. **Website or app** makes a website or an app from what you describe. The others are ready-made, such as **Health & fitness**. You can search them, or look by category.
+3. Type what you want in the message box. With a ready-made one you can also leave it empty: it asks you once it is created.
+4. Click **Create**.
+
+**You will see:** the new Agent under **My agents**. After about half a minute, your AI starts to work on it.
+
+A whole website, from the first sentence to its address, is in [Make a website](/examples/website/).
+
+## In the browser
+
+On **New agent**, choose what it is based on, tell it what you have in mind, and start. The work page opens with your message already sent.
 
 1. Open **New agent**. There are three ways in, and they all lead to the same box:
    - Click **+ New agent** in the left rail.

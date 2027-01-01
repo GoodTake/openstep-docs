@@ -2,7 +2,7 @@
 title: コードを引き換える
 description: /redeem でコースコードを引き換え、コースのワークスペースと付いてくる SSU を使えるようにします。
 sidebar:
-  order: 3
+  order: 4
 ---
 
 `/redeem` を開くか、左レール下部のアカウントメニューで **+ Redeem a code** を選ぶか、サインインページの **Have a course code? Redeem it →** をたどります。見出しは **Redeem your course code** です。

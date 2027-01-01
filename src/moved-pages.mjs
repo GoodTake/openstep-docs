@@ -16,4 +16,7 @@ export const movedPages = {
   'ship/deploy-backend': 'build/environment-values',
   'ship/publish': 'build/go-live',
   'ship/domains': 'build/domains',
+  'desktop/what-is': 'start/what-is',
+  'desktop/questions': 'desktop/stuck',
+  'desktop/manage-plan': 'account/manage-plan',
 };

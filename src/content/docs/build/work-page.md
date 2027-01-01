@@ -24,7 +24,7 @@ Every agent has a work page, and the work page is where you spend your time: you
 - **Sessions**: what the Apps contain, and where the owner can **Start a new session**.
 - **Plugins**: the built-in capabilities of the agent's product.
 - **Domains**: the App's web address and your own domain. See [Domains](/build/domains/).
-- **Production**: what is live, its versions, and **Unpublish**. See [Go live](/build/go-live/).
+- **Deployments**: what is live, its versions, and **Unpublish**. See [Go live](/build/go-live/).
 - **Scheduled tasks**: jobs your App runs at set times. See [What your site can do](/build/what-your-site-can-do/).
 - **Environment**: values your App reads, kept apart for development and live. See [Environment values](/build/environment-values/).
 - **Learners**: the people who joined, for agents that have learners or a course.

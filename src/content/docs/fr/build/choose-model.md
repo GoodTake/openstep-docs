@@ -15,6 +15,10 @@ L'IA peut utiliser différents modèles. Par défaut, **Auto** choisit le meille
 
 Changer de modèle ne lance rien par soi-même. Cela change seulement la façon dont votre prochain message est traité.
 
+## L'IA dans Desktop
+
+Dans Desktop, c'est votre propre Codex ou Claude Code qui fait le travail. Choisissez son modèle dans le menu à côté du bouton d'envoi. Vous le payez à son éditeur, pas en SSU.
+
 ## À savoir
 
 - La liste sous **Choose model** évolue avec le temps ; ce guide ne nomme donc aucun modèle. Le menu montre toujours ce qui est disponible maintenant.

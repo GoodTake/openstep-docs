@@ -2,7 +2,7 @@
 title: Redeem a code
 description: Redeem a course code at /redeem to unlock the course workspace and the SSU that comes with it.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Open `/redeem`, or choose **+ Redeem a code** in the account menu at the bottom of the left rail, or follow **Have a course code? Redeem it →** on the sign-in page. The heading is **Redeem your course code**.

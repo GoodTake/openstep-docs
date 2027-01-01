@@ -24,7 +24,7 @@ sidebar:
 - **Sessions**：App 裡有什麼內容，以及擁有者可以在這裡 **Start a new session**。
 - **Plugins**：Agent 產品的內建功能。
 - **Domains**：App 的網址與你自己的網域。見 [網域](/zh-tw/build/domains/)。
-- **Production**：目前上線的內容、它的版本，以及 **Unpublish**。見 [讓網站上線](/zh-tw/build/go-live/)。
+- **Deployments**：目前上線的內容、它的版本，以及 **Unpublish**。見 [讓網站上線](/zh-tw/build/go-live/)。
 - **Scheduled tasks**：你的 App 在固定時間執行的工作。見 [你的網站能做什麼](/zh-tw/build/what-your-site-can-do/)。
 - **Environment**：你的 App 會讀取的值，開發與上線各自分開存放。見 [環境值](/zh-tw/build/environment-values/)。
 - **Learners**：加入的人，適用於有學習者或課程的 Agent。

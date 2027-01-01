@@ -7,7 +7,18 @@ sidebar:
 
 公開すると、agent のすべての App が、ほかの人に送れるアドレスでまとめて公開されます。agent を公開できるのは、オーナーだけです。
 
-## はじめて公開する
+## Desktop から公開する
+
+1. Desktop の右上の **公開** をクリックします。
+2. 確認の内容を読み、もう一度 **公開** をクリックします。
+
+![公開前に Desktop に表示される確認。Publish ボタンがある。](/images/desktop/website-publish.webp)
+
+ボタンには **公開しています…** と表示され、そのあと **公開済み** になります。私たちが試したときは 2 〜 4 分かかりました。問題が見つかった場合は、ブラウザー側の AI が直し、料金は SSU の残高から支払います。アドレスを見るには、**公開済み** にカーソルを合わせます。
+
+あとで変更すると、ボタンはまた **公開** になります。クリックするまで、変更は訪問者には何も見えません。
+
+## ブラウザーから公開する
 
 1. ヘッダーの **Publish** をクリックします。構築が終わるとボタンが明るくなります。グレー表示のときは、ボタンにカーソルを合わせると理由が表示されます。たとえば agent がまだ構築中なら、「Publishing opens once the build stops.」と表示されます。
 2. ダイアログを読みます。ダイアログの名前は **Publish your agent** で、「Every app of this agent goes live together.」と表示されます。**What happens next** の下に **Check** › **Build** › **Go live** と「You can keep working while it runs.」が表示されます。その下の「Publish 1 app · Data and learner progress stay as they are.」に、各 App が状態付きで一覧され、初回は **Not live yet** です。ボタンの上の **Show the review** を開くと、構築の最終レビューが展開されます。
@@ -19,9 +30,9 @@ sidebar:
 
 ## リンクを共有する
 
-アプリを試してほしい人に、カードのアドレスを送ります。あとで Console の **Production** でも確認できます。日時付きの **Live since** と、その横の **Unpublish** が表示され、続いて各 App の公開アドレスと **Copy invitation** があります。これは短い招待メッセージをコピーします。メッセージには各 App のアドレスが入り（**Access** が **Learners only** のときは参加リンクも入ります）、貼り付けて送れます。**Versions** では、公開中のバージョンに **Live** の印が付きます。
+アプリを試してほしい人に、カードのアドレスを送ります。あとで Console の **Deployments** でも確認できます。日時付きの **Live since** と、その横の **Unpublish** が表示され、続いて各 App の公開アドレスと **Copy invitation** があります。これは短い招待メッセージをコピーします。メッセージには各 App のアドレスが入り（**Access** が **Learners only** のときは参加リンクも入ります）、貼り付けて送れます。**Versions** では、公開中のバージョンに **Live** の印が付きます。
 
-![Publish 後の Console の Production。Unpublish の付いた Live since 16 Oct 2026, 8:13 pm、Three Day Strength の公開アドレス、Copy invitation、Live の印が付いたバージョンのある Versions。](/images/agent/publish-and-share-2.webp)
+![Publish 後の Console の Deployments。Unpublish の付いた Live since 16 Oct 2026, 8:13 pm、Three Day Strength の公開アドレス、Copy invitation、Live の印が付いたバージョンのある Versions。](/images/agent/publish-and-share-2.webp)
 
 リンクを開いた人は誰でも App を見られます。ワークアウト、体重、体の寸法の記録を残すには、訪問者がそれぞれ自分のウォレットでサインインし、自分の記録だけを見ます。
 
@@ -36,7 +47,7 @@ sidebar:
 
 ## あとから変更を公開する
 
-アプリを変更してもう一度公開するとき、ダイアログの名前は **Publish your changes** になります。**Production** では、各 App に何が変わったかが表示されます。**No changes**、**Code changed**、**Live values changed** です。公開してもデータと学習者の進捗は保持され、新しいセッションが始まることもありません。更新によってデータが消える場合、たとえば新しいバージョンにはもうないテーブルやフィールドがあるときは、**Publish** をクリックする前に、Publish ダイアログに「This version may remove data from …」と表示されます。そのように削除されたデータは、元に戻せません。以前のバージョンへのロールバック、アプリのオフライン化、オンラインに戻す方法は、[公開する](/ja/build/go-live/) を参照してください。自分のアドレスを追加するには、[ドメイン](/ja/build/domains/) を参照してください。
+アプリを変更してもう一度公開するとき、ダイアログの名前は **Publish your changes** になります。**Deployments** では、各 App に何が変わったかが表示されます。**No changes**、**Code changed**、**Live values changed** です。公開してもデータと学習者の進捗は保持され、新しいセッションが始まることもありません。更新によってデータが消える場合、たとえば新しいバージョンにはもうないテーブルやフィールドがあるときは、**Publish** をクリックする前に、Publish ダイアログに「This version may remove data from …」と表示されます。そのように削除されたデータは、元に戻せません。以前のバージョンへのロールバック、アプリのオフライン化、オンラインに戻す方法は、[公開する](/ja/build/go-live/) を参照してください。自分のアドレスを追加するには、[ドメイン](/ja/build/domains/) を参照してください。
 
 ## 新しいセッションを始める
 

@@ -15,6 +15,10 @@ sidebar:
 
 ![The Book a table page of The Cozy Coffee Table in Preview, with the booking form and the opening hours.](/images/build/preview-1.webp)
 
+## Preview from Desktop
+
+Click **See result** at the top right of Desktop. This page opens in your browser, with the change you just made.
+
 ## Good to know
 
 - Preview shows your draft, not the live site. People you share the site with see only what you have published. To give them an address, [go live](/build/go-live/).
@@ -23,4 +27,4 @@ sidebar:
 - If Preview cannot start it says **Preview failed to start.** or **Preview timed out. It is taking longer than usual to start.** Click **Retry**.
 - To point at a part of the page, use the pencil that turns on **Edit mode**. See [Describe what you want](/build/describe/).
 
-Next: [Browse the code](/build/code/).
+Next: [Use your computer](/desktop/your-computer/), or [publish it](/agent/publish-and-share/).

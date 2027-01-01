@@ -46,4 +46,4 @@ sidebar:
 - 在 Agent 的工作頁，左側欄會收合成圖示，讓對話與 App 有更多空間。
 - 你建立的所有東西都在 **My agents**。你加入的課程則在 **Campus Earth**。
 
-下一步：[取得 SSU](/zh-tw/start/get-ssu/)。
+下一步：[從 Marketplace 挑選 Agent](/zh-tw/agent/pick-agent/)，或 [建立網站](/zh-tw/build/start-website/)。

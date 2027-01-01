@@ -1,0 +1,147 @@
+---
+title: Démarrage rapide
+description: Installez OpenStep Desktop sur votre ordinateur, connectez-vous et faites créer votre première page par l'IA.
+sidebar:
+  order: 1
+---
+
+import Fact from '../../../../components/Fact.astro';
+
+À la fin, vous avez un site d'une page sur vous, créé par l'IA et ouvert sur votre ordinateur.
+
+![Un site d'une page terminé qui présente une boulangère, ouvert dans un navigateur.](/images/desktop/start-result.webp)
+
+Les images viennent d'un exemple en anglais ; ce que vous créez est dans la langue dans laquelle vous parlez à l'IA.
+
+## Ce qu'il vous faut
+
+- Un ordinateur qui fait tourner OpenStep Desktop. Pour le moment, c'est <Fact name="systems" />. Voir [Installer OpenStep Desktop](/fr/desktop/install/).
+- Un compte ChatGPT ou un compte Claude, avec un abonnement payant tel que ChatGPT Plus ou Claude Pro. Vous le payez à son éditeur, pas à OpenStep.
+- Une carte, ou du SSU, pour payer une formule. Le SSU est le crédit d'OpenStep, que vous achetez à l'avance.
+
+## 1. Prendre une formule
+
+1. Dans votre navigateur, ouvrez la [page Billing](https://builder.openstep.academy/plan). [Connectez-vous](/fr/start/sign-in/) à OpenStep si on vous le demande.
+2. Cliquez sur **Get Starter**.
+3. Payez par carte, ou avec le SSU que vous avez acheté.
+4. Attendez quelques minutes.
+
+**Vous verrez :** **Running** à côté du titre de la page Billing.
+
+La formule est payée chaque mois jusqu'à ce que vous annuliez. Voir [Choisir une formule et se connecter](/fr/desktop/connect/) pour les façons de payer, et [Modifier ou annuler votre formule](/fr/account/manage-plan/).
+
+## 2. Installer l'app
+
+1. Sur la page Billing, cliquez sur **Download Desktop**.
+2. Ouvrez le fichier `.dmg`.
+3. Faites glisser **OpenStep Desktop** sur **Applications**.
+4. Ouvrez **Applications** et double-cliquez sur **OpenStep Desktop**.
+5. macOS demande une seule fois si vous voulez l'ouvrir. Cliquez sur **Ouvrir**.
+
+**Vous verrez :** une page avec un seul bouton, **Se connecter avec OpenStep**. L'app se met à jour toute seule. Voir [Installer OpenStep Desktop](/fr/desktop/install/#mises-à-jour).
+
+## 3. Se connecter
+
+1. Cliquez sur **Se connecter avec OpenStep**. Votre navigateur s'ouvre.
+2. Vérifiez que **Requesting device** est bien votre ordinateur.
+3. Cliquez sur **Approve**.
+4. Retournez dans OpenStep Desktop.
+
+![La première page d'OpenStep Desktop, avec un seul bouton : Sign in with OpenStep.](/images/desktop/sign-in.webp)
+
+**Vous verrez :** **Signed in. You can return to OpenStep Desktop.** dans le navigateur, puis **Connexion…** dans l'app pendant quelques secondes.
+
+## 4. Se connecter à votre IA
+
+L'app vous demande quel compte vous avez. Un seul suffit. Vous ne le faites qu'une fois.
+
+**Avec un compte ChatGPT**
+
+1. À côté de **ChatGPT**, cliquez sur **Ouvrir Codex**. Une fenêtre contenant seulement du texte s'ouvre. Vous l'utilisez avec le clavier.
+2. Appuyez sur Entrée jusqu'à ce qu'un lien apparaisse.
+3. Cliquez sur le lien et connectez-vous dans votre navigateur.
+4. Retournez dans OpenStep Desktop.
+
+![La fenêtre contenant seulement du texte, dans laquelle Codex affiche : Press enter to continue.](/images/desktop/ai-sign-in.webp)
+
+**Avec un compte Claude**
+
+1. À côté de **Claude**, cliquez sur **Ouvrir Claude Code**. Une fenêtre contenant seulement du texte s'ouvre. Vous l'utilisez avec le clavier.
+2. Appuyez sur Entrée jusqu'à ce qu'un lien apparaisse.
+3. Cliquez sur le lien et connectez-vous dans votre navigateur.
+4. Si la page web vous donne un code, copiez-le, collez-le dans cette fenêtre avec ⌘V et appuyez sur Entrée.
+5. Retournez dans OpenStep Desktop.
+
+Vous pouvez aussi utiliser Antigravity (un compte Google) ou Grok Build (un compte Grok), qui fonctionnent dans une fenêtre de terminal à l'intérieur de l'app. Les étapes pour les quatre sont dans [Utiliser vos propres outils IA](/fr/desktop/own-tools/).
+
+**Vous verrez :** votre espace de travail s'ouvre tout seul, avec votre IA sélectionnée.
+
+## 5. Créer un projet
+
+1. Cliquez sur **＋** à côté de **Projets**.
+2. Choisissez **Partir de zéro**.
+3. Saisissez un nom sous **Nom du projet**.
+4. Cliquez sur **Créer**.
+
+**Vous verrez :** **Que devons-nous construire dans (nom du projet) ?** Votre ordinateur a maintenant un dossier de ce nom dans **Documents**, puis **OpenStep**.
+
+## 6. Envoyer votre premier message
+
+Copiez ceci dans la zone de message. Mettez votre prénom à la place de Mia, et ce que vous faites à la place de « je fais du pain ». Puis envoyez.
+
+```text
+Créez un site d'une page dans le dossier de ce projet. Il me présente : je m'appelle Mia et je fais du pain. Ne le publiez nulle part. Quand c'est fini, ouvrez-le sur mon Mac.
+```
+
+L'IA peut demander **Autoriser l’IA à naviguer sur le web avec ce Mac ?** avec **localhost** en dessous. Elle veut regarder sa propre page avant de vous la montrer. Cliquez sur **Toujours autoriser**.
+
+La carte ressemble à celle-ci. Cette image porte sur les dossiers ; la vôtre porte sur le web.
+
+![Une carte bleue au-dessus de la zone de message, avec les boutons Deny, Always allow et Allow in this thread.](/images/desktop/ask-folders.webp)
+
+**Vous verrez :** au bout d'environ 3 minutes avec Codex, votre page s'ouvre dans votre navigateur. Son adresse commence par `http://localhost`, et elle ne fonctionne que sur votre ordinateur. La page n'est pas publiée. Les fichiers sont dans le dossier de votre projet.
+
+## Dire ce qu'il faut changer
+
+Dites-le à l'IA avec vos propres mots, dans la même conversation. Voici des exemples :
+
+```text
+Ajoutez mes horaires d'ouverture : du mardi au samedi, de 8 h à 14 h. Puis ouvrez de nouveau la page.
+```
+
+```text
+Rendez les couleurs plus chaudes. Gardez les textes tels quels, et ouvrez-la de nouveau.
+```
+
+## Démarrer une autre conversation
+
+Chaque conversation est séparée. Restez dans la même conversation pour modifier ce que l'IA vient de créer. Pour une nouvelle tâche dans le même projet, démarrez-en une autre :
+
+1. Placez le pointeur sur le nom du projet dans la barre latérale.
+2. Cliquez sur le crayon qui apparaît à côté.
+
+**Vous verrez :** de nouveau **Que devons-nous construire dans (nom du projet) ?**, avec une conversation vide. Les fichiers du dossier sont toujours là.
+
+## Si quelque chose ne va pas
+
+| Ce que vous voyez | Que faire |
+| --- | --- |
+| **Top up** là où vous attendiez **Pay** | Vous n'avez pas assez de SSU. Cliquez sur **Top up**, achetez du SSU, cliquez sur **Back to Billing**, puis sur **Pay**. |
+| **Waiting for a machine, opens by itself** | Attendez. Votre ordinateur cloud s'ouvre dès qu'il y a de la place. |
+| macOS indique qu'il ne peut pas vérifier l'app, ou qu'elle est endommagée | Supprimez le fichier et téléchargez-le de nouveau. |
+| Le navigateur ne s'ouvre pas quand vous vous connectez | Cliquez sur **Rouvrir la page**, ou sur **Copier le lien** et ouvrez le lien dans votre navigateur. |
+| **Requesting device** n'est pas votre ordinateur | Fermez la page sans approuver. |
+| **Choisir un forfait** dans l'app après que vous avez payé | Attendez que la page Billing affiche **Running**. Puis cliquez sur **Vérifier à nouveau**. |
+| Vous vous êtes connecté à Codex, mais la page web ne s'ouvre pas | Cliquez sur **Connecté, mais la page ne s’ouvre pas ?**. Copiez l'adresse complète de cette page, collez-la à cet endroit et cliquez sur **Envoyer**. |
+| **Plus qu’une étape** | Cliquez sur **Continuer la configuration** et connectez-vous à votre IA. |
+| **Non connecté** à côté de votre IA dans le menu des modèles | Cliquez sur le bouton qui l'ouvre, et connectez-vous comme à l'étape 4. |
+| macOS demande si OpenStep Desktop peut utiliser un dossier | Cliquez sur **Autoriser**. |
+| Vous avez cliqué sur **Refuser**, et l'IA s'est arrêtée | Ouvrez **Paramètres**, puis **Ce Mac · Avancé**, et vérifiez ce que l'IA peut utiliser. Envoyez de nouveau votre message. |
+| L'IA a créé un site en ligne, et non une page sur votre ordinateur | Envoyez la phrase de l'étape 6 telle qu'elle est écrite. Gardez « Ne le publiez nulle part. » |
+
+## Ensuite
+
+- [Créer un site web](/fr/examples/website/) que d'autres personnes peuvent ouvrir
+- [Un seul Agent, dans le navigateur et dans Desktop](/fr/desktop/agents/)
+- [Utiliser votre ordinateur](/fr/desktop/your-computer/)
+- [Exemples](/fr/examples/overview/)

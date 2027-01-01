@@ -53,4 +53,4 @@ SSU をすでに自分で送った場合は、**Top up SSU** の横の **⋯** �
 - 構築や App の呼び出しが実行されている間、SSU の一部はそのために確保されます。各課金は [Billing ページ](/ja/account/balance/) の **Activity** に表示されます。
 - 購入した SSU に期限はありません。月額プランにも毎月 SSU が付いてきますが、その残りは支払い済みの月の終わりに失効します。[SSU とは](/ja/account/what-is-ssu/) を参照してください。
 
-次へ：[最初の agent を作る](/ja/start/create-agent/)。
+次へ：[Billing ページ](/ja/account/balance/)。

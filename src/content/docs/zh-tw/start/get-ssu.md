@@ -53,4 +53,4 @@ SSU 是 OpenStep 用來計費的餘額：建造、你的 App 所使用的平台�
 - 在建造或 App 呼叫進行期間，你的一部分 SSU 會為它預留。每一筆扣款都會出現在 [Billing 頁面](/zh-tw/account/balance/) 的 **Activity** 底下。
 - 你購買的 SSU 不會過期。月費方案每月也附送 SSU，但沒用完的會在你已付款的那個月結束時失效。見 [SSU 是什麼](/zh-tw/account/what-is-ssu/)。
 
-下一步：[建立你的第一個 Agent](/zh-tw/start/create-agent/)。
+下一步：[Billing 頁面](/zh-tw/account/balance/)。

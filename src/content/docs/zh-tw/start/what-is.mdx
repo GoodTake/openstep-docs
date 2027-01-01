@@ -1,14 +1,61 @@
 ---
 title: OpenStep 是什麼
-description: OpenStep 把一段對話變成可以預覽與發布的 App。
+description: 說出你要什麼，AI 把它做出來。在自己的電腦上用 OpenStep Desktop，或在瀏覽器裡。
 sidebar:
   order: 1
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 import ArchDiagram from '../../../../components/ArchDiagram.astro';
+import Fact from '../../../../components/Fact.astro';
+import PlanTable from '../../../../components/PlanTable.astro';
 
-OpenStep 把一段對話變成一個能運作的 App。你建立一個 Agent，告訴它你需要什麼，它就會建出一個或多個 App，讓你預覽與發布。這些都在瀏覽器裡的 **OpenStep Studio** 進行，網址是 [builder.openstep.academy](https://builder.openstep.academy)。
+OpenStep 把一段對話變成真的能用的東西：一個網站、一個 App，或一份做好的檔案。你說出要什麼，AI 把它做出來。
+
+你在 **OpenStep Desktop** 裡做這件事。它是裝在你自己電腦上的 App，AI 用得到那裡的東西：你的檔案、你的軟體、你的瀏覽器，還有電腦的效能。AI 在你專屬的雲端電腦上工作，所以你的電腦休眠了，它還是繼續做。
+
+![OpenStep Desktop：後面是對話，前面是它做出來的網站。](/images/desktop/desktop-hero.webp)
+
+## 用 Desktop 可以做什麼
+
+- **做別人打得開的網站和 App。** 每一個都是一個 **Agent**：你做出來的東西，連同它的對話。見 [做一個網站](/zh-tw/examples/website/)。
+- **處理你自己的檔案**：試算表、文件、整個資料夾，還有程式碼。見 [使用你的電腦](/zh-tw/desktop/your-computer/)。
+- **讓它使用你的軟體**，例如用你自己的繪圖晶片算繪一段 3D 影片。見 [做一段 3D 動畫](/zh-tw/examples/3d-animation/)。
+- **用你自己的 AI**：Codex、Claude Code、Antigravity 或 Grok Build，用你原有的帳號。見 [使用你自己的 AI 工具](/zh-tw/desktop/own-tools/)。
+- **加上它還不會的**，用外掛和 MCP 伺服器。見 [加入工具](/zh-tw/desktop/add-tools/)。
+
+## 同一批 Agent，瀏覽器裡也有
+
+你做的每個 Agent，在瀏覽器裡也打得開，網址是 [builder.openstep.academy](https://builder.openstep.academy)：同一個 Agent、同一段對話、同一個帳號、同一份 SSU 餘額。你可以在那裡看成果，或在沒有裝 Desktop 的電腦上接著做。在瀏覽器裡，由 OpenStep 的 AI 工作，從你的 SSU 餘額扣款。
+
+| | Desktop | 在瀏覽器裡 |
+| --- | --- | --- |
+| 你的檔案 | AI 讀取你允許的資料夾 | 把圖片和 PDF 附在訊息裡 |
+| 你的軟體 | 打開你的 App 和網頁，執行 Blender 等軟體 | |
+| 效能 | 你自己的雲端電腦，加上你電腦的繪圖晶片 | 一台沒有顯示卡的小型電腦 |
+| 用哪個 AI | 你自己的，費用付給原廠 | OpenStep 的，從你的 SSU 餘額扣款 |
+| 需要什麼 | 付費方案，以及一台能執行 Desktop 的電腦，目前是<Fact name="systems" /> | 任何瀏覽器 |
+
+見 [同一個 Agent，瀏覽器和 Desktop 都能做](/zh-tw/desktop/agents/)。
+
+## 各方案包含什麼
+
+<PlanTable />
+
+目前有哪些方案在販售，可以在 [Billing 頁面](https://builder.openstep.academy/plan) 查看和購買。步驟見 [選擇方案並連線](/zh-tw/desktop/connect/)。
+
+表中的 SSU 是方案附送的。請在付費月份結束前，用在 AI 和其他按用量計費的項目。到時沒用完的會失效，也不能用來付方案的費用。你購買的 SSU 不會過期。見 [你的兩種餘額](/zh-tw/account/manage-plan/#你的兩種餘額)。
+
+## 從哪裡開始
+
+<div class="ways">
+  <CardGrid>
+    <LinkCard title="快速開始" description="在電腦上裝好 OpenStep Desktop，做出你的第一個網頁。" href="/zh-tw/desktop/start/" />
+    <LinkCard title="做一個網站" description="從第一句話，到別人打得開的網址。" href="/zh-tw/examples/website/" />
+    <LinkCard title="使用現成的 Agent" description="在 Marketplace 挑一個，例如 Health & fitness，然後回答它的問題。" href="/zh-tw/agent/pick-agent/" />
+    <LinkCard title="在本機開發" description="用 OpenStep CLI 取出一個 Agent，在你自己的編輯器裡工作。" href="/zh-tw/cli/what-it-does/" />
+  </CardGrid>
+</div>
 
 ## 運作原理
 
@@ -23,16 +70,6 @@ OpenStep 把一段對話變成一個能運作的 App。你建立一個 Agent，�
 一個 Agent 會把你的對話與它的建造內容放在同一個地方，而且可以替你建出好幾個 App。**Publish** 會把它們一起上線。
 
 各部分的說明與三個導覽故事見[系統總覽](/zh-tw/how-it-works/system-overview/)。[Agent 的內部構造](/zh-tw/how-it-works/inside-an-agent/)說明一個 Agent 由什麼組成。
-
-## 使用 OpenStep 的三種方式
-
-<div class="ways">
-  <CardGrid>
-    <LinkCard title="使用現成的 Agent" description="在 Marketplace 挑一個，例如 Health & fitness，然後回答它的問題。" href="/zh-tw/agent/pick-agent/" />
-    <LinkCard title="建立網站" description="從 Web app 開始，描述你想要的網站。" href="/zh-tw/build/start-website/" />
-    <LinkCard title="在本機開發" description="用 OpenStep CLI 取出一個 Agent，在你自己的編輯器裡工作。" href="/zh-tw/cli/what-it-does/" />
-  </CardGrid>
-</div>
 
 ## 運作中的 Agent
 
@@ -63,4 +100,4 @@ OpenStep 把一段對話變成一個能運作的 App。你建立一個 Agent，�
 
 這是 **Brainstorm** 的流程。在 **Build** 模式下，沒有問題，也沒有需要核准的計畫：Agent 會直接開始修改你的 App。
 
-下一步：[登入](/zh-tw/start/sign-in/)。
+下一步：[快速開始](/zh-tw/desktop/start/)。

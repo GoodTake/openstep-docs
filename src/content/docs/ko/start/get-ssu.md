@@ -31,7 +31,7 @@ SSU는 OpenStep이 빌드, 앱이 쓰는 플랫폼 기능, 앱의 라이브 운�
 
 로그인할 때 쓴 지갑을 사용합니다. 지갑이 다른 네트워크에 있으면 먼저 **Switch to Base**를 클릭합니다.
 
-이미 SSU를 직접 보냈다면 **Top up SSU** 옆의 **⋯** 메뉴를 열고 **Already sent SSU?**를 선택합니다. 트랜잭션 해시를 붙여 넣고 **Check transfer**를 클릭합니다.
+이미 SSU를 직접 보냈다면 **Top up SSU** 옆의 **⋯** 메뉴를 열고 <strong>Already sent SSU?</strong>를 선택합니다. 트랜잭션 해시를 붙여 넣고 **Check transfer**를 클릭합니다.
 
 ## SSU를 지갑으로 돌려보내기
 
@@ -53,4 +53,4 @@ SSU는 OpenStep이 빌드, 앱이 쓰는 플랫폼 기능, 앱의 라이브 운�
 - 빌드나 앱 호출이 진행되는 동안 SSU 일부를 그 작업에 쓰려고 묶어 둡니다. 각 차감 내역은 [Billing 페이지](/ko/account/balance/)의 **Activity**에 표시됩니다.
 - 구매한 SSU는 만료되지 않습니다. 월간 플랜에도 매월 SSU가 포함되지만, 그중 남은 것은 결제한 달이 끝날 때 사라집니다. [SSU란](/ko/account/what-is-ssu/) 페이지를 참고하세요.
 
-다음: [첫 Agent 만들기](/ko/start/create-agent/).
+다음: [Billing 페이지](/ko/account/balance/).

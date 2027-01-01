@@ -16,7 +16,7 @@ Avec une formule, vous voyez le jour et le montant de votre prochain paiement. L
 - Par carte : **Card and invoices** (carte et factures) ouvre une page de l'entreprise de paiement, où vous changez de carte et trouvez vos factures.
 - Avec le SSU que vous avez acheté : la page indique si vous en avez assez pour le prochain paiement et, sinon, combien recharger.
 
-S'il y a quelque chose à faire, par exemple après un paiement échoué, c'est affiché ici en premier. Voir [Modifier ou annuler votre formule](/fr/desktop/manage-plan/).
+S'il y a quelque chose à faire, par exemple après un paiement échoué, c'est affiché ici en premier. Voir [Modifier ou annuler votre formule](/fr/account/manage-plan/).
 
 Sans formule, la page affiche **Pay as you go** (paiement à l'usage) : 0 $ par mois, et l'utilisation de l'IA est payée avec votre SSU.
 

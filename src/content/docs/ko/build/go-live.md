@@ -14,9 +14,9 @@ sidebar:
 
 ![The Cozy Coffee Table의 Publish your agent 대화 상자. 세 단계가 있고 앱이 Not live yet으로 나열됨.](/images/build/go-live-2.webp)
 
-그런 다음 **Console**을 열고 **Production**을 클릭합니다. 날짜와 함께 **Live since**, 각 앱의 주소, 각 앱의 주소(**Access**가 **Learners only**일 때는 참여 링크도)가 담긴 짧은 초대 메시지를 복사하는 **Copy invitation**, 게시한 모든 버전의 목록인 **Versions**가 표시됩니다. 현재 버전에는 **Live** 표시가 붙습니다.
+그런 다음 **Console**을 열고 **Deployments**를 클릭합니다. 날짜와 함께 **Live since<strong>, 각 앱의 주소, 각 앱의 주소(</strong>Access**가 **Learners only**일 때는 참여 링크도)가 담긴 짧은 초대 메시지를 복사하는 **Copy invitation**, 게시한 모든 버전의 목록인 **Versions**가 표시됩니다. 현재 버전에는 **Live** 표시가 붙습니다.
 
-![첫 Publish 이후의 Console → Production: Live since 날짜, The Cozy Coffee Table의 주소, Live로 표시된 버전 하나.](/images/build/go-live-1.webp)
+![첫 Publish 이후의 Console → Deployments: Live since 날짜, The Cozy Coffee Table의 주소, Live로 표시된 버전 하나.](/images/build/go-live-1.webp)
 
 ## Publish가 하는 일과 하지 않는 일
 
@@ -28,7 +28,7 @@ sidebar:
 
 ## 이전 버전으로 롤백
 
-1. **Console**을 열고 **Production**을 클릭한 뒤 **Versions**에서 해당 버전을 찾습니다.
+1. **Console**을 열고 **Deployments**를 클릭한 뒤 **Versions**에서 해당 버전을 찾습니다.
 2. 버전 옆의 **Roll back**을 클릭합니다. **Roll back** 대화 상자가 해당 날짜에 게시된 버전으로 돌아갈지 묻습니다. 데이터와 학습자 진행 상황은 그대로 유지됩니다.
 3. **Roll back to this version**을 클릭합니다. 모든 앱이 함께 전환됩니다.
 
@@ -36,18 +36,18 @@ sidebar:
 
 ## 사이트를 오프라인으로 내리기
 
-1. **Console**을 열고 **Production**에서 **Live since** 옆의 **Unpublish**를 클릭합니다.
+1. **Console**을 열고 **Deployments**에서 **Live since** 옆의 **Unpublish**를 클릭합니다.
 2. **Unpublish** 대화 상자에서 **Take it offline**을 클릭합니다.
 
 모든 앱이 서비스를 멈춥니다. 마지막 라이브 버전, 데이터, 도메인, 설정은 모두 유지됩니다.
 
 ## 다시 온라인으로 올리기
 
-사이트가 오프라인인 동안 **Production**에 **This agent is offline. Its data is kept.** 문구가 나타납니다. **Put the last version back**을 클릭합니다. 플랫폼에서는 이를 Republish라고 부릅니다. 마지막 라이브 버전을 다시 빌드하지 않고 되돌립니다. 그 사이에 사이트를 바꿨다면 대신 **Publish**를 클릭해 새 버전을 라이브로 올립니다.
+사이트가 오프라인인 동안 **Deployments**에 **This agent is offline. Its data is kept.** 문구가 나타납니다. **Put the last version back**을 클릭합니다. 플랫폼에서는 이를 Republish라고 부릅니다. 마지막 라이브 버전을 다시 빌드하지 않고 되돌립니다. 그 사이에 사이트를 바꿨다면 대신 **Publish**를 클릭해 새 버전을 라이브로 올립니다.
 
 ## 알아 두기
 
-- **Publish**, **Unpublish**, 그리고 버전 되돌리기는 소유자만 할 수 있습니다. **Roll back**은 소유자와 편집자가 할 수 있습니다. 편집자와 뷰어는 **Production**을 볼 수 있습니다.
+- **Publish**, **Unpublish**, 그리고 버전 되돌리기는 소유자만 할 수 있습니다. **Roll back**은 소유자와 편집자가 할 수 있습니다. 편집자와 뷰어는 **Deployments**를 볼 수 있습니다.
 - 데이터를 비우고 처음부터 다시 시작하려면 **Console** → **Sessions**의 **Start a new session**을 사용합니다. Publish는 절대 그렇게 하지 않습니다. [게시와 공유](/ko/agent/publish-and-share/)를 참고하세요.
 - 사이트에 내 주소를 주려면 [도메인](/ko/build/domains/)을 참고하세요.
 

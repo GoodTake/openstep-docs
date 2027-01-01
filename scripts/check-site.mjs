@@ -38,13 +38,20 @@ const ROOT_PAGES = [
   'build/environment-values.md',
   'build/go-live.md',
   'build/domains.md',
-  'desktop/what-is.mdx',
+  'desktop/start.mdx',
+  'desktop/agents.mdx',
   'desktop/install.mdx',
   'desktop/connect.md',
   'desktop/own-tools.md',
   'desktop/openstep-models.md',
-  'desktop/manage-plan.md',
-  'desktop/questions.md',
+  'desktop/cloud-computer.md',
+  'desktop/your-computer.md',
+  'desktop/add-tools.md',
+  'desktop/stuck.md',
+  'examples/overview.mdx',
+  'examples/website.md',
+  'examples/edit-a-video.md',
+  'examples/3d-animation.md',
   'cli/what-it-does.md',
   'cli/install.md',
   'cli/checkout.md',
@@ -55,6 +62,7 @@ const ROOT_PAGES = [
   'cli/bring-your-code.md',
   'account/what-is-ssu.md',
   'account/balance.md',
+  'account/manage-plan.md',
   'account/redeem.md',
   'reference/faq.md',
   'reference/limits.md',
@@ -69,10 +77,10 @@ const LOCALES = ['zh-tw', 'ja', 'ko', 'fr'];
 
 // Pages that may name a payment term below: the SSU page explains why outside payment rails are not used,
 // and the plan and legal pages have to say who takes the card payment.
-const PAYMENT_TERM_EXEMPT = /^(start\/get-ssu\.md$|desktop\/|legal\/)/;
+const PAYMENT_TERM_EXEMPT = /^(start\/get-ssu\.md$|account\/manage-plan\.md$|desktop\/|legal\/)/;
 const PAYMENT_TERMS = [/\bStripe\b/i, /\bUSDC\b/i];
-// OpenStep Desktop's own buttons say "project", such as "Start without a project".
-const DESKTOP_BUTTON_TERM = /\bprojects?\b/i;
+// The word "project" belongs to OpenStep Desktop, whose own buttons use it in every language it speaks.
+const DESKTOP_BUTTON_TERMS = [/\bprojects?\b/i, /プロジェクト/, /프로젝트/, /\bprojets?\b/i];
 
 const REQUIRED_DOCS = [
   ...ROOT_PAGES,
@@ -92,11 +100,8 @@ const FORBIDDEN = [
   /\bopencode\b/i,
   /\bCoolify\b/,
   /\bSupabase\b/,
-  DESKTOP_BUTTON_TERM,
+  ...DESKTOP_BUTTON_TERMS,
   /專案/,
-  /プロジェクト/,
-  /프로젝트/,
-  /\bprojets?\b/i,
 ];
 
 // The product is called OpenStep Studio, and what does the work is "the AI". The old word stays only in addresses, code
@@ -133,7 +138,7 @@ for (const file of walk(docsRoot)) {
   }
   for (const re of FORBIDDEN) {
     if (PAYMENT_TERM_EXEMPT.test(localeRel) && PAYMENT_TERMS.includes(re)) continue;
-    if (localeRel.startsWith('desktop/') && re === DESKTOP_BUTTON_TERM) continue;
+    if (/^(desktop|examples)\//.test(localeRel) && DESKTOP_BUTTON_TERMS.includes(re)) continue;
     if (re.test(text)) errors.push(`${rel}: forbidden term ${re}`);
   }
   checkOldName(rel, text);
@@ -207,8 +212,8 @@ if (checkBuilt) {
     'fr/cli/push-publish/index.html',
     'account/what-is-ssu/index.html',
     'reference/faq/index.html',
-    'desktop/what-is/index.html',
-    'zh-tw/desktop/connect/index.html',
+    'desktop/start/index.html',
+    'zh-tw/examples/edit-a-video/index.html',
     'legal/terms/index.html',
     'legal/privacy/index.html',
     'legal/refunds/index.html',

@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-게시하면 각 앱은 자체 주소를 받습니다. 그 주소를 그대로 쓰거나 `cafe.example.com` 같은 내 도메인을 연결할 수 있습니다. **Console**을 열고 **Domains**를 클릭합니다. 맨 위에 표시된 앱(**App: The Cozy Coffee Table**)에 적용되므로, Agent에 앱이 둘 이상이면 먼저 헤더에서 앱을 고르세요.
+게시하면 각 앱은 자체 주소를 받습니다. 그 주소를 그대로 쓰거나 `cafe.example.com` 같은 내 도메인을 연결할 수 있습니다. **Console**을 열고 **Domains<strong>를 클릭합니다. 맨 위에 표시된 앱(</strong>App: The Cozy Coffee Table**)에 적용되므로, Agent에 앱이 둘 이상이면 먼저 헤더에서 앱을 고르세요.
 
 ![The Cozy Coffee Table의 Console → Domains: Open과 Copy URL이 있는 기본 STEPS 도메인, 그 아래의 비어 있는 커스텀 도메인 행.](/images/build/domains-1.webp)
 

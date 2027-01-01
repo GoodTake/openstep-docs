@@ -53,4 +53,4 @@ Si un cours vous a remis un code, l'utiliser vous inscrit au cours et vous donne
 - Pendant qu'une construction ou un appel d'app s'exécute, une partie de votre SSU est mise de côté. Chaque débit apparaît sous **Activity** sur la [page Billing](/fr/account/balance/).
 - Le SSU que vous achetez n'expire pas. Une formule mensuelle fournit aussi du SSU chaque mois, mais ce qui en reste expire à la fin du mois que vous avez payé. Voir [Qu'est-ce que le SSU](/fr/account/what-is-ssu/).
 
-Suite : [Créer votre premier agent](/fr/start/create-agent/).
+Suite : [La page Billing](/fr/account/balance/).

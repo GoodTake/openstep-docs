@@ -14,9 +14,9 @@ sidebar:
 
 ![The Publish your agent dialog for The Cozy Coffee Table, with its three steps and the App listed as Not live yet.](/images/build/go-live-2.webp)
 
-Then open **Console** and **Production**. It shows **Live since** with the date, the address of each App, **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Learners only**), and **Versions**, a list of every version you have published. The current one is marked **Live**.
+Then open **Console** and **Deployments**. It shows **Live since** with the date, the address of each App, **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Learners only**), and **Versions**, a list of every version you have published. The current one is marked **Live**.
 
-![Console → Production after the first Publish: Live since the date, the address of The Cozy Coffee Table, and one version marked Live.](/images/build/go-live-1.webp)
+![Console → Deployments after the first Publish: Live since the date, the address of The Cozy Coffee Table, and one version marked Live.](/images/build/go-live-1.webp)
 
 ## What Publish does and does not do
 
@@ -28,7 +28,7 @@ Then open **Console** and **Production**. It shows **Live since** with the date,
 
 ## Roll back to an earlier version
 
-1. Open **Console** and **Production**, and find the version in **Versions**.
+1. Open **Console** and **Deployments**, and find the version in **Versions**.
 2. Click **Roll back** next to it. The dialog **Roll back** asks whether to go back to the version published on that date. Data and learner progress stay as they are.
 3. Click **Roll back to this version**. Every App switches together.
 
@@ -36,18 +36,18 @@ Rollback puts the earlier version's code back. It does not undo changes to your 
 
 ## Take the site offline
 
-1. Open **Console** and **Production**, and click **Unpublish** next to **Live since**.
+1. Open **Console** and **Deployments**, and click **Unpublish** next to **Live since**.
 2. In the dialog **Unpublish**, click **Take it offline**.
 
 Every App stops serving. The last live version, its data, its domains and its settings are all kept.
 
 ## Put it back online
 
-While the site is offline, **Production** says **This agent is offline. Its data is kept.** Click **Put the last version back**. The platform calls this Republish. It brings back the last live version without building it again. If you have changed the site since, click **Publish** instead to put the new version live.
+While the site is offline, **Deployments** says **This agent is offline. Its data is kept.** Click **Put the last version back**. The platform calls this Republish. It brings back the last live version without building it again. If you have changed the site since, click **Publish** instead to put the new version live.
 
 ## Good to know
 
-- Only the owner can **Publish**, **Unpublish** and put a version back; the owner and editors can **Roll back**. Editors and viewers can see **Production**.
+- Only the owner can **Publish**, **Unpublish** and put a version back; the owner and editors can **Roll back**. Editors and viewers can see **Deployments**.
 - To start over with empty data, use **Start a new session** in **Console** → **Sessions**. Publish never does that. See [Publish and share](/agent/publish-and-share/).
 - To give the site your own address, see [Domains](/build/domains/).
 

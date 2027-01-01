@@ -37,13 +37,13 @@ Votre solde est en bas à gauche de Desktop et s'actualise chaque minute. Pour v
 
 ## Si votre solde ne suffit pas
 
-La requête ne démarre pas et rien n'est débité. Le chat affiche **Not enough balance** (solde insuffisant), le maximum que la requête peut coûter et le montant dont vous disposez. Rechargez, puis envoyez de nouveau votre message.
+La requête ne démarre pas et rien n'est débité. Le chat affiche **Solde insuffisant**, le maximum que la requête peut coûter et le montant dont vous disposez. Rechargez, puis envoyez de nouveau votre message.
 
 Le montant demandé est un maximum. La plupart des requêtes coûtent beaucoup moins. Une longue conversation demande davantage, donc commencer une nouvelle conversation peut aussi aider.
 
 ## Recharger
 
-1. Cliquez sur **Top up** en bas à gauche de Desktop. La page Buy SSU s'ouvre dans votre navigateur.
+1. Cliquez sur **Recharger** en bas à gauche de Desktop. La page Buy SSU s'ouvre dans votre navigateur.
 2. Sous **To** (destination), gardez **OpenStep balance** (votre solde OpenStep). Le SSU que vous envoyez vers **A wallet** ne peut pas payer les modèles tant que vous ne l'avez pas déplacé vers votre solde.
 3. Saisissez un montant et choisissez comment payer.
 
@@ -56,4 +56,4 @@ Vous en saurez plus sur l'achat de SSU dans [Obtenir du SSU](/fr/start/get-ssu/)
 - Ces modèles fonctionnent uniquement sur un ordinateur cloud : il vous faut donc une formule payante pour les utiliser dans Desktop.
 - Claude Code, Codex, Antigravity et Grok Build avec votre propre compte n'utilisent jamais votre SSU. Voir [Utiliser vos propres outils IA](/fr/desktop/own-tools/).
 
-Suite : [Modifier ou annuler votre formule](/fr/desktop/manage-plan/).
+Suite : [Modifier ou annuler votre formule](/fr/account/manage-plan/).

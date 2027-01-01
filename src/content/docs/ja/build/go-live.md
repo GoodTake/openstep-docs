@@ -14,9 +14,9 @@ sidebar:
 
 ![The Cozy Coffee Table の Publish your agent ダイアログ。3 つのステップと、Not live yet と表示された App がある。](/images/build/go-live-2.webp)
 
-そのあと **Console** を開いて **Production** を選びます。日付付きの **Live since**、各 App のアドレス、短い招待メッセージ（各 App のアドレス入り。**Access** が **Learners only** のときは参加リンクも入ります）をコピーする **Copy invitation**、公開した全バージョンの一覧 **Versions** が表示されます。現在のバージョンには **Live** の印が付きます。
+そのあと **Console** を開いて **Deployments** を選びます。日付付きの **Live since**、各 App のアドレス、短い招待メッセージ（各 App のアドレス入り。**Access** が **Learners only** のときは参加リンクも入ります）をコピーする **Copy invitation**、公開した全バージョンの一覧 **Versions** が表示されます。現在のバージョンには **Live** の印が付きます。
 
-![最初の Publish 後の Console → Production。日付付きの Live since、The Cozy Coffee Table のアドレス、Live の印が付いた 1 つのバージョン。](/images/build/go-live-1.webp)
+![最初の Publish 後の Console → Deployments。日付付きの Live since、The Cozy Coffee Table のアドレス、Live の印が付いた 1 つのバージョン。](/images/build/go-live-1.webp)
 
 ## Publish がすること、しないこと
 
@@ -28,7 +28,7 @@ sidebar:
 
 ## 以前のバージョンにロールバックする
 
-1. **Console** を開いて **Production** を選び、**Versions** でバージョンを探します。
+1. **Console** を開いて **Deployments** を選び、**Versions** でバージョンを探します。
 2. その横の **Roll back** をクリックします。ダイアログ **Roll back** が、その日付に公開されたバージョンに戻すかどうかを尋ねます。データと学習者の進捗はそのままです。
 3. **Roll back to this version** をクリックします。すべての App がまとめて切り替わります。
 
@@ -36,18 +36,18 @@ sidebar:
 
 ## サイトをオフラインにする
 
-1. **Console** を開いて **Production** を選び、**Live since** の隣の **Unpublish** をクリックします。
+1. **Console** を開いて **Deployments** を選び、**Live since** の隣の **Unpublish** をクリックします。
 2. ダイアログ **Unpublish** で、**Take it offline** をクリックします。
 
 すべての App の配信が止まります。最後に公開されていたバージョン、そのデータ、ドメイン、設定は、すべて保持されます。
 
 ## オンラインに戻す
 
-サイトがオフラインの間、**Production** には **This agent is offline. Its data is kept.** と表示されます。**Put the last version back** をクリックします。プラットフォームはこれを Republish と呼びます。最後に公開されていたバージョンを、再構築せずに戻します。そのあとサイトを変更している場合は、代わりに **Publish** をクリックして、新しいバージョンを公開します。
+サイトがオフラインの間、**Deployments** には **This agent is offline. Its data is kept.** と表示されます。**Put the last version back** をクリックします。プラットフォームはこれを Republish と呼びます。最後に公開されていたバージョンを、再構築せずに戻します。そのあとサイトを変更している場合は、代わりに **Publish** をクリックして、新しいバージョンを公開します。
 
 ## 知っておくこと
 
-- **Publish**、**Unpublish**、そしてバージョンを元に戻す操作ができるのは、オーナーだけです。**Roll back** はオーナーとエディターができます。エディターとビューアーは **Production** を見られます。
+- **Publish**、**Unpublish**、そしてバージョンを元に戻す操作ができるのは、オーナーだけです。**Roll back** はオーナーとエディターができます。エディターとビューアーは **Deployments** を見られます。
 - データを空にして最初からやり直すには、**Console** → **Sessions** の **Start a new session** を使います。Publish はそれを行いません。[公開と共有](/ja/agent/publish-and-share/) を参照してください。
 - サイトに自分のアドレスを付けるには、[ドメイン](/ja/build/domains/) を参照してください。
 

@@ -12,7 +12,7 @@ sidebar:
 왼쪽 레일에서 **My agents**를 클릭합니다. 페이지에 “Everything you own or collaborate on, newest activity first.”라고 나오며 오른쪽 위에 **+ New agent**가 있습니다.
 
 1. 탭으로 목록을 거릅니다: **All**, **Needs your answer**, **Building**, **Ready to publish**, **Live**, **Draft**. 이름으로 찾으려면 **Search agents…** 상자에 입력합니다.
-2. 카드를 읽습니다. 각 카드에는 상태 배지(**Building**, **Live**, **Draft**, **Ready to publish**), Agent의 이름, 지금 하는 일을 나타내는 한 줄(**Planning**, **Working**, **Unpublished changes** 등), 기반이 된 Agent, 마지막 활동 시점이 표시됩니다.
+2. 카드를 읽습니다. 각 카드에는 상태 배지(**Building**, **Live**, **Draft**, **Ready to publish<strong>), Agent의 이름, 지금 하는 일을 나타내는 한 줄(</strong>Planning**, **Working**, **Unpublished changes** 등), 기반이 된 Agent, 마지막 활동 시점이 표시됩니다.
 3. 카드를 클릭하면 해당 Agent의 작업 페이지가 열립니다.
 
    ![필터 탭과 Agent 카드 격자가 있는 My agents 페이지. Building으로 표시된 Three Day Strength가 포함되어 있음.](/images/agent/manage-agents-1.webp)

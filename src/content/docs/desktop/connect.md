@@ -11,7 +11,7 @@ You sign in once, buy a plan in your browser, and Desktop connects by itself.
 
 1. In OpenStep Desktop, click **Sign in with OpenStep**. Your browser opens a page titled **OpenStep Desktop**.
 2. If you are not signed in to OpenStep in the browser, sign in first. See [Sign in](/start/sign-in/).
-3. Check **Requesting device**. It should show the Mac you are using.
+3. Check **Requesting device**. It should show the computer you are using.
 4. Click **Approve**. The page says **Signed in. You can return to OpenStep Desktop.**
 
 If the browser did not open, click **Open the page again** in Desktop. If your wallet or your OpenStep account is in another browser, click **Copy link** and open the link there.
@@ -21,7 +21,7 @@ If the browser did not open, click **Open the page again** in Desktop. If your w
 If your account has no cloud computer yet, Desktop says so and shows **Choose a plan**.
 
 1. Click **Choose a plan**. The [Billing page](https://builder.openstep.academy/plan) opens in your browser. You can also open it from the account menu: choose **Billing**.
-2. Under the plan you want, click **Get** and the plan's name, for example **Get Starter**. The plans are compared in [What is OpenStep Desktop](/desktop/what-is/#which-plans-include-it).
+2. Under the plan you want, click **Get** and the plan's name, for example **Get Starter**. The plans are compared in [What is OpenStep](/start/what-is/#what-each-plan-includes).
 3. Pay. The page shows how you can pay:
    - **By card**: Stripe's page opens with the price of a month. Enter your card and confirm. Your card is charged today, and then on the same day every month until you cancel.
    - **From the SSU you bought**: a window shows what you pay today and how much you have of the **SSU you bought**. 100 SSU is US$1. Click **Pay**. The price is taken from your balance today, and then on the same day every month until you cancel.
@@ -35,7 +35,7 @@ If you can only pay from the SSU you bought and do not have enough, the button s
 
 1. Wait until it says **Running** next to the title of the Billing page.
 2. Go back to OpenStep Desktop. It connects by itself. If it does not, click **Check again**.
-3. Click **Start without a project** to try it right away, or **Add project** to choose a folder on your cloud computer.
+3. Click **＋** beside **Projects** and choose **Start from scratch**. See [Quick start](/desktop/start/#5-make-a-project).
 
 Next, choose what does the work: [your own AI tools](/desktop/own-tools/) or [OpenStep's models](/desktop/openstep-models/).
 
@@ -48,5 +48,5 @@ Next, choose what does the work: [your own AI tools](/desktop/own-tools/) or [Op
 - If a plan says **Sold out**, we are not selling it right now. You are not charged.
 - If you paid and the page says **Waiting for a machine, opens by itself**, your cloud computer opens as soon as there is room. There is nothing you need to do.
 - If the page says **We are looking at it by hand**, click **Contact us** next to it if you want to ask about it.
-- If **Requesting device** is not your Mac, or you did not just click **Sign in with OpenStep**, close the page without approving.
+- If **Requesting device** is not your computer, or you did not just click **Sign in with OpenStep**, close the page without approving.
 - To sign out, open **Settings** in Desktop, then **Account**, and click **Sign out**. Your plan and your files stay as they are.

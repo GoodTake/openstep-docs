@@ -46,4 +46,4 @@ sidebar:
 - agent の作業ページでは、会話と App の表示領域を広げるため、左レールがアイコンだけに縮みます。
 - 自分で作ったものはすべて **My agents** にあります。参加したコースは **Campus Earth** にあります。
 
-次へ：[SSU を入手する](/ja/start/get-ssu/)。
+次へ：[Marketplace で agent を選ぶ](/ja/agent/pick-agent/)、または [ウェブサイトを始める](/ja/build/start-website/)。

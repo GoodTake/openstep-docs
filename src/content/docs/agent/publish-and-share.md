@@ -7,7 +7,18 @@ sidebar:
 
 Publishing puts every App of your agent live together, at an address you can send to other people. Only the owner of an agent can publish it.
 
-## Publish for the first time
+## Publish from Desktop
+
+1. At the top right of Desktop, click **Publish**.
+2. Read the question, and click **Publish** again.
+
+![The question in Desktop before publishing, with the Publish button.](/images/desktop/website-publish.webp)
+
+The button says **Publishing…**, and then **Published**. It took between two and four minutes in our runs. If a problem turns up, the AI in the browser fixes it, paid from your SSU balance. To see the address, point at **Published**.
+
+After a later change, the button says **Publish** again. Visitors see nothing of the change before you click it.
+
+## Publish from the browser
 
 1. Click **Publish** in the header. The button turns bright when the build has finished. If it is greyed out, hover over the button to see why, for example "Publishing opens once the build stops." because the agent is still building.
 2. Read the dialog. It is called **Publish your agent** and says "Every app of this agent goes live together." Under **What happens next** it shows **Check** › **Build** › **Go live**, and "You can keep working while it runs." Below that, "Publish 1 app · Data and learner progress stay as they are." lists each App with its state, which is **Not live yet** the first time. Above the buttons, **Show the review** folds out the final review of the build.
@@ -19,9 +30,9 @@ Publishing puts every App of your agent live together, at an address you can sen
 
 ## Share the link
 
-Send the address from the card to anyone you want to try the app. You can find it again in the Console, in **Production**. It shows **Live since** with the date and time, with **Unpublish** beside it, then each App's live address and **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Learners only**), for you to paste. Under **Versions**, the version that is live is marked **Live**.
+Send the address from the card to anyone you want to try the app. You can find it again in the Console, under **Deployments**. It shows **Live since** with the date and time, with **Unpublish** beside it, then each App's live address and **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Learners only**), for you to paste. Under **Versions**, the version that is live is marked **Live**.
 
-![Console, Production, after Publish: Live since 16 Oct 2026, 8:13 pm with Unpublish, the live address of Three Day Strength, Copy invitation, and Versions with the live version marked Live.](/images/agent/publish-and-share-2.webp)
+![Console, Deployments, after Publish: Live since 16 Oct 2026, 8:13 pm with Unpublish, the live address of Three Day Strength, Copy invitation, and Versions with the live version marked Live.](/images/agent/publish-and-share-2.webp)
 
 Anyone who opens the link sees the App. To keep logs of workouts, weight and measurements, each visitor signs in with their own wallet, and only they see their own logs.
 
@@ -36,7 +47,7 @@ Open **Console**, then **Settings**. **Access** is below **Collaborators**. Only
 
 ## Publish changes later
 
-When you change the app and publish again, the dialog is called **Publish your changes**. In **Production**, each App says what changed: **No changes**, **Code changed** or **Live values changed**. Publishing keeps your data and learner progress, and never starts a new session. If an update would remove data, for example a table or field the new version no longer has, the Publish dialog says "This version may remove data from …" before you click **Publish**, and data removed that way cannot be brought back. To go back to an earlier version, take the app offline, or put it back, see [Go live](/build/go-live/). To add your own address, see [Domains](/build/domains/).
+When you change the app and publish again, the dialog is called **Publish your changes**. In **Deployments**, each App says what changed: **No changes**, **Code changed** or **Live values changed**. Publishing keeps your data and learner progress, and never starts a new session. If an update would remove data, for example a table or field the new version no longer has, the Publish dialog says "This version may remove data from …" before you click **Publish**, and data removed that way cannot be brought back. To go back to an earlier version, take the app offline, or put it back, see [Go live](/build/go-live/). To add your own address, see [Domains](/build/domains/).
 
 ## Start a new session
 

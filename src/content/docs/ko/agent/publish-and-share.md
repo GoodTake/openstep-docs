@@ -7,7 +7,18 @@ sidebar:
 
 게시하면 Agent의 모든 앱이 다른 사람에게 보낼 수 있는 주소로 함께 라이브가 됩니다. Agent는 소유자만 게시할 수 있습니다.
 
-## 처음 게시하기
+## Desktop에서 게시하기
+
+1. Desktop 오른쪽 위의 **게시**를 클릭합니다.
+2. 질문을 읽고 **게시**를 다시 클릭합니다.
+
+![게시하기 전 Desktop의 질문과 Publish 버튼.](/images/desktop/website-publish.webp)
+
+버튼에 <strong>게시 중…</strong>이 표시된 다음 **게시됨**이 표시됩니다. 시험에서는 2~4분이 걸렸습니다. 문제가 생기면 브라우저의 AI가 고치며, SSU 잔액에서 결제됩니다. 주소를 보려면 **게시됨**에 마우스를 올립니다.
+
+이후에 무언가를 바꾸면 버튼이 다시 **게시**가 됩니다. 클릭하기 전까지 방문자에게는 변경 내용이 전혀 보이지 않습니다.
+
+## 브라우저에서 게시하기
 
 1. 헤더의 **Publish**를 클릭합니다. 빌드가 끝나면 버튼이 밝아집니다. 회색으로 비활성화되어 있으면 버튼에 마우스를 올려 이유를 확인하세요. 예를 들어 Agent가 아직 빌드 중이면 “Publishing opens once the build stops.”라고 나옵니다.
 2. 대화 상자를 읽습니다. 이름은 **Publish your agent**이며 “Every app of this agent goes live together.”라고 나옵니다. **What happens next** 아래에는 **Check** › **Build** › **Go live**와 “You can keep working while it runs.”가 있습니다. 그 아래의 “Publish 1 app · Data and learner progress stay as they are.”에는 각 앱이 상태와 함께 나열되며, 처음에는 **Not live yet**입니다. 버튼 위의 **Show the review**를 펼치면 빌드의 최종 검토가 나옵니다.
@@ -19,9 +30,9 @@ sidebar:
 
 ## 링크 공유하기
 
-카드의 주소를 앱을 써 보게 하고 싶은 누구에게나 보내세요. Console의 **Production**에서 다시 찾을 수 있습니다. 날짜와 시간이 있는 **Live since**와 그 옆의 **Unpublish**, 각 앱의 라이브 주소, 그리고 각 앱의 주소(**Access**가 **Learners only**일 때는 참여 링크도)가 담긴 짧은 초대 메시지를 복사해 붙여 넣을 수 있게 해 주는 **Copy invitation**이 표시됩니다. **Versions** 아래에서는 라이브 중인 버전에 **Live** 표시가 붙습니다.
+카드의 주소를 앱을 써 보게 하고 싶은 누구에게나 보내세요. Console의 **Deployments**에서 다시 찾을 수 있습니다. 날짜와 시간이 있는 **Live since**와 그 옆의 **Unpublish<strong>, 각 앱의 라이브 주소, 그리고 각 앱의 주소(</strong>Access**가 **Learners only**일 때는 참여 링크도)가 담긴 짧은 초대 메시지를 복사해 붙여 넣을 수 있게 해 주는 **Copy invitation**이 표시됩니다. **Versions** 아래에서는 라이브 중인 버전에 **Live** 표시가 붙습니다.
 
-![Publish 이후의 Console, Production: 16 Oct 2026, 8:13 pm의 Live since와 Unpublish, Three Day Strength의 라이브 주소, Copy invitation, 그리고 라이브 버전에 Live가 표시된 Versions.](/images/agent/publish-and-share-2.webp)
+![Publish 이후의 Console, Deployments: 16 Oct 2026, 8:13 pm의 Live since와 Unpublish, Three Day Strength의 라이브 주소, Copy invitation, 그리고 라이브 버전에 Live가 표시된 Versions.](/images/agent/publish-and-share-2.webp)
 
 링크를 여는 누구나 앱을 볼 수 있습니다. 운동, 몸무게, 신체 치수 기록을 남기려면 각 방문자가 자신의 지갑으로 로그인하며, 자신의 기록은 본인만 봅니다.
 
@@ -36,7 +47,7 @@ sidebar:
 
 ## 나중에 변경 게시하기
 
-앱을 바꾸고 다시 게시하면 대화 상자의 이름은 **Publish your changes**입니다. **Production**에서 각 앱에 무엇이 바뀌었는지가 **No changes**, **Code changed**, **Live values changed** 중 하나로 표시됩니다. 게시해도 데이터와 학습자 진행 상황은 유지되며 새 세션이 시작되지 않습니다. 업데이트가 데이터를 제거하게 되는 경우, 예를 들어 새 버전에 더 이상 없는 테이블이나 필드가 있으면 **Publish**를 클릭하기 전에 Publish 대화 상자가 “This version may remove data from …”이라고 알려 주며, 그렇게 제거된 데이터는 되돌릴 수 없습니다. 이전 버전으로 되돌리거나 앱을 오프라인으로 내리거나 다시 올리는 방법은 [라이브로 전환하기](/ko/build/go-live/)를, 내 주소를 추가하는 방법은 [도메인](/ko/build/domains/)을 참고하세요.
+앱을 바꾸고 다시 게시하면 대화 상자의 이름은 **Publish your changes**입니다. **Deployments**에서 각 앱에 무엇이 바뀌었는지가 **No changes**, **Code changed**, **Live values changed** 중 하나로 표시됩니다. 게시해도 데이터와 학습자 진행 상황은 유지되며 새 세션이 시작되지 않습니다. 업데이트가 데이터를 제거하게 되는 경우, 예를 들어 새 버전에 더 이상 없는 테이블이나 필드가 있으면 **Publish**를 클릭하기 전에 Publish 대화 상자가 “This version may remove data from …”이라고 알려 주며, 그렇게 제거된 데이터는 되돌릴 수 없습니다. 이전 버전으로 되돌리거나 앱을 오프라인으로 내리거나 다시 올리는 방법은 [라이브로 전환하기](/ko/build/go-live/)를, 내 주소를 추가하는 방법은 [도메인](/ko/build/domains/)을 참고하세요.
 
 ## 새 세션 시작하기
 

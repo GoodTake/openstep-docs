@@ -46,4 +46,4 @@ Cliquez sur votre compte en bas du rail gauche. Le menu comprend :
 - Sur la page de travail d'un agent, le rail gauche se réduit à des icônes pour laisser plus de place à la conversation et à l'app.
 - Tout ce que vous créez se trouve dans **My agents**. Les cours que vous rejoignez se trouvent dans **Campus Earth**.
 
-Suite : [Obtenir du SSU](/fr/start/get-ssu/).
+Suite : [Choisir un agent dans le Marketplace](/fr/agent/pick-agent/), ou [démarrer un site web](/fr/build/start-website/).

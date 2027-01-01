@@ -5,6 +5,8 @@ sidebar:
   order: 1
 ---
 
+在 Desktop，點 **My agents** 旁邊的 **＋**，選 **Website or app**，說出你要什麼，再點 **Create**。[做一個網站](/zh-tw/examples/website/) 從第一句話示範到上線的網址。這一頁接下來講的，是在瀏覽器裡做同一件事。
+
 網站由 **Web app** Agent 來建：你描述網站，它把網站建出來。這個章節會跟著一個小網站，從第一則訊息走到上線網址：一家叫 The Cozy Coffee Table 的咖啡店，有菜單、營業時間和訂位表單。
 
 1. 點選左側欄的 **+ New agent**。**New agent** 開啟時，**Based on** 已設為 **Web app**，並選了 **Build**。

@@ -5,7 +5,22 @@ sidebar:
   order: 5
 ---
 
-Vous démarrez un agent sur **New agent** : choisissez sur quoi il repose, dites-lui ce que vous avez en tête, puis lancez-le. L'agent est créé et sa page de travail s'ouvre avec votre message déjà envoyé.
+Vous dites ce que vous voulez, et OpenStep crée un Agent pour cela. Vous pouvez le faire dans Desktop ou dans le navigateur. C'est le même Agent dans les deux.
+
+## Dans Desktop
+
+1. Cliquez sur **＋** à côté de **Mes agents**.
+2. Choisissez sur quoi repose l'Agent. **Website or app** crée un site web ou une app à partir de votre description. Les autres sont prêts à l'emploi, comme **Health & fitness**. Vous pouvez les rechercher, ou parcourir les catégories.
+3. Saisissez ce que vous voulez dans la zone de message. Avec un Agent prêt à l'emploi, vous pouvez aussi la laisser vide : il vous le demande une fois créé.
+4. Cliquez sur **Créer**.
+
+**Vous verrez :** le nouvel Agent sous **Mes agents**. Au bout d'environ une demi-minute, votre IA se met à y travailler.
+
+Un site complet, de la première phrase à son adresse, est présenté dans [Créer un site web](/fr/examples/website/).
+
+## Dans le navigateur
+
+Sur **New agent**, choisissez sur quoi il repose, dites ce que vous avez en tête, puis lancez-le. La page de travail s'ouvre avec votre message déjà envoyé.
 
 1. Ouvrez **New agent**. Il y a trois façons d'y arriver, et elles mènent toutes à la même zone :
    - Cliquez sur **+ New agent** dans le rail gauche.

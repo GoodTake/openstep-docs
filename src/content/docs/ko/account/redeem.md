@@ -2,7 +2,7 @@
 title: 코드 사용
 description: /redeem에서 코스 코드를 사용해 코스 워크스페이스와 함께 제공되는 SSU를 받습니다.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 `/redeem`을 열거나, 왼쪽 레일 맨 아래 계정 메뉴에서 **+ Redeem a code**를 선택하거나, 로그인 페이지의 **Have a course code? Redeem it →** 링크를 따라갑니다. 제목은 **Redeem your course code**입니다.

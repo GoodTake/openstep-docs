@@ -14,9 +14,9 @@ sidebar:
 
 ![The Cozy Coffee Table 的 Publish your agent 對話框，顯示三個步驟，App 列為 Not live yet。](/images/build/go-live-2.webp)
 
-接著開啟 **Console** 和 **Production**。它會顯示帶有日期的 **Live since**、每個 App 的網址、複製一則簡短邀請訊息（附上每個 App 的網址，**Access** 設為 **Learners only** 時還包含加入連結）的 **Copy invitation**，以及 **Versions**，也就是你發布過的每個版本的清單。目前的版本標示為 **Live**。
+接著開啟 **Console** 和 **Deployments**。它會顯示帶有日期的 **Live since**、每個 App 的網址、複製一則簡短邀請訊息（附上每個 App 的網址，**Access** 設為 **Learners only** 時還包含加入連結）的 **Copy invitation**，以及 **Versions**，也就是你發布過的每個版本的清單。目前的版本標示為 **Live**。
 
-![第一次 Publish 之後的 Console → Production：Live since 日期、The Cozy Coffee Table 的網址，以及一個標示為 Live 的版本。](/images/build/go-live-1.webp)
+![第一次 Publish 之後的 Console → Deployments：Live since 日期、The Cozy Coffee Table 的網址，以及一個標示為 Live 的版本。](/images/build/go-live-1.webp)
 
 ## Publish 做什麼、不做什麼
 
@@ -28,7 +28,7 @@ sidebar:
 
 ## 回復到較早的版本
 
-1. 開啟 **Console** 和 **Production**，在 **Versions** 中找到該版本。
+1. 開啟 **Console** 和 **Deployments**，在 **Versions** 中找到該版本。
 2. 點選它旁邊的 **Roll back**。對話框 **Roll back** 會詢問是否回到該日期發布的版本。資料與學習者的進度維持不變。
 3. 點選 **Roll back to this version**。每個 App 會一起切換。
 
@@ -36,18 +36,18 @@ sidebar:
 
 ## 讓網站下線
 
-1. 開啟 **Console** 和 **Production**，點選 **Live since** 旁邊的 **Unpublish**。
+1. 開啟 **Console** 和 **Deployments**，點選 **Live since** 旁邊的 **Unpublish**。
 2. 在對話框 **Unpublish** 中，點選 **Take it offline**。
 
 每個 App 都會停止提供服務。最後一個上線的版本、它的資料、它的網域和它的設定都會保留。
 
 ## 再把它放回線上
 
-網站下線期間，**Production** 會顯示 **This agent is offline. Its data is kept.** 點選 **Put the last version back**。平台稱這個動作為 Republish。它會把最後一個上線的版本直接放回去，不必重新建造。如果你在那之後修改過網站，請改為點選 **Publish**，讓新的版本上線。
+網站下線期間，**Deployments** 會顯示 **This agent is offline. Its data is kept.** 點選 **Put the last version back**。平台稱這個動作為 Republish。它會把最後一個上線的版本直接放回去，不必重新建造。如果你在那之後修改過網站，請改為點選 **Publish**，讓新的版本上線。
 
 ## 注意事項
 
-- 只有擁有者能 **Publish**、**Unpublish** 和放回版本；擁有者和編輯者都能 **Roll back**。編輯者和檢視者可以看到 **Production**。
+- 只有擁有者能 **Publish**、**Unpublish** 和放回版本；擁有者和編輯者都能 **Roll back**。編輯者和檢視者可以看到 **Deployments**。
 - 要從空白資料重新開始，請使用 **Console** → **Sessions** 中的 **Start a new session**。Publish 絕不會那樣做。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
 - 要讓網站使用你自己的網址，見 [網域](/zh-tw/build/domains/)。
 

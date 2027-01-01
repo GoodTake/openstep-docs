@@ -4,32 +4,31 @@ template: splash
 hero:
   layout: media-left
   image:
-    html: '<img src="/images/builder-editor.webp" alt="OpenStep Studio: 왼쪽은 채팅, 오른쪽은 앱의 실시간 Preview." width="1456" height="817" />'
+    html: '<img src="/images/desktop/desktop-hero.webp" alt="OpenStep Desktop: 뒤에는 대화, 앞에는 대화로 만든 웹사이트." width="1440" height="808" />'
   title: 만들고 싶은 시스템을 설명하세요. AI가 구축합니다.
-  tagline: builder.openstep.academy에서 OpenStep Studio를 사용하는 방법.
+  tagline: OpenStep Desktop은 내 컴퓨터에서 내 파일, 프로그램, AI로 작업합니다.
   actions:
-    - text: 시작하기
-      link: /ko/start/what-is/
+    - text: OpenStep Desktop 시작하기
+      link: /ko/desktop/start/
       icon: right-arrow
       variant: primary
-    - text: Studio 열기
-      link: https://builder.openstep.academy
-      icon: external
+    - text: OpenStep이란
+      link: /ko/start/what-is/
       variant: minimal
 ---
 
 import DocLinks from '../../../components/DocLinks.astro';
 import HomeSections from '../../../components/HomeSections.astro';
 
-## 처음이신가요? 세 단계로 시작하세요
+## 처음이신가요? 여기서 시작하세요
 
-<DocLinks numbered slugs={['start/sign-in', 'start/get-ssu', 'start/create-agent']} />
+<DocLinks slugs={['desktop/start', 'examples/website', 'desktop/your-computer']} />
 
 ## 문서 둘러보기
 
 <HomeSections />
 
-<DocLinks compact label="자주 찾는 페이지:" slugs={['agent/pick-agent', 'build/modes', 'build/go-live', 'cli/install']} />
+<DocLinks compact label="자주 찾는 페이지:" slugs={['desktop/agents', 'build/describe', 'desktop/your-computer', 'agent/publish-and-share']} />
 
 <div class="home-cta not-content">
   <div>

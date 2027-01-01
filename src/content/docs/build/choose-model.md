@@ -15,6 +15,10 @@ The AI can use different models. By default **Auto** picks the best one for each
 
 Changing the model does not start anything by itself. It only changes how your next message is handled.
 
+## The AI in Desktop
+
+In Desktop, your own Codex or Claude Code does the work. Choose its model in the menu beside the send button. You pay its maker for it, not SSU.
+
 ## Good to know
 
 - The list under **Choose model** changes over time, so this guide does not name models. The menu always shows what is available now.

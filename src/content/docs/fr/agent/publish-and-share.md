@@ -7,7 +7,18 @@ sidebar:
 
 Publier met toutes les Apps de votre agent en ligne ensemble, à une adresse que vous pouvez envoyer à d'autres personnes. Seul le propriétaire d'un agent peut le publier.
 
-## Publier pour la première fois
+## Publier depuis Desktop
+
+1. En haut à droite de Desktop, cliquez sur **Publier**.
+2. Lisez la question, et cliquez de nouveau sur **Publier**.
+
+![La question dans Desktop avant la publication, avec le bouton Publish.](/images/desktop/website-publish.webp)
+
+Le bouton affiche **Publication…**, puis **Publié**. Cela a pris entre deux et quatre minutes dans nos essais. Si un problème apparaît, l'IA du navigateur le corrige, aux frais de votre solde de SSU. Pour voir l'adresse, placez le pointeur sur **Publié**.
+
+Après une modification ultérieure, le bouton affiche de nouveau **Publier**. Les visiteurs ne voient rien du changement avant que vous cliquiez dessus.
+
+## Publier depuis le navigateur
 
 1. Cliquez sur **Publish** dans l'en-tête. Le bouton s'illumine quand la construction est terminée. S'il est grisé, survolez le bouton pour voir pourquoi, par exemple « Publishing opens once the build stops. » parce que l'agent est encore en construction.
 2. Lisez la boîte de dialogue. Elle s'appelle **Publish your agent** et dit « Every app of this agent goes live together. » Sous **What happens next**, elle montre **Check** › **Build** › **Go live**, et « You can keep working while it runs. » En dessous, « Publish 1 app · Data and learner progress stay as they are. » liste chaque App avec son état, qui est **Not live yet** la première fois. Au-dessus des boutons, **Show the review** déplie la revue finale de la construction.
@@ -19,9 +30,9 @@ Publier met toutes les Apps de votre agent en ligne ensemble, à une adresse que
 
 ## Partager le lien
 
-Envoyez l'adresse de la carte à toute personne que vous voulez voir essayer l'app. Vous la retrouvez dans la Console, sous **Production**. Elle montre **Live since** avec la date et l'heure, avec **Unpublish** à côté, puis l'adresse en ligne de chaque App et **Copy invitation**, qui copie un court message d'invitation avec l'adresse de chaque App (plus le lien d'inscription quand **Access** est sur **Learners only**), à coller. Sous **Versions**, la version en ligne est marquée **Live**.
+Envoyez l'adresse de la carte à toute personne que vous voulez voir essayer l'app. Vous la retrouvez dans la Console, sous **Deployments**. Elle montre **Live since** avec la date et l'heure, avec **Unpublish** à côté, puis l'adresse en ligne de chaque App et **Copy invitation**, qui copie un court message d'invitation avec l'adresse de chaque App (plus le lien d'inscription quand **Access** est sur **Learners only**), à coller. Sous **Versions**, la version en ligne est marquée **Live**.
 
-![Console, Production, après Publish : Live since 16 Oct 2026, 8:13 pm avec Unpublish, l'adresse en ligne de Three Day Strength, Copy invitation, et Versions avec la version en ligne marquée Live.](/images/agent/publish-and-share-2.webp)
+![Console, Deployments, après Publish : Live since 16 Oct 2026, 8:13 pm avec Unpublish, l'adresse en ligne de Three Day Strength, Copy invitation, et Versions avec la version en ligne marquée Live.](/images/agent/publish-and-share-2.webp)
 
 Toute personne qui ouvre le lien voit l'App. Pour garder des enregistrements d'entraînements, de poids et de mensurations, chaque visiteur se connecte avec son propre wallet, et lui seul voit ses propres enregistrements.
 
@@ -36,7 +47,7 @@ Ouvrez **Console**, puis **Settings**. **Access** est sous **Collaborators**. Se
 
 ## Publier des changements plus tard
 
-Quand vous modifiez l'app et publiez de nouveau, la boîte de dialogue s'appelle **Publish your changes**. Sous **Production**, chaque App indique ce qui a changé : **No changes**, **Code changed** ou **Live values changed**. Publier conserve vos données et la progression des apprenants, et ne démarre jamais de nouvelle session. Si une mise à jour devait supprimer des données, par exemple une table ou un champ que la nouvelle version n'a plus, la boîte de dialogue Publish dit « This version may remove data from … » avant que vous cliquiez sur **Publish**, et les données supprimées ainsi ne peuvent pas être récupérées. Pour revenir à une version antérieure, mettre l'app hors ligne ou la remettre en ligne, voir [Mettre en ligne](/fr/build/go-live/). Pour ajouter votre propre adresse, voir [Domaines](/fr/build/domains/).
+Quand vous modifiez l'app et publiez de nouveau, la boîte de dialogue s'appelle **Publish your changes**. Sous **Deployments**, chaque App indique ce qui a changé : **No changes**, **Code changed** ou **Live values changed**. Publier conserve vos données et la progression des apprenants, et ne démarre jamais de nouvelle session. Si une mise à jour devait supprimer des données, par exemple une table ou un champ que la nouvelle version n'a plus, la boîte de dialogue Publish dit « This version may remove data from … » avant que vous cliquiez sur **Publish**, et les données supprimées ainsi ne peuvent pas être récupérées. Pour revenir à une version antérieure, mettre l'app hors ligne ou la remettre en ligne, voir [Mettre en ligne](/fr/build/go-live/). Pour ajouter votre propre adresse, voir [Domaines](/fr/build/domains/).
 
 ## Démarrer une nouvelle session
 

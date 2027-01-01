@@ -12,6 +12,16 @@ const movedRedirects = Object.fromEntries(
   ),
 );
 
+const sidebarGroup = ({ label, translations, items }, collapsed = true) => ({
+  label,
+  translations,
+  collapsed,
+  items: items.map((item) => {
+    if (typeof item === 'string') return item;
+    return item.dir ? { autogenerate: { directory: item.dir } } : sidebarGroup(item);
+  }),
+});
+
 export default defineConfig({
   site: 'https://docs.openstep.academy',
   redirects: {
@@ -22,19 +32,15 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'OpenStep',
+      // `text` blocks hold messages to copy: long sentences wrap instead of running off the page.
+      expressiveCode: { defaultProps: { overridesByLang: { text: { wrap: true } } } },
       plugins: [
         starlightThemeBlack({
-          navLinks: sections.map(({ label, translations, navLabel, navTranslations, entrySlug }) => {
-            const tr = navTranslations ?? translations;
-            return {
-              slug: entrySlug,
-              translations: {
-                en: navLabel ?? label,
-                ...tr,
-                ...(tr['zh-TW'] ? { 'zh-tw': tr['zh-TW'] } : {}),
-              },
-            };
-          }),
+          sidebar: { useDropdowns: true },
+          navLinks: sections.map(({ label, translations, entrySlug }) => ({
+            slug: entrySlug,
+            translations: { en: label, ...translations, 'zh-tw': translations['zh-TW'] },
+          })),
         }),
       ],
       customCss: ['./src/styles/brand.css'],
@@ -62,11 +68,8 @@ export default defineConfig({
         ko: { label: '한국어', lang: 'ko' },
         fr: { label: 'Français', lang: 'fr' },
       },
-      sidebar: [...sections, legalSection].map(({ label, translations, dirs }) => ({
-        label,
-        translations,
-        items: dirs.map((directory) => ({ autogenerate: { directory } })),
-      })),
+      // The parts stand open and their groups are folded: every group can be seen, and the list stays short.
+      sidebar: [...sections.map((section) => sidebarGroup(section, false)), sidebarGroup(legalSection)],
     }),
   ],
 });

@@ -5,7 +5,22 @@ sidebar:
   order: 5
 ---
 
-你在 **New agent** 建立 Agent：選擇它以什麼為基礎、告訴它你的想法，然後開始。Agent 建立後，它的工作頁會開啟，而你的訊息已經送出。
+你說出要什麼，OpenStep 就替它建立一個 Agent。在 Desktop 或瀏覽器裡都可以建立，兩邊是同一個 Agent。
+
+## 在 Desktop
+
+1. 點 **My agents** 旁邊的 **＋**。
+2. 選 Agent 要以什麼為基礎。**Website or app** 照你的描述做出網站或 App。其他是現成的，例如 **Health & fitness**。你可以搜尋，也可以按分類找。
+3. 在輸入框打出你要什麼。現成的 Agent 不寫也可以，建好後它會問你。
+4. 點 **Create**。
+
+**你會看到：** **My agents** 底下多了這個 Agent。大約半分鐘後，你的 AI 開始工作。
+
+一個網站從第一句話到有自己的網址，整個過程見 [做一個網站](/zh-tw/examples/website/)。
+
+## 在瀏覽器
+
+在 **New agent** 選好它的基礎，說出你的想法，然後開始。工作頁會打開，你的訊息已經送出。
 
 1. 開啟 **New agent**。有三種進入方式，最後都會到同一個輸入框：
    - 點選左側欄的 **+ New agent**。

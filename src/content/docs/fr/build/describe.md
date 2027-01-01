@@ -22,6 +22,10 @@ Demandez un changement à la fois et regardez Preview après chacun. *Make the b
 
 Cliquez sur **+** (**Attach file**) en bas à gauche de la zone de chat, déposez des fichiers sur la zone, ou collez une capture d'écran. Vous pouvez joindre des images JPEG, PNG et WebP et des fichiers PDF, jusqu'à 5 par message. Chacun apparaît sous forme de puce avec son nom et sa taille, et un bouton pour le retirer. Si un envoi échoue, la puce propose **Retry**. Une capture d'écran collée seule est un message complet : vous pouvez donc montrer quelque chose à l'IA et l'envoyer sans ajouter de texte.
 
+## Utiliser les fichiers de votre ordinateur
+
+Dans Desktop, vous ne joignez pas de fichiers. Nommez le fichier, et l'IA le lit sur votre ordinateur, tableurs et vidéos compris : *Mettez les prix du fichier « Tarifs.xlsx » qui est sur mon Bureau dans la liste des prix.* La première fois, elle demande si elle peut lire vos dossiers. Voir [Utiliser votre ordinateur](/fr/desktop/your-computer/).
+
 ## Pointer quelque chose sur la page
 
 Quand Preview le permet, un crayon apparaît dans la barre d'outils de Preview. Cliquez dessus pour activer **Edit mode**, puis cliquez sur n'importe quel élément de la page pour le sélectionner. Il apparaît comme une puce au-dessus de votre message, ce qui vous permet de dire *make this heading smaller* sans expliquer où il se trouve. Dans **Edit mode**, vous pouvez aussi modifier du texte ou un style directement sur la page. Un bouton **Apply**, qui indique le nombre de modifications faites, les conserve, et **Discard** les abandonne.

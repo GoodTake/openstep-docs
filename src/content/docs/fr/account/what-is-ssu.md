@@ -16,7 +16,7 @@ Si votre app publiée encaisse des paiements de ses propres visiteurs, le paieme
 
 ## Le SSU d'une formule et le SSU que vous avez acheté
 
-Une formule mensuelle fournit du SSU chaque mois. Il sert uniquement à l'usage : il ne peut pas payer une formule, et ce qui reste expire à la fin du mois que vous avez payé. Il est dépensé avant le SSU que vous avez acheté. Le SSU que vous avez acheté n'expire pas. Voir [Vos deux soldes](/fr/desktop/manage-plan/#vos-deux-soldes).
+Une formule mensuelle fournit du SSU chaque mois. Il sert uniquement à l'usage : il ne peut pas payer une formule, et ce qui reste expire à la fin du mois que vous avez payé. Il est dépensé avant le SSU que vous avez acheté. Le SSU que vous avez acheté n'expire pas. Voir [Vos deux soldes](/fr/account/manage-plan/#vos-deux-soldes).
 
 ## Où voir votre SSU
 

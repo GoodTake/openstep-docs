@@ -15,6 +15,10 @@ sidebar:
 
 ![The Cozy Coffee Table 的 Book a table 頁面在 Preview 中，顯示訂位表單與營業時間。](/images/build/preview-1.webp)
 
+## 從 Desktop 看預覽
+
+點 Desktop 右上角的 **See result**。瀏覽器會打開這個頁面，剛才的修改已經在裡面。
+
 ## 注意事項
 
 - Preview 顯示的是你的草稿，不是線上網站。你分享網站的對象只會看到你已經發布的內容。要給他們一個網址，請[讓網站上線](/zh-tw/build/go-live/)。
@@ -23,4 +27,4 @@ sidebar:
 - 如果 Preview 無法啟動，它會顯示 **Preview failed to start.** 或 **Preview timed out. It is taking longer than usual to start.** 請點選 **Retry**。
 - 要指向頁面的某個部分，請使用會開啟 **Edit mode** 的鉛筆。見 [描述你想要的東西](/zh-tw/build/describe/)。
 
-下一步：[瀏覽程式碼](/zh-tw/build/code/)。
+下一步：[使用你的電腦](/zh-tw/desktop/your-computer/)，或 [發布](/zh-tw/agent/publish-and-share/)。

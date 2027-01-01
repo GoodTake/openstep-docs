@@ -1,14 +1,61 @@
 ---
 title: OpenStep とは
-description: OpenStep は会話を、プレビューして公開できる動くアプリに変えます。
+description: やりたいことを伝えると AI が作ります。OpenStep Desktop を使ってあなたのコンピューターで、またはブラウザーで。
 sidebar:
   order: 1
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 import ArchDiagram from '../../../../components/ArchDiagram.astro';
+import Fact from '../../../../components/Fact.astro';
+import PlanTable from '../../../../components/PlanTable.astro';
 
-OpenStep は会話を動くアプリに変えます。agent を作成して必要なものを伝えると、agent が 1 つ以上の App を構築します。できあがった App はプレビューして公開できます。これらはすべて、ブラウザーで使う **OpenStep Studio**（[builder.openstep.academy](https://builder.openstep.academy)）で行います。
+OpenStep は会話を、実際に動くものに変えます。ウェブサイト、アプリ、仕上がったファイルです。やりたいことを伝えると、AI が作ります。
+
+これは、あなた自身のコンピューターで動くアプリ **OpenStep Desktop** で行います。AI は、そこにあるものを使えます。ファイル、プログラム、ブラウザー、そしてマシンの性能です。AI はあなた専用のクラウドコンピューターで作業するので、あなたのコンピューターがスリープしていても作業は続きます。
+
+![OpenStep Desktop：後ろに会話、手前にそこで作られたサイト。](/images/desktop/desktop-hero.webp)
+
+## Desktop でできること
+
+- ほかの人が開ける**ウェブサイトやアプリを作る**。それぞれが **Agent** です。作ったものと、その会話がひとまとまりになっています。[サイトを作る](/ja/examples/website/) を参照してください。
+- **自分のファイルで作業する**。表計算ファイル、文書、フォルダー全体、コードです。[コンピューターを使う](/ja/desktop/your-computer/) を参照してください。
+- **自分のプログラムを使わせる**。たとえば、自分のグラフィックスチップで 3D 映像をレンダリングできます。[3D アニメーションを作る](/ja/examples/3d-animation/) を参照してください。
+- **自分の AI を使う**。手持ちのアカウントで Codex、Claude Code、Antigravity、Grok Build を使えます。[自分の AI ツールを使う](/ja/desktop/own-tools/) を参照してください。
+- まだできないことは、プラグインや MCP サーバーで**追加する**。[ツールを追加する](/ja/desktop/add-tools/) を参照してください。
+
+## 同じ Agent をブラウザーでも
+
+Agent として作ったものは、すべてブラウザー（[builder.openstep.academy](https://builder.openstep.academy)）でも使えます。同じ Agent、同じ会話、1 つのアカウントと 1 つの SSU 残高です。結果を見たり、Desktop がないコンピューターから続きを進めたりできます。ブラウザーでは OpenStep の AI が作業し、料金は SSU の残高から支払います。
+
+| | Desktop | ブラウザー |
+| --- | --- | --- |
+| あなたのファイル | AI は、あなたが許可したフォルダーを読みます | 画像や PDF をメッセージに添付します |
+| あなたのプログラム | アプリや Web ページを開き、Blender などのプログラムを実行します | |
+| 性能 | 専用のクラウドコンピューターと、あなたのコンピューターのグラフィックスチップ | グラフィックスカードのない小さなコンピューター |
+| AI | 自分の AI。料金はその提供元に支払います | OpenStep の AI。SSU の残高から支払います |
+| 必要なもの | 有料プランと、Desktop が動くコンピューター。現在は <Fact name="systems" /> | どんなブラウザーでも |
+
+[ブラウザーでも Desktop でも、1 つの Agent](/ja/desktop/agents/) を参照してください。
+
+## プランに含まれるもの
+
+<PlanTable />
+
+いま販売しているものは [Billing ページ](https://builder.openstep.academy/plan) で確認でき、そこで購入できます。手順は [プランを選んで接続する](/ja/desktop/connect/) にあります。
+
+表の SSU はプランに付いてくるものです。支払い済みの月が終わるまでに、AI など使った分だけ支払うものに使ってください。残った分はそのときに失効します。プランの料金の支払いには使えません。購入した SSU に期限はありません。[2 つの残高](/ja/account/manage-plan/#2-つの残高) を参照してください。
+
+## どこから始めるか
+
+<div class="ways">
+  <CardGrid>
+    <LinkCard title="クイックスタート" description="OpenStep Desktop をコンピューターに入れて、最初のページを作ります。" href="/ja/desktop/start/" />
+    <LinkCard title="サイトを作る" description="最初の一文から、ほかの人が開けるアドレスができるまで。" href="/ja/examples/website/" />
+    <LinkCard title="用意された agent を使う" description="Marketplace で Health & fitness などを選び、agent の質問に答えます。" href="/ja/agent/pick-agent/" />
+    <LinkCard title="ローカルで開発する" description="OpenStep CLI で agent をチェックアウトし、自分のエディターで作業します。" href="/ja/cli/what-it-does/" />
+  </CardGrid>
+</div>
 
 ## しくみ
 
@@ -23,16 +70,6 @@ OpenStep は会話を動くアプリに変えます。agent を作成して必�
 agent は会話と構築の結果を 1 か所にまとめて保持し、複数のアプリを構築できます。**Publish** は、そのすべてをまとめて公開します。
 
 各部分の説明と 3 つのガイド付きストーリーは[システム概要](/ja/how-it-works/system-overview/)を、Agent が何でできているかは [Agent の中身](/ja/how-it-works/inside-an-agent/)をご覧ください。
-
-## OpenStep の使い方は 3 通り
-
-<div class="ways">
-  <CardGrid>
-    <LinkCard title="用意された agent を使う" description="Marketplace で Health & fitness などを選び、agent の質問に答えます。" href="/ja/agent/pick-agent/" />
-    <LinkCard title="ウェブサイトを作る" description="Web app から始めて、欲しいサイトを説明します。" href="/ja/build/start-website/" />
-    <LinkCard title="ローカルで開発する" description="OpenStep CLI で agent をチェックアウトし、自分のエディターで作業します。" href="/ja/cli/what-it-does/" />
-  </CardGrid>
-</div>
 
 ## agent が動いている様子
 
@@ -63,4 +100,4 @@ agent は会話と構築の結果を 1 か所にまとめて保持し、複数�
 
 これは **Brainstorm** の流れです。**Build** モードでは、質問も承認する計画もありません。agent がすぐに App の変更を始めます。
 
-次へ：[サインイン](/ja/start/sign-in/)。
+次へ：[クイックスタート](/ja/desktop/start/)。

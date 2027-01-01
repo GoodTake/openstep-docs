@@ -1,14 +1,61 @@
 ---
 title: What is OpenStep
-description: OpenStep turns a conversation into a working app that you can preview and publish.
+description: Say what you want, and the AI makes it, on your own computer with OpenStep Desktop or in the browser.
 sidebar:
   order: 1
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 import ArchDiagram from '../../../components/ArchDiagram.astro';
+import Fact from '../../../components/Fact.astro';
+import PlanTable from '../../../components/PlanTable.astro';
 
-OpenStep turns a conversation into a working app. You start an agent, tell it what you need, and it builds one or more apps that you can preview and publish. You do this in your browser, in **OpenStep Studio**, at [builder.openstep.academy](https://builder.openstep.academy).
+OpenStep turns a conversation into something that works: a website, an app, a finished file. You say what you want, and the AI makes it.
+
+You do this in **OpenStep Desktop**, an app on your own computer. The AI can use what is there: your files, your programs, your browser and the power of your machine. It works on a cloud computer of your own, so it goes on when yours is asleep.
+
+![OpenStep Desktop: the conversation behind, and the website it made in front.](/images/desktop/desktop-hero.webp)
+
+## What you can do with Desktop
+
+- **Make websites and apps** that other people can open. Each one is an **Agent**: the thing you made, together with its conversation. See [Make a website](/examples/website/).
+- **Work with your own files**: spreadsheets, documents, whole folders, and code. See [Use your computer](/desktop/your-computer/).
+- **Let it use your programs**, for example to render a 3D film with your own graphics chip. See [Make a 3D animation](/examples/3d-animation/).
+- **Use your own AI**: Codex, Claude Code, Antigravity or Grok Build, with the account you have. See [Use your own AI tools](/desktop/own-tools/).
+- **Add what it cannot do yet** with plugins and MCP servers. See [Add tools](/desktop/add-tools/).
+
+## The same Agents in your browser
+
+Everything you make as an Agent is also in your browser, at [builder.openstep.academy](https://builder.openstep.academy): the same Agent, the same conversation, one account and one SSU balance. Use it to look at the result, or to go on from a computer without Desktop. There, OpenStep's own AI does the work, paid from your SSU balance.
+
+| | Desktop | In the browser |
+| --- | --- | --- |
+| Your files | The AI reads the folders you allow | You attach pictures and PDFs to a message |
+| Your programs | It opens your apps and web pages, and runs programs such as Blender | |
+| Power | Your own cloud computer, and your computer's graphics chip | A small computer without a graphics card |
+| The AI | Your own, paid to its maker | OpenStep's, paid from your SSU balance |
+| What you need | A paid plan, and a computer that runs Desktop: for now, <Fact name="systems" /> | Any browser |
+
+See [One Agent, in the browser and in Desktop](/desktop/agents/).
+
+## What each plan includes
+
+<PlanTable />
+
+You can see what is for sale now, and buy it, on the [Billing page](https://builder.openstep.academy/plan). The steps are in [Choose a plan and connect](/desktop/connect/).
+
+The SSU in the table comes with the plan. Use it for AI and everything else you pay for by usage, before your paid month ends. What is left then ends too, and it cannot pay for a plan. The SSU you buy does not expire. See [Your two balances](/account/manage-plan/#your-two-balances).
+
+## Where to start
+
+<div class="ways">
+  <CardGrid>
+    <LinkCard title="Quick start" description="Get OpenStep Desktop on your computer, and make your first page." href="/desktop/start/" />
+    <LinkCard title="Make a website" description="From the first sentence to an address other people can open." href="/examples/website/" />
+    <LinkCard title="Use a ready-made agent" description="Pick one in the Marketplace, such as Health & fitness, and answer its questions." href="/agent/pick-agent/" />
+    <LinkCard title="Develop locally" description="Check out an agent with the OpenStep CLI and work in your own editor." href="/cli/what-it-does/" />
+  </CardGrid>
+</div>
 
 ## How it works
 
@@ -23,16 +70,6 @@ OpenStep turns a conversation into a working app. You start an agent, tell it wh
 An agent keeps your conversation and its builds in one place, and can build several apps for you. **Publish** puts all of them live together.
 
 For each part and three guided stories, see [System overview](/how-it-works/system-overview/). [Inside an Agent](/how-it-works/inside-an-agent/) shows what an Agent is made of.
-
-## Three ways to use OpenStep
-
-<div class="ways">
-  <CardGrid>
-    <LinkCard title="Use a ready-made agent" description="Pick one in the Marketplace, such as Health & fitness, and answer its questions." href="/agent/pick-agent/" />
-    <LinkCard title="Build a website" description="Start from Web app and describe the site you want." href="/build/start-website/" />
-    <LinkCard title="Develop locally" description="Check out an agent with the OpenStep CLI and work in your own editor." href="/cli/what-it-does/" />
-  </CardGrid>
-</div>
 
 ## An agent at work
 
@@ -63,4 +100,4 @@ This is a Health & fitness agent: the conversation and its plan are on the left,
 
 This is the **Brainstorm** path. In **Build** mode there are no questions and no plan to approve: the agent starts changing your apps right away.
 
-Next: [Sign in](/start/sign-in/).
+Next: [Quick start](/desktop/start/).

@@ -15,6 +15,10 @@ sidebar:
 
 ![Preview に表示された The Cozy Coffee Table の Book a table ページ。予約フォームと営業時間がある。](/images/build/preview-1.webp)
 
+## Desktop からプレビューする
+
+Desktop の右上の **See result** をクリックします。ブラウザーでこのページが開き、いま行った変更が反映されています。
+
 ## 知っておくこと
 
 - Preview に表示されるのは下書きで、公開中のサイトではありません。サイトを共有した相手に見えるのは、公開した内容だけです。アドレスを渡すには [公開](/ja/build/go-live/) します。
@@ -23,4 +27,4 @@ sidebar:
 - Preview を起動できないときは、**Preview failed to start.** または **Preview timed out. It is taking longer than usual to start.** と表示されます。**Retry** をクリックしてください。
 - ページの一部を指すには、**Edit mode** をオンにする鉛筆を使います。[欲しいものを伝える](/ja/build/describe/) を参照してください。
 
-次へ：[コードを見る](/ja/build/code/)。
+次へ：[コンピューターを使う](/ja/desktop/your-computer/)、または [公開する](/ja/agent/publish-and-share/)。

@@ -15,6 +15,10 @@ sidebar:
 
 ![La page Book a table de The Cozy Coffee Table dans Preview, avec le formulaire de réservation et les horaires d'ouverture.](/images/build/preview-1.webp)
 
+## Prévisualiser depuis Desktop
+
+Cliquez sur **See result** en haut à droite de Desktop. Cette page s'ouvre dans votre navigateur, avec le changement que vous venez de faire.
+
 ## À savoir
 
 - Preview montre votre brouillon, pas le site en ligne. Les personnes avec qui vous partagez le site ne voient que ce que vous avez publié. Pour leur donner une adresse, [mettez-le en ligne](/fr/build/go-live/).
@@ -23,4 +27,4 @@ sidebar:
 - Si Preview ne peut pas démarrer, il affiche **Preview failed to start.** ou **Preview timed out. It is taking longer than usual to start.** Cliquez sur **Retry**.
 - Pour pointer une partie de la page, utilisez le crayon qui active **Edit mode**. Voir [Décrire ce que vous voulez](/fr/build/describe/).
 
-Suite : [Parcourir le code](/fr/build/code/).
+Suite : [Utiliser votre ordinateur](/fr/desktop/your-computer/), ou [publier](/fr/agent/publish-and-share/).

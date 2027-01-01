@@ -1,14 +1,61 @@
 ---
 title: Qu'est-ce qu'OpenStep
-description: OpenStep transforme une conversation en une app fonctionnelle que vous pouvez prévisualiser et publier.
+description: Dites ce que vous voulez, et l'IA le fait, sur votre ordinateur avec OpenStep Desktop ou dans le navigateur.
 sidebar:
   order: 1
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 import ArchDiagram from '../../../../components/ArchDiagram.astro';
+import Fact from '../../../../components/Fact.astro';
+import PlanTable from '../../../../components/PlanTable.astro';
 
-OpenStep transforme une conversation en une app fonctionnelle. Vous démarrez un agent, vous lui dites ce dont vous avez besoin, et il construit une ou plusieurs apps que vous pouvez prévisualiser et publier. Tout se passe dans votre navigateur, dans **OpenStep Studio**, à l'adresse [builder.openstep.academy](https://builder.openstep.academy).
+OpenStep transforme une conversation en quelque chose qui fonctionne : un site web, une app, un fichier terminé. Vous dites ce que vous voulez, et l'IA le fait.
+
+Vous le faites dans **OpenStep Desktop**, une app sur votre ordinateur. L'IA peut utiliser ce qui s'y trouve : vos fichiers, vos logiciels, votre navigateur et la puissance de votre machine. Elle travaille sur un ordinateur cloud à vous, et continue donc quand le vôtre est en veille.
+
+![OpenStep Desktop : la conversation derrière, et le site web qu'elle a créé devant.](/images/desktop/desktop-hero.webp)
+
+## Ce que vous pouvez faire avec Desktop
+
+- **Créer des sites web et des apps** que d'autres personnes peuvent ouvrir. Chacun est un **Agent** : la chose que vous avez créée, avec sa conversation. Voir [Créer un site web](/fr/examples/website/).
+- **Travailler avec vos propres fichiers** : tableurs, documents, dossiers entiers et code. Voir [Utiliser votre ordinateur](/fr/desktop/your-computer/).
+- **La laisser utiliser vos logiciels**, par exemple pour rendre un film 3D avec votre propre puce graphique. Voir [Créer une animation 3D](/fr/examples/3d-animation/).
+- **Utiliser votre propre IA** : Codex, Claude Code, Antigravity ou Grok Build, avec le compte que vous avez. Voir [Utiliser vos propres outils IA](/fr/desktop/own-tools/).
+- **Ajouter ce qu'elle ne sait pas encore faire** avec des plugins et des serveurs MCP. Voir [Ajouter des outils](/fr/desktop/add-tools/).
+
+## Les mêmes Agents dans votre navigateur
+
+Tout ce que vous créez comme Agent est aussi dans votre navigateur, à l'adresse [builder.openstep.academy](https://builder.openstep.academy) : le même Agent, la même conversation, un seul compte et un seul solde de SSU. Servez-vous-en pour regarder le résultat, ou pour continuer depuis un ordinateur sans Desktop. Là, c'est l'IA d'OpenStep qui fait le travail, payée avec votre solde de SSU.
+
+| | Desktop | Dans le navigateur |
+| --- | --- | --- |
+| Vos fichiers | L'IA lit les dossiers que vous autorisez | Vous joignez des images et des PDF à un message |
+| Vos logiciels | Elle ouvre vos apps et des pages web, et lance des logiciels comme Blender | |
+| Puissance | Votre propre ordinateur cloud, et la puce graphique de votre ordinateur | Un petit ordinateur sans carte graphique |
+| L'IA | La vôtre, payée à son éditeur | Celle d'OpenStep, payée avec votre solde de SSU |
+| Ce qu'il faut | Une formule payante, et un ordinateur qui fait tourner Desktop : pour le moment, <Fact name="systems" /> | N'importe quel navigateur |
+
+Voir [Un seul Agent, dans le navigateur et dans Desktop](/fr/desktop/agents/).
+
+## Ce que comprend chaque formule
+
+<PlanTable />
+
+Vous pouvez voir ce qui est en vente en ce moment, et l'acheter, sur la [page Billing](https://builder.openstep.academy/plan). Les étapes sont dans [Choisir une formule et se connecter](/fr/desktop/connect/).
+
+Le SSU du tableau est fourni avec la formule. Utilisez-le pour l'IA et tout ce que vous payez à l'usage, avant la fin du mois que vous avez payé. Ce qui reste expire alors, et ce SSU ne peut pas payer une formule. Le SSU que vous achetez n'expire pas. Voir [Vos deux soldes](/fr/account/manage-plan/#vos-deux-soldes).
+
+## Par où commencer
+
+<div class="ways">
+  <CardGrid>
+    <LinkCard title="Démarrage rapide" description="Installez OpenStep Desktop sur votre ordinateur et créez votre première page." href="/fr/desktop/start/" />
+    <LinkCard title="Créer un site web" description="De la première phrase à une adresse que d'autres personnes peuvent ouvrir." href="/fr/examples/website/" />
+    <LinkCard title="Utiliser un agent prêt à l'emploi" description="Choisissez-en un dans le Marketplace, comme Health & fitness, et répondez à ses questions." href="/fr/agent/pick-agent/" />
+    <LinkCard title="Développer en local" description="Récupérez un agent avec la CLI OpenStep et travaillez dans votre propre éditeur." href="/fr/cli/what-it-does/" />
+  </CardGrid>
+</div>
 
 ## Fonctionnement
 
@@ -23,16 +70,6 @@ OpenStep transforme une conversation en une app fonctionnelle. Vous démarrez un
 Un agent garde votre conversation et ses constructions au même endroit, et peut construire plusieurs apps pour vous. **Publish** les met toutes en ligne en même temps.
 
 Le détail de chaque élément et trois parcours guidés sont dans [Vue d'ensemble du système](/fr/how-it-works/system-overview/). [À l'intérieur d'un Agent](/fr/how-it-works/inside-an-agent/) montre de quoi un Agent est fait.
-
-## Trois façons d'utiliser OpenStep
-
-<div class="ways">
-  <CardGrid>
-    <LinkCard title="Utiliser un agent prêt à l'emploi" description="Choisissez-en un dans le Marketplace, comme Health & fitness, et répondez à ses questions." href="/fr/agent/pick-agent/" />
-    <LinkCard title="Créer un site web" description="Partez de Web app et décrivez le site que vous voulez." href="/fr/build/start-website/" />
-    <LinkCard title="Développer en local" description="Récupérez un agent avec la CLI OpenStep et travaillez dans votre propre éditeur." href="/fr/cli/what-it-does/" />
-  </CardGrid>
-</div>
 
 ## Un agent à l'œuvre
 
@@ -63,4 +100,4 @@ Voici un agent Health & fitness : la conversation et son plan sont à gauche, et
 
 C'est le parcours **Brainstorm**. En mode **Build**, il n'y a ni questions ni plan à approuver : l'agent commence tout de suite à modifier vos apps.
 
-Suite : [Se connecter](/fr/start/sign-in/).
+Suite : [Démarrage rapide](/fr/desktop/start/).

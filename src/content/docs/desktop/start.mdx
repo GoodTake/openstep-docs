@@ -1,0 +1,145 @@
+---
+title: Quick start
+description: Get OpenStep Desktop on your computer, sign in, and have the AI make your first page.
+sidebar:
+  order: 1
+---
+
+import Fact from '../../../components/Fact.astro';
+
+At the end you have a one-page website about you, made by the AI and open on your computer.
+
+![A finished one-page website that introduces a baker, open in a browser.](/images/desktop/start-result.webp)
+
+## What you need
+
+- A computer that runs OpenStep Desktop. For now, that is <Fact name="systems" />. See [Install OpenStep Desktop](/desktop/install/).
+- A ChatGPT account or a Claude account, with a paid plan such as ChatGPT Plus or Claude Pro. You pay that to its maker, not to OpenStep.
+- A card, or SSU, to pay for a plan. SSU is the credit of OpenStep, which you buy in advance.
+
+## 1. Get a plan
+
+1. In your browser, open the [Billing page](https://builder.openstep.academy/plan). [Sign in](/start/sign-in/) to OpenStep if it asks.
+2. Click **Get Starter**.
+3. Pay by card, or from the SSU you bought.
+4. Wait a few minutes.
+
+**You will see:** **Running** next to the title of the Billing page.
+
+The plan is paid every month until you cancel. See [Choose a plan and connect](/desktop/connect/) for the ways to pay, and [Change or cancel your plan](/account/manage-plan/).
+
+## 2. Install the app
+
+1. On the Billing page, click **Download Desktop**.
+2. Open the `.dmg` file.
+3. Drag **OpenStep Desktop** onto **Applications**.
+4. Open **Applications** and double-click **OpenStep Desktop**.
+5. macOS asks once if you want to open it. Click **Open**.
+
+**You will see:** a page with one button, **Sign in with OpenStep**. The app keeps itself up to date. See [Install OpenStep Desktop](/desktop/install/#updates).
+
+## 3. Sign in
+
+1. Click **Sign in with OpenStep**. Your browser opens.
+2. Check that **Requesting device** is your computer.
+3. Click **Approve**.
+4. Go back to OpenStep Desktop.
+
+![The first page of OpenStep Desktop, with one button: Sign in with OpenStep.](/images/desktop/sign-in.webp)
+
+**You will see:** **Signed in. You can return to OpenStep Desktop.** in the browser, then **Connecting…** in the app for a few seconds.
+
+## 4. Sign in to your AI
+
+The app asks which account you have. One is enough. You do this once.
+
+**With a ChatGPT account**
+
+1. Next to **ChatGPT**, click **Open Codex**. A window with only text opens. You use it with the keyboard.
+2. Press Enter until a link appears.
+3. Click the link and sign in in your browser.
+4. Go back to OpenStep Desktop.
+
+![The window with only text, in which Codex says: Press enter to continue.](/images/desktop/ai-sign-in.webp)
+
+**With a Claude account**
+
+1. Next to **Claude**, click **Open Claude Code**. A window with only text opens. You use it with the keyboard.
+2. Press Enter until a link appears.
+3. Click the link and sign in in your browser.
+4. If the web page gives you a code, copy it, paste it into that window with ⌘V, and press Enter.
+5. Go back to OpenStep Desktop.
+
+You can also use Antigravity (a Google account) or Grok Build (a Grok account), which work in a terminal window inside the app. The steps for all four are in [Use your own AI tools](/desktop/own-tools/).
+
+**You will see:** your workspace opens by itself, with your AI selected.
+
+## 5. Make a Project
+
+1. Click **＋** beside **Projects**.
+2. Choose **Start from scratch**.
+3. Type a name under **Project name**.
+4. Click **Create**.
+
+**You will see:** **What should we build in** and your Project's name. Your computer now has a folder with that name in **Documents**, then **OpenStep**.
+
+## 6. Send your first message
+
+Copy this into the message box. Put your own name in place of Mia, and what you do in place of "I bake bread". Then send it.
+
+```text
+Make a one-page website in this project's folder. It introduces me: my name is Mia and I bake bread. Do not publish it anywhere. When it is done, open it on my Mac.
+```
+
+The AI may ask **Allow AI to browse the web on this Mac?** with **localhost** under it. It wants to look at its own page before it shows it to you. Click **Always allow**.
+
+The card looks like this one. This picture asks about folders; yours asks about the web.
+
+![A blue card above the message box, with the buttons Deny, Always allow and Allow in this thread.](/images/desktop/ask-folders.webp)
+
+**You will see:** after about 3 minutes with Codex, your page opens in your browser. Its address starts with `http://localhost`, and it works only on your computer. The page is not published. The files are in your Project's folder.
+
+## Say what to change
+
+Tell the AI in your own words, in the same conversation. These are examples:
+
+```text
+Add my opening hours: Tuesday to Saturday, 8 to 2. Then open the page again.
+```
+
+```text
+Make the colors warmer. Keep the words as they are, and open it again.
+```
+
+## Start another thread
+
+A thread is one conversation. Stay in the same thread to change what the AI just made. For a new task in the same Project, start another one:
+
+1. Point at the Project's name in the sidebar.
+2. Click the pencil that appears beside it.
+
+**You will see:** **What should we build in** and your Project's name again, with an empty conversation. The files in the folder are still there.
+
+## If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| **Top up** where you expected **Pay** | You do not have enough SSU. Click **Top up**, buy SSU, click **Back to Billing**, then **Pay**. |
+| **Waiting for a machine, opens by itself** | Wait. Your cloud computer opens as soon as there is room. |
+| macOS says it cannot check the app, or that it is damaged | Delete the file and download it again. |
+| The browser does not open when you sign in | Click **Open the page again**, or **Copy link** and open it in your browser. |
+| **Requesting device** is not your computer | Close the page without approving. |
+| **Choose a plan** in the app after you paid | Wait until the Billing page says **Running**. Then click **Check again**. |
+| You signed in to Codex, but the web page does not open | Click **Signed in, but the page won't open?**. Copy the whole address of that page, paste it there and click **Send**. |
+| **One step left** | Click **Continue setup** and sign in to your AI. |
+| **Not signed in** beside your AI in the model menu | Click the button that opens it, and sign in as in step 4. |
+| macOS asks if OpenStep Desktop may use a folder | Click **Allow**. |
+| You clicked **Deny**, and the AI stopped | Open **Settings**, then **This Mac · Advanced**, and check what the AI may use. Send your message again. |
+| The AI made a website online, not a page on your computer | Send the sentence in step 6 as it is written. Keep "Do not publish it anywhere." |
+
+## Next
+
+- [Make a website](/examples/website/) that other people can open
+- [One Agent, in the browser and in Desktop](/desktop/agents/)
+- [Use your computer](/desktop/your-computer/)
+- [Examples](/examples/overview/)

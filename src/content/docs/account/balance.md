@@ -16,7 +16,7 @@ With a plan, you see the day and the amount of your next payment. The amount is 
 - By card: **Card and invoices** opens a page of the payment company, where you change your card and find your invoices.
 - From the SSU you bought: the page shows if you have enough for the next payment, and how much to top up if you do not.
 
-If there is something to do, such as a payment that failed, it stands here first. See [Change or cancel your plan](/desktop/manage-plan/).
+If there is something to do, such as a payment that failed, it stands here first. See [Change or cancel your plan](/account/manage-plan/).
 
 Without a plan it says **Pay as you go**: $0 a month, and AI use is paid from your SSU.
 

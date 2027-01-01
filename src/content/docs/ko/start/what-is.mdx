@@ -1,14 +1,61 @@
 ---
 title: OpenStep이란
-description: OpenStep은 대화를 미리 보고 게시할 수 있는 동작하는 앱으로 바꿔 줍니다.
+description: 원하는 것을 말하면 AI가 만듭니다. OpenStep Desktop으로 내 컴퓨터에서, 또는 브라우저에서 할 수 있습니다.
 sidebar:
   order: 1
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 import ArchDiagram from '../../../../components/ArchDiagram.astro';
+import Fact from '../../../../components/Fact.astro';
+import PlanTable from '../../../../components/PlanTable.astro';
 
-OpenStep은 대화를 동작하는 앱으로 바꿔 줍니다. Agent를 시작하고 필요한 것을 말하면, Agent가 하나 이상의 앱을 만들고, 이를 미리 보고 게시할 수 있습니다. 이 모든 작업은 브라우저에서 쓰는 **OpenStep Studio**([builder.openstep.academy](https://builder.openstep.academy))에서 합니다.
+OpenStep은 대화를 웹사이트, 앱, 완성된 파일처럼 실제로 쓸 수 있는 결과물로 바꿔 줍니다. 원하는 것을 말하면 AI가 만듭니다.
+
+이 작업은 내 컴퓨터의 앱인 **OpenStep Desktop**에서 합니다. AI는 컴퓨터에 있는 것, 즉 파일, 프로그램, 브라우저, 컴퓨터의 성능을 활용할 수 있습니다. AI는 나만의 클라우드 컴퓨터에서 작업하므로, 내 컴퓨터가 잠자는 동안에도 작업이 계속됩니다.
+
+![OpenStep Desktop: 뒤에는 대화, 앞에는 대화로 만든 웹사이트.](/images/desktop/desktop-hero.webp)
+
+## Desktop으로 할 수 있는 일
+
+- 다른 사람이 열 수 있는 **웹사이트와 앱을 만듭니다**. 하나하나가 **Agent**이며, 만든 것과 그에 관한 대화를 함께 말합니다. [웹사이트 만들기](/ko/examples/website/)를 참고하세요.
+- **내 파일로 작업합니다**: 스프레드시트, 문서, 폴더 전체, 코드. [내 컴퓨터 활용하기](/ko/desktop/your-computer/)를 참고하세요.
+- **내 프로그램을 쓰게 합니다**. 예를 들어 내 그래픽 칩으로 3D 영상을 렌더링합니다. [3D 애니메이션 만들기](/ko/examples/3d-animation/)를 참고하세요.
+- **내 AI를 씁니다**: 가지고 있는 계정으로 Codex, Claude Code, Antigravity 또는 Grok Build를 사용합니다. [내 AI 도구 사용](/ko/desktop/own-tools/)을 참고하세요.
+- 플러그인과 MCP 서버로 **아직 못 하는 일을 추가합니다**. [도구 추가하기](/ko/desktop/add-tools/)를 참고하세요.
+
+## 브라우저에서도 같은 Agent
+
+Agent로 만든 것은 모두 브라우저의 [builder.openstep.academy](https://builder.openstep.academy)에도 있습니다. 같은 Agent, 같은 대화, 하나의 계정과 하나의 SSU 잔액입니다. 결과를 확인하거나 Desktop이 없는 컴퓨터에서 이어 갈 때 사용하세요. 그곳에서는 OpenStep의 자체 AI가 작업하며, SSU 잔액에서 결제됩니다.
+
+| | Desktop | 브라우저 |
+| --- | --- | --- |
+| 내 파일 | AI가 허용한 폴더를 읽습니다 | 메시지에 사진과 PDF를 첨부합니다 |
+| 내 프로그램 | 앱과 웹페이지를 열고 Blender 같은 프로그램을 실행합니다 | |
+| 성능 | 나만의 클라우드 컴퓨터와 내 컴퓨터의 그래픽 칩 | 그래픽 카드가 없는 작은 컴퓨터 |
+| AI | 내 AI, 비용은 제공업체에 냅니다 | OpenStep의 AI, SSU 잔액에서 결제됩니다 |
+| 필요한 것 | 유료 플랜과 Desktop이 실행되는 컴퓨터: 지금은 <Fact name="systems" /> | 아무 브라우저 |
+
+[브라우저와 Desktop에서 같은 Agent](/ko/desktop/agents/)를 참고하세요.
+
+## 플랜별 포함 항목
+
+<PlanTable />
+
+지금 판매 중인 플랜은 [Billing 페이지](https://builder.openstep.academy/plan)에서 확인하고 구매할 수 있습니다. 단계는 [플랜 선택과 연결](/ko/desktop/connect/)에 있습니다.
+
+표의 SSU는 플랜에 포함된 것입니다. 결제한 달이 끝나기 전에 AI를 비롯해 사용량만큼 결제하는 모든 것에 쓰세요. 남은 SSU는 그때 함께 사라지며, 플랜 요금을 결제할 수는 없습니다. 구매한 SSU는 만료되지 않습니다. [두 가지 잔액](/ko/account/manage-plan/#두-가지-잔액)을 참고하세요.
+
+## 어디서 시작할까요
+
+<div class="ways">
+  <CardGrid>
+    <LinkCard title="빠른 시작" description="컴퓨터에 OpenStep Desktop을 설치하고 첫 페이지를 만듭니다." href="/ko/desktop/start/" />
+    <LinkCard title="웹사이트 만들기" description="첫 문장부터 다른 사람이 열 수 있는 주소까지." href="/ko/examples/website/" />
+    <LinkCard title="준비된 Agent 사용하기" description="Marketplace에서 Health & fitness 같은 Agent를 골라 질문에 답합니다." href="/ko/agent/pick-agent/" />
+    <LinkCard title="로컬에서 개발하기" description="OpenStep CLI로 Agent를 체크아웃해 내 에디터에서 작업합니다." href="/ko/cli/what-it-does/" />
+  </CardGrid>
+</div>
 
 ## 작동 방식
 
@@ -23,16 +70,6 @@ OpenStep은 대화를 동작하는 앱으로 바꿔 줍니다. Agent를 시작�
 Agent는 대화와 빌드를 한곳에 모아 두며, 여러 앱을 만들 수 있습니다. **Publish**는 그 앱을 모두 함께 라이브로 올립니다.
 
 각 부분의 설명과 세 가지 가이드 스토리는 [시스템 개요](/ko/how-it-works/system-overview/)에서, Agent가 무엇으로 이루어져 있는지는 [Agent 내부](/ko/how-it-works/inside-an-agent/)에서 볼 수 있습니다.
-
-## OpenStep을 쓰는 세 가지 방법
-
-<div class="ways">
-  <CardGrid>
-    <LinkCard title="준비된 Agent 사용하기" description="Marketplace에서 Health & fitness 같은 Agent를 골라 질문에 답합니다." href="/ko/agent/pick-agent/" />
-    <LinkCard title="웹사이트 만들기" description="Web app에서 시작해 원하는 사이트를 설명합니다." href="/ko/build/start-website/" />
-    <LinkCard title="로컬에서 개발하기" description="OpenStep CLI로 Agent를 체크아웃해 내 에디터에서 작업합니다." href="/ko/cli/what-it-does/" />
-  </CardGrid>
-</div>
 
 ## 작업 중인 Agent
 
@@ -63,4 +100,4 @@ Health & fitness Agent의 모습입니다. 왼쪽에는 대화와 계획이, 오
 
 이것은 **Brainstorm** 경로입니다. **Build** 모드에서는 질문도 승인할 계획도 없이, Agent가 바로 앱을 바꾸기 시작합니다.
 
-다음: [로그인](/ko/start/sign-in/).
+다음: [빠른 시작](/ko/desktop/start/).

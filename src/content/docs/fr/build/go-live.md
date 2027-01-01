@@ -14,9 +14,9 @@ sidebar:
 
 ![La boîte de dialogue Publish your agent pour The Cozy Coffee Table, avec ses trois étapes et l'App listée comme Not live yet.](/images/build/go-live-2.webp)
 
-Ouvrez ensuite **Console** puis **Production**. Elle affiche **Live since** avec la date, l'adresse de chaque App, **Copy invitation**, qui copie un court message d'invitation avec l'adresse de chaque App (plus le lien d'inscription quand **Access** est sur **Learners only**), et **Versions**, une liste de toutes les versions que vous avez publiées. La version actuelle est marquée **Live**.
+Ouvrez ensuite **Console** puis **Deployments**. Elle affiche **Live since** avec la date, l'adresse de chaque App, **Copy invitation**, qui copie un court message d'invitation avec l'adresse de chaque App (plus le lien d'inscription quand **Access** est sur **Learners only**), et **Versions**, une liste de toutes les versions que vous avez publiées. La version actuelle est marquée **Live**.
 
-![Console → Production après le premier Publish : Live since la date, l'adresse de The Cozy Coffee Table, et une version marquée Live.](/images/build/go-live-1.webp)
+![Console → Deployments après le premier Publish : Live since la date, l'adresse de The Cozy Coffee Table, et une version marquée Live.](/images/build/go-live-1.webp)
 
 ## Ce que Publish fait et ne fait pas
 
@@ -28,7 +28,7 @@ Ouvrez ensuite **Console** puis **Production**. Elle affiche **Live since** avec
 
 ## Revenir à une version antérieure
 
-1. Ouvrez **Console** puis **Production**, et trouvez la version dans **Versions**.
+1. Ouvrez **Console** puis **Deployments**, et trouvez la version dans **Versions**.
 2. Cliquez sur **Roll back** à côté. La boîte de dialogue **Roll back** demande s'il faut revenir à la version publiée à cette date. Les données et la progression des apprenants restent telles quelles.
 3. Cliquez sur **Roll back to this version**. Toutes les Apps basculent ensemble.
 
@@ -36,18 +36,18 @@ Le retour en arrière remet en place le code de la version antérieure. Il n'ann
 
 ## Mettre le site hors ligne
 
-1. Ouvrez **Console** puis **Production**, et cliquez sur **Unpublish** à côté de **Live since**.
+1. Ouvrez **Console** puis **Deployments**, et cliquez sur **Unpublish** à côté de **Live since**.
 2. Dans la boîte de dialogue **Unpublish**, cliquez sur **Take it offline**.
 
 Toutes les Apps cessent de répondre. La dernière version en ligne, ses données, ses domaines et ses réglages sont tous conservés.
 
 ## Remettre en ligne
 
-Tant que le site est hors ligne, **Production** indique **This agent is offline. Its data is kept.** Cliquez sur **Put the last version back**. La plateforme appelle cela Republish. Cela ramène la dernière version en ligne sans la reconstruire. Si vous avez modifié le site depuis, cliquez plutôt sur **Publish** pour mettre la nouvelle version en ligne.
+Tant que le site est hors ligne, **Deployments** indique **This agent is offline. Its data is kept.** Cliquez sur **Put the last version back**. La plateforme appelle cela Republish. Cela ramène la dernière version en ligne sans la reconstruire. Si vous avez modifié le site depuis, cliquez plutôt sur **Publish** pour mettre la nouvelle version en ligne.
 
 ## À savoir
 
-- Seul le propriétaire peut faire **Publish**, **Unpublish** et remettre une version en ligne ; le propriétaire et les éditeurs peuvent faire **Roll back**. Les éditeurs et les lecteurs peuvent voir **Production**.
+- Seul le propriétaire peut faire **Publish**, **Unpublish** et remettre une version en ligne ; le propriétaire et les éditeurs peuvent faire **Roll back**. Les éditeurs et les lecteurs peuvent voir **Deployments**.
 - Pour repartir avec des données vides, utilisez **Start a new session** dans **Console** → **Sessions**. Publish ne le fait jamais. Voir [Publier et partager](/fr/agent/publish-and-share/).
 - Pour donner au site votre propre adresse, voir [Domaines](/fr/build/domains/).
 

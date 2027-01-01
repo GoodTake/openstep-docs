@@ -4,32 +4,31 @@ template: splash
 hero:
   layout: media-left
   image:
-    html: '<img src="/images/builder-editor.webp" alt="OpenStep Studio：左にチャット、右にアプリのリアルタイムの Preview。" width="1456" height="817" />'
+    html: '<img src="/images/desktop/desktop-hero.webp" alt="OpenStep Desktop：後ろに会話、手前にそこで作られたサイト。" width="1440" height="808" />'
   title: 作りたいシステムを伝える。AI が構築する。
-  tagline: builder.openstep.academy の OpenStep Studio の使い方。
+  tagline: OpenStep Desktop は、あなた自身のコンピューターで、あなたのファイル、プログラム、AI を使って作業します。
   actions:
-    - text: はじめる
-      link: /ja/start/what-is/
+    - text: OpenStep Desktop を入手
+      link: /ja/desktop/start/
       icon: right-arrow
       variant: primary
-    - text: Studio を開く
-      link: https://builder.openstep.academy
-      icon: external
+    - text: OpenStep とは
+      link: /ja/start/what-is/
       variant: minimal
 ---
 
 import DocLinks from '../../../components/DocLinks.astro';
 import HomeSections from '../../../components/HomeSections.astro';
 
-## はじめての方へ：3 ステップ
+## はじめての方はここから
 
-<DocLinks numbered slugs={['start/sign-in', 'start/get-ssu', 'start/create-agent']} />
+<DocLinks slugs={['desktop/start', 'examples/website', 'desktop/your-computer']} />
 
 ## ドキュメント一覧
 
 <HomeSections />
 
-<DocLinks compact label="よく読まれるページ：" slugs={['agent/pick-agent', 'build/modes', 'build/go-live', 'cli/install']} />
+<DocLinks compact label="よく読まれるページ：" slugs={['desktop/agents', 'build/describe', 'desktop/your-computer', 'agent/publish-and-share']} />
 
 <div class="home-cta not-content">
   <div>

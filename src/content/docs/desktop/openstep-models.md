@@ -56,4 +56,4 @@ There is more about buying SSU in [Get SSU](/start/get-ssu/).
 - These models work only on a cloud computer, so you need a paid plan to use them in Desktop.
 - Claude Code, Codex, Antigravity and Grok Build with your own account never use your SSU. See [Use your own AI tools](/desktop/own-tools/).
 
-Next: [Change or cancel your plan](/desktop/manage-plan/).
+Next: [Change or cancel your plan](/account/manage-plan/).

@@ -4,32 +4,31 @@ template: splash
 hero:
   layout: media-left
   image:
-    html: '<img src="/images/builder-editor.webp" alt="OpenStep Studio : le chat à gauche, un Preview en direct de votre app à droite." width="1456" height="817" />'
+    html: '<img src="/images/desktop/desktop-hero.webp" alt="OpenStep Desktop : la conversation derrière, et le site web qu''elle a créé devant." width="1440" height="808" />'
   title: Décrivez le système que vous voulez. L'IA le construit.
-  tagline: Comment utiliser OpenStep Studio sur builder.openstep.academy.
+  tagline: OpenStep Desktop travaille sur votre ordinateur, avec vos fichiers, vos logiciels et votre IA.
   actions:
-    - text: Commencer
-      link: /fr/start/what-is/
+    - text: Obtenir OpenStep Desktop
+      link: /fr/desktop/start/
       icon: right-arrow
       variant: primary
-    - text: Ouvrir Studio
-      link: https://builder.openstep.academy
-      icon: external
+    - text: Qu'est-ce qu'OpenStep
+      link: /fr/start/what-is/
       variant: minimal
 ---
 
 import DocLinks from '../../../components/DocLinks.astro';
 import HomeSections from '../../../components/HomeSections.astro';
 
-## Nouveau ici ? Commencez en trois étapes
+## Nouveau ici ? Commencez ici
 
-<DocLinks numbered slugs={['start/sign-in', 'start/get-ssu', 'start/create-agent']} />
+<DocLinks slugs={['desktop/start', 'examples/website', 'desktop/your-computer']} />
 
 ## Parcourir la documentation
 
 <HomeSections />
 
-<DocLinks compact label="Pages populaires :" slugs={['agent/pick-agent', 'build/modes', 'build/go-live', 'cli/install']} />
+<DocLinks compact label="Pages populaires :" slugs={['desktop/agents', 'build/describe', 'desktop/your-computer', 'agent/publish-and-share']} />
 
 <div class="home-cta not-content">
   <div>

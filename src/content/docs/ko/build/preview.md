@@ -15,6 +15,10 @@ sidebar:
 
 ![Preview에 표시된 The Cozy Coffee Table의 Book a table 페이지: 예약 양식과 영업시간.](/images/build/preview-1.webp)
 
+## Desktop에서 미리보기
+
+Desktop 오른쪽 위의 **See result**를 클릭합니다. 방금 바꾼 내용이 반영된 이 페이지가 브라우저에 열립니다.
+
 ## 알아 두기
 
 - Preview에는 초안이 보이며 라이브 사이트가 아닙니다. 사이트를 공유한 사람들은 게시한 내용만 봅니다. 주소를 알려 주려면 [라이브로 전환](/ko/build/go-live/)하세요.
@@ -23,4 +27,4 @@ sidebar:
 - Preview를 시작할 수 없으면 **Preview failed to start.** 또는 **Preview timed out. It is taking longer than usual to start.** 문구가 나타납니다. **Retry**를 클릭합니다.
 - 페이지의 특정 부분을 가리키려면 **Edit mode**를 켜는 연필을 사용합니다. [원하는 것을 설명하기](/ko/build/describe/)를 참고하세요.
 
-다음: [코드 보기](/ko/build/code/).
+다음: [내 컴퓨터 활용하기](/ko/desktop/your-computer/) 또는 [게시하기](/ko/agent/publish-and-share/).

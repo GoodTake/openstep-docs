@@ -1,0 +1,65 @@
+---
+title: 同一個 Agent，瀏覽器和 Desktop 都能做
+description: 在 Desktop 用你自己的檔案和軟體做，在瀏覽器看成果，在哪一邊都能發布。
+sidebar:
+  order: 2
+---
+
+Agent 是你在 OpenStep 建立的一件作品，例如一個網站，連同它的對話。不管在哪裡打開，都是同一個 Agent。在 Desktop 做，在瀏覽器看成果，兩邊隨時都能接著做。對話、檔案和 SSU 餘額都是同一份。
+
+![網頁版裡的 Agent：左邊是對話，有些回覆標著 In Desktop，右邊是網站。](/images/desktop/website-see-result.webp)
+
+## 從瀏覽器到 Desktop
+
+1. 打開 OpenStep Desktop。
+2. 在側邊欄的 **My agents** 底下點你的 Agent。第一次最多要等一分鐘，這段時間名字旁邊顯示 **Opening…**。
+
+**你會看到：** 完整的對話。你在瀏覽器裡說過的話，標著 **On the web**。
+
+在哪一邊都能建立 Agent。見 [建立你的第一個 Agent](/zh-tw/start/create-agent/)。在瀏覽器裡建立的，幾分鐘後會出現在 **My agents** 底下。
+
+## 從 Desktop 到瀏覽器
+
+點 Desktop 右上角的 **See result**。瀏覽器會打開同一個 Agent，對話旁邊就是網站的預覽。AI 在 Desktop 的回覆，標著 **In Desktop**。
+
+## 什麼時候打開 Desktop
+
+- **裝了很多檔案的資料夾。** AI 會讀整個資料夾，不用一個一個附上。
+- **試算表或影片。** 瀏覽器只能附圖片和 PDF。
+- **3D、4K 和其他繁重的算繪。** 你的電腦可以用它的繪圖晶片和記憶體來做。
+- **超過 200 MB 的檔案。** 它們留在你的電腦上，由電腦上的軟體使用。
+- **你自己的 AI 帳號。** 在 Desktop，由你自己的 Codex 或 Claude Code 工作。
+
+## 用你電腦上的檔案修改它
+
+說出你想改什麼，並說出要用哪個檔案。例如：
+
+```text
+把我桌面上「價目表.xlsx」裡的價格放進網站的價目表，名稱和價格都照檔案寫，並拿掉註明是範例的字樣。其他不要動，也不用自己建置，我會看預覽。
+```
+
+第一次，AI 會問能不能讀取你的資料夾。點 **Always allow**。見 [使用你的電腦](/zh-tw/desktop/your-computer/#ai-詢問你的時候)。
+
+修改網站時，最後都加上「不用自己建置，我會看預覽」。少了這句，AI 可能會先把整個網站測試一遍，一個小修改也要等很久。
+
+## 在哪一邊都能發布
+
+在瀏覽器或 Desktop 點 **Publish** 都可以，是同一個網站的同一個按鈕。見 [發布與分享](/zh-tw/agent/publish-and-share/#從-desktop-發布)。
+
+## 該用 Agent 還是 Project？
+
+| | Agent | Project |
+| --- | --- | --- |
+| 用來做什麼 | 別人打得開的網站或 App | 處理你自己的檔案、任何程式碼，使用電腦上的軟體 |
+| 在哪裡建立 | Desktop，點 **My agents** 旁邊的 **＋**，或在瀏覽器 | Desktop，點 **Projects** 旁邊的 **＋** |
+| 檔案在哪裡 | 在 OpenStep，不在你的電腦上 | 在你電腦上的資料夾，位置是「文件」（Documents）裡的 **OpenStep** |
+| 誰打得開成果 | 發布之後，你把網址傳給誰都可以 | 只有你，在你的電腦上 |
+
+Agent 可以使用你在 Project 裡做的檔案。告訴它檔案在哪個 Project 資料夾裡就好。
+
+## 費用怎麼算
+
+- **在 Desktop**，由你自己的 Codex 或 Claude Code 工作，費用付給原廠。
+- **在瀏覽器**，由 OpenStep 的 AI 工作，從你的 SSU 餘額扣款。發布時如果發現問題，也由它修好，就算你是在 Desktop 點 **Publish**。
+
+想看一個網站從頭到尾怎麼做，見 [做一個網站](/zh-tw/examples/website/)。遇到問題，見 [卡住了怎麼辦](/zh-tw/desktop/stuck/#網站和-agent)。

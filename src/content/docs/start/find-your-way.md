@@ -46,4 +46,4 @@ Click your account at the bottom of the left rail. The menu includes:
 - On an agent's work page the left rail collapses to icons so the conversation and the app have more room.
 - Everything you create lives in **My agents**. Courses you join live in **Campus Earth**.
 
-Next: [Get SSU](/start/get-ssu/).
+Next: [Pick an agent from the Marketplace](/agent/pick-agent/), or [start a website](/build/start-website/).

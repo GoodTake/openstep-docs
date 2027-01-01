@@ -5,6 +5,8 @@ sidebar:
   order: 1
 ---
 
+In Desktop, click **＋** beside **My agents**, choose **Website or app**, say what you want and click **Create**. [Make a website](/examples/website/) shows it from the first sentence to the live address. The rest of this page is the same thing in the browser.
+
 Websites are built by the **Web app** agent: you describe the site, and it builds it. This section follows one small site from first message to live address: a coffee shop called The Cozy Coffee Table, with a menu, opening hours and a form to book a table.
 
 1. Click **+ New agent** in the left rail. **New agent** opens with **Based on** set to **Web app** and **Build** selected.

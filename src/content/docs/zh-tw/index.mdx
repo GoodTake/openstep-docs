@@ -4,32 +4,31 @@ template: splash
 hero:
   layout: media-left
   image:
-    html: '<img src="/images/builder-editor.webp" alt="OpenStep Studio：左邊是對話，右邊是你的 App 的即時 Preview。" width="1456" height="817" />'
+    html: '<img src="/images/desktop/desktop-hero.webp" alt="OpenStep Desktop：後面是對話，前面是它做出來的網站。" width="1440" height="808" />'
   title: 描述你要的系統，由 AI 建出來。
-  tagline: 如何使用 builder.openstep.academy 上的 OpenStep Studio。
+  tagline: OpenStep Desktop 在你自己的電腦上，用你自己的檔案、軟體和 AI 工作。
   actions:
-    - text: 開始使用
-      link: /zh-tw/start/what-is/
+    - text: 取得 OpenStep Desktop
+      link: /zh-tw/desktop/start/
       icon: right-arrow
       variant: primary
-    - text: 開啟 Studio
-      link: https://builder.openstep.academy
-      icon: external
+    - text: OpenStep 是什麼
+      link: /zh-tw/start/what-is/
       variant: minimal
 ---
 
 import DocLinks from '../../../components/DocLinks.astro';
 import HomeSections from '../../../components/HomeSections.astro';
 
-## 第一次來？三步開始
+## 第一次來？從這裡開始
 
-<DocLinks numbered slugs={['start/sign-in', 'start/get-ssu', 'start/create-agent']} />
+<DocLinks slugs={['desktop/start', 'examples/website', 'desktop/your-computer']} />
 
 ## 瀏覽文件
 
 <HomeSections />
 
-<DocLinks compact label="熱門頁面：" slugs={['agent/pick-agent', 'build/modes', 'build/go-live', 'cli/install']} />
+<DocLinks compact label="熱門頁面：" slugs={['desktop/agents', 'build/describe', 'desktop/your-computer', 'agent/publish-and-share']} />
 
 <div class="home-cta not-content">
   <div>

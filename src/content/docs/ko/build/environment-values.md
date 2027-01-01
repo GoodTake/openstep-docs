@@ -10,7 +10,7 @@ sidebar:
 백엔드를 위한 별도의 Deploy 단계는 더 이상 없습니다. 개발용 값은 Preview에서 바로 쓰이고, 라이브용 값은 **Publish**를 따라갑니다.
 
 1. 헤더에서 **Console**을 클릭한 다음 **Environment**를 클릭합니다. 페이지 제목은 **Environment Values**이고 **Values for The Cozy Coffee Table.** 문구가 나옵니다. 헤더의 앱 전환기에서 고른 앱이 표시됩니다.
-2. 목록을 읽습니다. 값마다 카드가 있으며 이름, 사용할 수 있는 위치(예: **Public bundle**, **Frontend**), 종류(**Variable** 또는 **Secret**), 그리고 나란히 놓인 두 설정 **Development · Preview**와 **Production · Live**가 표시됩니다. 필터 칩 **All**, **Frontend**, **Backend**, **Secrets**, **Needs attention**으로 목록을 좁힐 수 있습니다.
+2. 목록을 읽습니다. 값마다 카드가 있으며 이름, 사용할 수 있는 위치(예: **Public bundle**, **Frontend<strong>), 종류(</strong>Variable** 또는 **Secret**), 그리고 나란히 놓인 두 설정 **Development · Preview**와 **Production · Live**가 표시됩니다. 필터 칩 **All**, **Frontend**, **Backend**, **Secrets**, **Needs attention**으로 목록을 좁힐 수 있습니다.
 3. 값을 추가하려면 **+ Add value**를 클릭합니다. **Add App value** 패널에서 이름을 입력하고, **Available to**를 고르고, **Value type**을 고르고, **Preview**, **Live** 또는 둘 다에 쓸 값을 채운 뒤 **Add value**를 클릭합니다.
 4. 나중에 값을 바꾸려면 카드의 ⋯ 버튼을 클릭하고, 수정한 뒤 **Save changes**를 클릭합니다.
 

@@ -19,8 +19,8 @@ sidebar:
 - **Marketplace**: 바로 시작할 수 있는 준비된 Agent입니다. [Marketplace에서 Agent 고르기](/ko/agent/pick-agent/)를 참고하세요.
 - **My agents**: 내가 소유했거나 협업하는 모든 Agent가 최근 활동순으로 나옵니다. **Building**이나 **Live** 같은 상태로 거를 수 있습니다. [Agent 관리하기](/ko/agent/manage-agents/)를 참고하세요.
 - **Campus Earth**: 초대받은 코스처럼 참여 중인 학습 경험입니다. 내가 만든 Agent는 **My agents**에 있습니다.
-- **Members**(**WORKSPACE** 아래): 이 워크스페이스에서 협업하는 사람들을 보여 주며, **Invite member**로 초대할 수 있습니다. [다른 사람과 함께 작업하기](/ko/agent/work-with-others/)를 참고하세요.
-- **Settings**(**WORKSPACE** 아래): 워크스페이스 이름, OpenStep CLI를 승인한 기기, 소유권 이전입니다.
+- **Members<strong>(</strong>WORKSPACE** 아래): 이 워크스페이스에서 협업하는 사람들을 보여 주며, **Invite member**로 초대할 수 있습니다. [다른 사람과 함께 작업하기](/ko/agent/work-with-others/)를 참고하세요.
+- **Settings<strong>(</strong>WORKSPACE** 아래): 워크스페이스 이름, OpenStep CLI를 승인한 기기, 소유권 이전입니다.
 - **RECENT AGENTS**: 최근 Agent로, 왼쪽 레일에서 한 번 클릭하면 열립니다.
 - 맨 아래의 SSU: 내가 가진 SSU입니다. 클릭하면 Billing 페이지가 열립니다. [Billing 페이지](/ko/account/balance/)를 참고하세요.
 - SSU 아래의 내 계정: 계정 메뉴를 엽니다.
@@ -46,4 +46,4 @@ sidebar:
 - Agent의 작업 페이지에서는 왼쪽 레일이 아이콘으로 접혀 대화와 앱이 더 넓게 보입니다.
 - 직접 만든 것은 모두 **My agents**에 있습니다. 참여한 코스는 **Campus Earth**에 있습니다.
 
-다음: [SSU 받기](/ko/start/get-ssu/).
+다음: [Marketplace에서 Agent 고르기](/ko/agent/pick-agent/) 또는 [웹사이트 시작하기](/ko/build/start-website/).

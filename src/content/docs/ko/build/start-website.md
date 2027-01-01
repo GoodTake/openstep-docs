@@ -5,6 +5,8 @@ sidebar:
   order: 1
 ---
 
+Desktop에서는 **My agents** 옆의 <strong>＋</strong>를 클릭하고 **Website or app**을 선택한 뒤, 원하는 것을 말하고 **Create**를 클릭합니다. [웹사이트 만들기](/ko/examples/website/)에서 첫 문장부터 라이브 주소까지 볼 수 있습니다. 이 페이지의 나머지는 같은 작업을 브라우저에서 하는 방법입니다.
+
 웹사이트는 **Web app** Agent가 만듭니다. 사이트를 설명하면 Agent가 만들어 줍니다. 이 섹션은 작은 사이트 하나를 첫 메시지부터 라이브 주소까지 따라갑니다. 메뉴, 영업시간, 테이블 예약 양식이 있는 The Cozy Coffee Table이라는 커피숍입니다.
 
 1. 왼쪽 레일에서 **+ New agent**를 클릭합니다. **New agent**가 열리며 **Based on**이 **Web app**으로, 모드가 **Build**로 선택되어 있습니다.

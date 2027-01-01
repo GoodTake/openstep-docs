@@ -1,0 +1,147 @@
+---
+title: 快速開始
+description: 在電腦上裝好 OpenStep Desktop，登入，讓 AI 做出你的第一個網頁。
+sidebar:
+  order: 1
+---
+
+import Fact from '../../../../components/Fact.astro';
+
+做完之後，你會有一個介紹自己的單頁網站。它由 AI 製作，並在你的電腦上打開。
+
+![在瀏覽器裡打開的單頁網站成品，內容是介紹一位麵包師傅。](/images/desktop/start-result.webp)
+
+圖片都取自英文的例子。你用中文說，做出來就是中文。
+
+## 你需要準備
+
+- 一台能執行 OpenStep Desktop 的電腦。目前是<Fact name="systems" />。見[安裝 OpenStep Desktop](/zh-tw/desktop/install/)。
+- 一個有付費方案的 ChatGPT 或 Claude 帳號，例如 ChatGPT Plus 或 Claude Pro。那筆費用付給原廠，不是付給 OpenStep。
+- 一張信用卡或 SSU，用來付方案的費用。SSU 是 OpenStep 的點數，要先購買。
+
+## 1. 取得方案
+
+1. 用瀏覽器打開 [Billing 頁面](https://builder.openstep.academy/plan)。如果它要求登入，就[登入 OpenStep](/zh-tw/start/sign-in/)。
+2. 點選 **Get Starter**。
+3. 用信用卡付款，或用你購買的 SSU 付款。
+4. 等幾分鐘。
+
+**你會看到：** Billing 頁面的標題旁邊顯示 **Running**。
+
+方案每個月扣款一次，直到你取消為止。付款方式見[選擇方案並連線](/zh-tw/desktop/connect/)，之後要調整見[更改或取消方案](/zh-tw/account/manage-plan/)。
+
+## 2. 安裝 App
+
+1. 在 Billing 頁面點選 **Download Desktop**。
+2. 打開 `.dmg` 檔案。
+3. 把 **OpenStep Desktop** 拖到**應用程式**資料夾上。
+4. 打開**應用程式**，按兩下 **OpenStep Desktop**。
+5. macOS 會問一次是否要打開。點選**打開**。
+
+**你會看到：** 一個只有一個按鈕的畫面，按鈕是 **Sign in with OpenStep**。App 會自己保持最新版本，見[安裝 OpenStep Desktop](/zh-tw/desktop/install/#更新)。
+
+## 3. 登入
+
+1. 點選 **Sign in with OpenStep**。瀏覽器會打開。
+2. 確認 **Requesting device** 顯示的是你的電腦。
+3. 點選 **Approve**。
+4. 回到 OpenStep Desktop。
+
+![OpenStep Desktop 的第一個畫面，只有一個按鈕：Sign in with OpenStep。](/images/desktop/sign-in.webp)
+
+**你會看到：** 瀏覽器顯示 **Signed in. You can return to OpenStep Desktop.**，App 顯示 **Connecting…** 幾秒鐘。
+
+## 4. 登入你的 AI
+
+App 會問你有哪一種帳號。有一個就夠了，只需要登入一次。
+
+**用 ChatGPT 帳號**
+
+1. 在 **ChatGPT** 旁邊，點選 **Open Codex**。會打開一個只有文字的視窗，在裡面用鍵盤操作。
+2. 按 Enter，直到出現連結。
+3. 點選連結，在瀏覽器裡登入。
+4. 回到 OpenStep Desktop。
+
+![只有文字的視窗，Codex 在裡面請你按 Enter 繼續。](/images/desktop/ai-sign-in.webp)
+
+**用 Claude 帳號**
+
+1. 在 **Claude** 旁邊，點選 **Open Claude Code**。會打開一個只有文字的視窗，在裡面用鍵盤操作。
+2. 按 Enter，直到出現連結。
+3. 點選連結，在瀏覽器裡登入。
+4. 如果網頁給你一組代碼，複製它，在那個視窗按 ⌘V 貼上，再按 Enter。
+5. 回到 OpenStep Desktop。
+
+你也可以用 Antigravity（Google 帳號）或 Grok Build（Grok 帳號），它們在 App 裡的終端機視窗中使用。四種工具的步驟都在[使用你自己的 AI 工具](/zh-tw/desktop/own-tools/)。
+
+**你會看到：** 工作區自動打開，並且已經選好你的 AI。
+
+## 5. 建立一個 Project
+
+1. 點選 **Projects** 旁邊的 **＋**。
+2. 選 **Start from scratch**。
+3. 在 **Project name** 輸入名稱。
+4. 點選 **Create**。
+
+**你會看到：** 畫面顯示 **What should we build in** 和你的 Project 名稱。你的電腦上多了一個同名的資料夾，在 **Documents** 裡的 **OpenStep** 底下。
+
+## 6. 送出第一則訊息
+
+把下面這段複製到輸入框。把「小米」換成你的名字，把「我做麵包」換成你做的事，然後送出。
+
+```text
+在這個 Project 的資料夾裡做一個單頁網站，介紹我：我叫小米，我做麵包。不要發布到任何地方。做好後在我的 Mac 上打開。
+```
+
+AI 可能會問 **Allow AI to browse the web on this Mac?**，下面寫著 **localhost**。它想在給你看之前，先檢查自己做的網頁。點選 **Always allow**。
+
+卡片長這樣，圖裡問的是資料夾，你看到的會是網頁：
+
+![輸入框上方的藍色卡片，按鈕是 Deny、Always allow 和 Allow in this thread。](/images/desktop/ask-folders.webp)
+
+**你會看到：** 用 Codex 的話，大約 3 分鐘後，網頁會在你的瀏覽器裡打開。網址以 `http://localhost` 開頭，只在你的電腦上打得開。網頁沒有發布，檔案在你的 Project 資料夾裡。
+
+## 告訴 AI 要改什麼
+
+在同一段對話裡，用你自己的話告訴它。下面是兩個例子：
+
+```text
+加上我的營業時間：星期二到星期六，早上 8 點到下午 2 點。然後再打開網頁給我看。
+```
+
+```text
+顏色改得溫暖一點，文字不要動，改好再打開給我看。
+```
+
+## 開新對話
+
+畫面上的 **thread** 就是一段對話。要改 AI 剛做好的東西，留在同一段對話裡說。要在同一個 Project 裡做另一件事，就開新的：
+
+1. 把滑鼠移到側邊欄裡 Project 的名稱上。
+2. 點選旁邊出現的鉛筆圖示。
+
+**你會看到：** 又出現 **What should we build in** 和你的 Project 名稱，對話是空的。資料夾裡的檔案都還在。
+
+## 遇到問題時
+
+| 你看到什麼 | 怎麼做 |
+| --- | --- |
+| 該出現 **Pay** 的地方出現 **Top up** | SSU 不夠。點選 **Top up** 購買 SSU，再點選 **Back to Billing**，然後點選 **Pay**。 |
+| **Waiting for a machine, opens by itself** | 等一下。一有空位，你的雲端電腦就會開好。 |
+| macOS 說無法檢查這個 App，或說它已損毀 | 刪掉檔案，重新下載。 |
+| 登入時瀏覽器沒有打開 | 點選 **Open the page again**，或點選 **Copy link**，再用瀏覽器打開。 |
+| **Requesting device** 不是你的電腦 | 直接關閉頁面，不要點 **Approve**。 |
+| 付款後，App 仍顯示 **Choose a plan** | 等 Billing 頁面顯示 **Running**，再點選 **Check again**。 |
+| 已經登入 Codex，但網頁打不開 | 點選 **Signed in, but the page won't open?**。複製那個網頁的完整網址，貼到那裡，再點選 **Send**。 |
+| **One step left** | 點選 **Continue setup**，登入你的 AI。 |
+| 模型選單裡，你的 AI 旁邊顯示 **Not signed in** | 點選打開它的按鈕，照第 4 步登入。 |
+| macOS 問 OpenStep Desktop 可否使用某個資料夾 | 點選 **Allow**。 |
+| 你點了 **Deny**，AI 停下來了 | 打開 **Settings**，再打開 **This Mac · Advanced**，檢查 AI 可以使用什麼。然後把訊息再送一次。 |
+| AI 做的是放在網路上的網站，不是電腦上的網頁 | 照第 6 步的句子送出，保留「不要發布到任何地方」。 |
+
+## 下一步
+
+- [做一個網站](/zh-tw/examples/website/)，讓別人也打得開
+- [同一個 Agent，瀏覽器和 Desktop 都能做](/zh-tw/desktop/agents/)
+- [使用你的電腦](/zh-tw/desktop/your-computer/)
+- [案例](/zh-tw/examples/overview/)

@@ -22,6 +22,10 @@ Ask for one change at a time and look at Preview after each. *Make the booking f
 
 Click **+** (**Attach file**) at the bottom left of the chat box, drop files onto the box, or paste a screenshot. You can attach JPEG, PNG and WebP images and PDF files, up to 5 per message. Each one shows as a chip with its name and size, with a button to remove it. If an upload fails the chip offers **Retry**. A pasted screenshot on its own is a complete message, so you can show the AI something and send it without adding text.
 
+## Use the files on your computer
+
+In Desktop you do not attach files. Name the file, and the AI reads it on your computer, spreadsheets and videos too: *Put the prices from the file "Price list.xlsx" on my Desktop into the price list.* The first time, it asks if it may read your folders. See [Use your computer](/desktop/your-computer/).
+
 ## Point at something on the page
 
 When Preview supports it, a pencil appears in the Preview toolbar. Click it to turn on **Edit mode**, then click any element on the page to pick it. It appears as a chip above your message, so you can say *make this heading smaller* without explaining where it is. In **Edit mode** you can also change text or style directly on the page. An **Apply** button, which shows how many changes you made, keeps them, and **Discard** drops them.

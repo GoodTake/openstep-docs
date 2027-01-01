@@ -56,4 +56,4 @@ Desktop 裡的 **OpenStep** 項目提供 DeepSeek 和 GLM 兩個系列的開放�
 - 這些模型只能在雲端電腦上使用，所以在 Desktop 裡使用它們需要付費方案。
 - 用你自己帳號的 Claude Code、Codex、Antigravity 和 Grok Build 永遠不會用到你的 SSU。見 [使用你自己的 AI 工具](/zh-tw/desktop/own-tools/)。
 
-下一步：[更改或取消方案](/zh-tw/desktop/manage-plan/)。
+下一步：[更改或取消方案](/zh-tw/account/manage-plan/)。

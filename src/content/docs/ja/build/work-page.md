@@ -24,7 +24,7 @@ sidebar:
 - **Sessions**：App の中身と、オーナーが **Start a new session** できる場所です。
 - **Plugins**：agent の製品に組み込まれた機能です。
 - **Domains**：App の Web アドレスと、自分のドメインです。[ドメイン](/ja/build/domains/) を参照してください。
-- **Production**：公開中のもの、そのバージョン、そして **Unpublish** です。[公開する](/ja/build/go-live/) を参照してください。
+- **Deployments**：公開中のもの、そのバージョン、そして **Unpublish** です。[公開する](/ja/build/go-live/) を参照してください。
 - **Scheduled tasks**：App が決まった時刻に実行するジョブです。[サイトでできること](/ja/build/what-your-site-can-do/) を参照してください。
 - **Environment**：App が読み取る値で、開発用と本番用に分けて保持されます。[環境値](/ja/build/environment-values/) を参照してください。
 - **Learners**：参加した人たちです。学習者やコースがある agent に表示されます。

@@ -2,7 +2,7 @@
 title: 兌換代碼
 description: 在 /redeem 兌換課程代碼，解鎖課程工作區以及隨附的 SSU。
 sidebar:
-  order: 3
+  order: 4
 ---
 
 開啟 `/redeem`，或在左側欄底部的帳號選單中選擇 **+ Redeem a code**，或點選登入頁上的 **Have a course code? Redeem it →**。標題是 **Redeem your course code**。

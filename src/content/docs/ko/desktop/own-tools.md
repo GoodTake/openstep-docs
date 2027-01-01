@@ -20,7 +20,7 @@ OpenStep Desktop을 처음 열면 ChatGPT, Claude, Google, Grok 중 어떤 계�
 
 ![왼쪽에는 세 단계가, 오른쪽에는 로그인 방법을 묻는 Codex가 있는 OpenStep Desktop.](/images/desktop/own-tools-1.webp)
 
-로그인했는데 브라우저의 페이지가 열리지 않으면 **로그인했는데 페이지가 열리지 않나요?**를 클릭합니다. 그 페이지의 주소 전체(`localhost` 또는 `127.0.0.1`로 시작)를 복사해 붙여 넣고 **보내기**를 클릭합니다.
+로그인했는데 브라우저의 페이지가 열리지 않으면 <strong>로그인했는데 페이지가 열리지 않나요?</strong>를 클릭합니다. 그 페이지의 주소 전체(`localhost` 또는 `127.0.0.1`로 시작)를 복사해 붙여 넣고 **보내기**를 클릭합니다.
 
 [OpenAI의 로그인 안내](https://learn.chatgpt.com/docs/auth)를 참고하세요.
 

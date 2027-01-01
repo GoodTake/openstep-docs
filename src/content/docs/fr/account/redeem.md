@@ -2,7 +2,7 @@
 title: Utiliser un code
 description: Utilisez un code de cours sur /redeem pour débloquer le workspace du cours et le SSU qui l'accompagne.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Ouvrez `/redeem`, ou choisissez **+ Redeem a code** dans le menu du compte en bas du rail gauche, ou suivez **Have a course code? Redeem it →** sur la page de connexion. Le titre est **Redeem your course code**.
