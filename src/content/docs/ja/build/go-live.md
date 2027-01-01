@@ -16,7 +16,7 @@ sidebar:
 
 そのあと **Console** を開いて **Deployments** を選びます。日付付きの **Live since**、各 App のアドレス、短い招待メッセージ（各 App のアドレス入り。**Access** が **Private** のときは参加リンクも入ります）をコピーする **Copy invitation**、公開した全バージョンの一覧 **Versions** が表示されます。現在のバージョンには **Live** の印が付きます。
 
-![最初の Publish 後の Console → Deployments。日付付きの Live since、The Cozy Coffee Table のアドレス、Live の印が付いた 1 つのバージョン。](/images/build/go-live-1.webp)
+![最初の Publish 後の Console → Deployments。日付付きの Live since、サイトのアドレス、Live の印が付いた 1 つのバージョン。](/images/build/go-live-1.webp)
 
 ## Publish がすること、しないこと
 

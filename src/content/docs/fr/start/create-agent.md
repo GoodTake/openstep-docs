@@ -10,9 +10,11 @@ Vous dites ce que vous voulez, et OpenStep crée un Agent pour cela. Vous pouvez
 ## Dans Desktop
 
 1. Cliquez sur **＋** à côté de **Mes agents**.
-2. Choisissez sur quoi repose l'Agent. **Website or app** crée un site web ou une app à partir de votre description. Les autres sont prêts à l'emploi, comme **Health & fitness**. Vous pouvez les rechercher, ou parcourir les catégories.
+2. Choisissez sur quoi repose l'Agent. **Site web ou application** crée un site web ou une app à partir de votre description. Les autres sont prêts à l'emploi, comme **Santé et forme**. Saisissez un mot comme `website` dans **Rechercher un produit**, ou parcourez les catégories.
 3. Saisissez ce que vous voulez dans la zone de message. Avec un Agent prêt à l'emploi, vous pouvez aussi la laisser vide : il vous le demande une fois créé.
 4. Cliquez sur **Créer**.
+
+![Un nouvel Agent dans Desktop : Website or app est choisi, la demande est dans la zone de message, et le bouton Create est à côté.](/images/desktop/website-create.webp)
 
 **Vous verrez :** le nouvel Agent sous **Mes agents**. Au bout d'environ une demi-minute, votre IA se met à y travailler.
 

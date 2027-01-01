@@ -14,7 +14,7 @@ sidebar:
 
 ![Desktop 在發布前跳出的問題，附有 Publish 按鈕。](/images/desktop/website-publish.webp)
 
-按鈕會先顯示 **Publishing…**，再顯示 **Published**。我們試的時候，花了兩到四分鐘。如果發現問題，由瀏覽器裡的 AI 修好，從你的 SSU 餘額扣款。要看網址，把滑鼠移到 **Published** 上。
+按鈕會先顯示 **Publishing…**，再顯示 **Published**。最多花四分鐘。如果發現問題，由瀏覽器裡的 AI 修好，從你的 SSU 餘額扣款。要看網址，把滑鼠移到 **Published** 上。
 
 之後再有修改，按鈕會變回 **Publish**。你點它之前，訪客看不到任何改動。
 
@@ -32,7 +32,7 @@ sidebar:
 
 把卡片上的網址傳給任何你希望試用這個 App 的人。你之後可以在 Console 的 **Deployments** 再找到它。它會顯示帶有日期與時間的 **Live since**，旁邊是 **Unpublish**，接著是每個 App 的上線網址和 **Copy invitation**，它會複製一則簡短的邀請訊息，附上每個 App 的網址（**Access** 設為 **Private** 時還包含加入連結），供你貼上。在 **Versions** 底下，目前上線的版本標示為 **Live**。
 
-![發布後 Console 的 Deployments：Live since 16 Oct 2026, 8:13 pm，旁邊是 Unpublish，Three Day Strength 的上線網址、Copy invitation，以及 Versions，其中上線的版本標示為 Live。](/images/agent/publish-and-share-2.webp)
+![發布後 Console 的 Deployments：Live since 日期和時間，旁邊是 Unpublish，上線網址、Copy invitation，以及 Versions，其中上線的版本標示為 Live。](/images/agent/publish-and-share-2.webp)
 
 任何開啟連結的人都能看到這個 App。要保存訓練、體重和身體測量的紀錄，每位訪客會用自己的錢包登入，而且只有他們自己看得到自己的紀錄。
 

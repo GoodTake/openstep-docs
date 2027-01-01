@@ -26,7 +26,7 @@ Copiez tout ce message dans la zone de message d'OpenStep Desktop et envoyez-le.
 Préparez-vous à monter des vidéos. Dans votre propre shell, pas sur mon Mac, exécutez ces trois commandes l'une après l'autre, et dites-moi quand c'est fait :
 npx -y ffmpeg-skill@5.10.0 setup
 npx -y ffmpeg-skill@5.10.0 setup speech
-env -u HYPERFRAMES_SKIP_SKILLS npx -y hyperframes@0.10.85 skills update
+npx -y hyperframes@0.10.85 skills update
 ```
 
 Cela a pris environ une minute lors de notre essai.

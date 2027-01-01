@@ -14,7 +14,7 @@ sidebar:
 
 ![公開前に Desktop に表示される確認。Publish ボタンがある。](/images/desktop/website-publish.webp)
 
-ボタンには **公開しています…** と表示され、そのあと **公開済み** になります。私たちが試したときは 2 〜 4 分かかりました。問題が見つかった場合は、ブラウザー側の AI が直し、料金は SSU の残高から支払います。アドレスを見るには、**公開済み** にカーソルを合わせます。
+ボタンには **公開しています…** と表示され、そのあと **公開済み** になります。最長で 4 分ほどかかります。問題が見つかった場合は、ブラウザー側の AI が直し、料金は SSU の残高から支払います。アドレスを見るには、**公開済み** にカーソルを合わせます。
 
 あとで変更すると、ボタンはまた **公開** になります。クリックするまで、変更は訪問者には何も見えません。
 
@@ -32,7 +32,7 @@ sidebar:
 
 アプリを試してほしい人に、カードのアドレスを送ります。あとで Console の **Deployments** でも確認できます。日時付きの **Live since** と、その横の **Unpublish** が表示され、続いて各 App の公開アドレスと **Copy invitation** があります。これは短い招待メッセージをコピーします。メッセージには各 App のアドレスが入り（**Access** が **Private** のときは参加リンクも入ります）、貼り付けて送れます。**Versions** では、公開中のバージョンに **Live** の印が付きます。
 
-![Publish 後の Console の Deployments。Unpublish の付いた Live since 16 Oct 2026, 8:13 pm、Three Day Strength の公開アドレス、Copy invitation、Live の印が付いたバージョンのある Versions。](/images/agent/publish-and-share-2.webp)
+![Publish 後の Console の Deployments。Unpublish の付いた日時入りの Live since、公開アドレス、Copy invitation、Live の印が付いたバージョンのある Versions。](/images/agent/publish-and-share-2.webp)
 
 リンクを開いた人は誰でも App を見られます。ワークアウト、体重、体の寸法の記録を残すには、訪問者がそれぞれ自分のウォレットでサインインし、自分の記録だけを見ます。
 

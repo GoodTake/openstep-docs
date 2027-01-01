@@ -10,9 +10,11 @@ You say what you want, and OpenStep makes an Agent for it. You can do this in De
 ## In Desktop
 
 1. Click **＋** beside **My agents**.
-2. Choose what the Agent is based on. **Website or app** makes a website or an app from what you describe. The others are ready-made, such as **Health & fitness**. You can search them, or look by category.
+2. Choose what the Agent is based on. **Website or app** makes a website or an app from what you describe. The others are ready-made, such as **Health & fitness**. Type a word such as `website` in **Search products**, or look by category.
 3. Type what you want in the message box. With a ready-made one you can also leave it empty: it asks you once it is created.
 4. Click **Create**.
+
+![A new Agent in Desktop: Website or app is chosen, the request is in the message box, and the Create button is beside it.](/images/desktop/website-create.webp)
 
 **You will see:** the new Agent under **My agents**. After about half a minute, your AI starts to work on it.
 

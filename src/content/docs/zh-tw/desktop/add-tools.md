@@ -117,7 +117,7 @@ AI 回覆完成後，[開一個新對話](/zh-tw/desktop/start/#開新對話)。
 | 你看到的情況 | 怎麼做 |
 | --- | --- |
 | 安裝外掛時出現 **Allow AI to run programs on this Mac?**，下面寫著 `npx` | 點 **Deny**，重新送出訊息，並確認裡面有「在你自己的 shell 裡」和「不要在我的 Mac 上執行」。點了 **Deny** 之後，AI 就不能在你的電腦上執行軟體。要重新打開，看下一列。 |
-| AI 說 **Your Mac has "Running programs" turned off** | 打開 **Settings** 裡的 **This Mac · Advanced**，開啟 **Run programs**。然後告訴 AI「我打開了，繼續。」 |
+| AI 說執行軟體的功能已關閉 | 打開 **Settings** 裡的 **This Mac · Advanced**，開啟 **Run programs**。然後告訴 AI「我打開了，繼續。」 |
 | AI 用不到你電腦上的某個軟體 | 把軟體放進**應用程式**資料夾。 |
 | 出現 **The MCP gateway is off, so you can't sign in here.** 和灰色的 **Sign in** 按鈕 | 改按 **Needs attention** 底下的 **Sign in**。 |
 | 登入另一個 AI 工具後，找不到外掛 | 把安裝訊息再送一次，然後開新對話。 |

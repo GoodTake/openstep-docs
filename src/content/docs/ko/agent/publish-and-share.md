@@ -14,7 +14,7 @@ sidebar:
 
 ![게시하기 전 Desktop의 질문과 Publish 버튼.](/images/desktop/website-publish.webp)
 
-버튼에 <strong>게시 중…</strong>이 표시된 다음 **게시됨**이 표시됩니다. 시험에서는 2~4분이 걸렸습니다. 문제가 생기면 브라우저의 AI가 고치며, SSU 잔액에서 결제됩니다. 주소를 보려면 **게시됨**에 마우스를 올립니다.
+버튼에 <strong>게시 중…</strong>이 표시된 다음 **게시됨**이 표시됩니다. 최대 4분이 걸립니다. 문제가 생기면 브라우저의 AI가 고치며, SSU 잔액에서 결제됩니다. 주소를 보려면 **게시됨**에 마우스를 올립니다.
 
 이후에 무언가를 바꾸면 버튼이 다시 **게시**가 됩니다. 클릭하기 전까지 방문자에게는 변경 내용이 전혀 보이지 않습니다.
 
@@ -32,7 +32,7 @@ sidebar:
 
 카드의 주소를 앱을 써 보게 하고 싶은 누구에게나 보내세요. Console의 **Deployments**에서 다시 찾을 수 있습니다. 날짜와 시간이 있는 **Live since**와 그 옆의 **Unpublish**, 각 앱의 라이브 주소, 그리고 각 앱의 주소(**Access**가 **Private**일 때는 참여 링크도)가 담긴 짧은 초대 메시지를 복사해 붙여 넣을 수 있게 해 주는 **Copy invitation**이 표시됩니다. **Versions** 아래에서는 라이브 중인 버전에 **Live** 표시가 붙습니다.
 
-![Publish 이후의 Console, Deployments: 16 Oct 2026, 8:13 pm의 Live since와 Unpublish, Three Day Strength의 라이브 주소, Copy invitation, 그리고 라이브 버전에 Live가 표시된 Versions.](/images/agent/publish-and-share-2.webp)
+![Publish 이후의 Console, Deployments: 날짜와 시간이 있는 Live since와 Unpublish, 라이브 주소, Copy invitation, 그리고 라이브 버전에 Live가 표시된 Versions.](/images/agent/publish-and-share-2.webp)
 
 링크를 여는 누구나 앱을 볼 수 있습니다. 운동, 몸무게, 신체 치수 기록을 남기려면 각 방문자가 자신의 지갑으로 로그인하며, 자신의 기록은 본인만 봅니다.
 

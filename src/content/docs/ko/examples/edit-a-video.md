@@ -26,7 +26,7 @@ sidebar:
 동영상 편집을 준비해 줘. 내 Mac이 아니라 네 자체 셸에서 이 세 명령을 차례로 실행하고, 끝나면 알려 줘:
 npx -y ffmpeg-skill@5.10.0 setup
 npx -y ffmpeg-skill@5.10.0 setup speech
-env -u HYPERFRAMES_SKIP_SKILLS npx -y hyperframes@0.10.85 skills update
+npx -y hyperframes@0.10.85 skills update
 ```
 
 시험에서는 약 1분이 걸렸습니다.

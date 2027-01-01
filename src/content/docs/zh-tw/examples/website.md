@@ -19,7 +19,7 @@ sidebar:
 ## 1. 說出你要什麼
 
 1. 在 Desktop 點 **My agents** 旁邊的 **＋**。
-2. 選 **Website or app**。
+2. 在 **Search products** 輸入 `website`，再點 **Website or app**。
 3. 把下面這段打進輸入框。「老陳木工坊」換成你自己的店。
 4. 點 **Create**。
 
@@ -29,7 +29,11 @@ sidebar:
 
 最後一句要留著。少了它，AI 會一直向你要價格。想寫自己的需求，見 [描述你想要的東西](/zh-tw/build/describe/)。
 
+![在 Desktop 新建 Agent：已選好 Website or app，輸入框裡是需求，旁邊是 Create 按鈕。](/images/desktop/website-create.webp)
+
 **你會看到：** 大約半分鐘後，你的 AI 開始工作。網站會自動取好名字，出現在 **My agents** 底下。
+
+如果 AI 替網站做圖片，會從你的 SSU 餘額扣款。我們試的那次做了兩張，每張 1.00 SSU。不想要圖片，就在上面那段加一句「不要做圖片」。
 
 ## 2. 看一眼
 
@@ -77,7 +81,9 @@ AI 會問 **Allow AI to read files in these folders?**，指的是 **Documents**
 
 ![發布前跳出的問題，附有 Publish 按鈕。](/images/desktop/website-publish.webp)
 
-接下來兩到四分鐘，按鈕顯示 **Publishing…**。如果發現問題，網頁上的 AI 會修好，從你的 SSU 餘額扣款。我們試的那次花了 1.20 SSU。
+接下來最多四分鐘，按鈕顯示 **Publishing…**。如果發現問題，網頁上的 AI 會修好，從你的 SSU 餘額扣款。我們有一次因此花了 1.20 SSU。
+
+![Published 按鈕下方顯示網站的網址。](/images/desktop/website-address.webp)
 
 **你會看到：** 按鈕變成 **Published**。把滑鼠移上去或點一下，就會出現網站的網址，像 `https://app-….openstep.academy`。把它傳給誰都可以。
 

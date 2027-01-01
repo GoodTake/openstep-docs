@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Dans Desktop, cliquez sur **＋** à côté de **My agents**, choisissez **Website or app**, dites ce que vous voulez et cliquez sur **Create**. [Créer un site web](/fr/examples/website/) le montre de la première phrase à l'adresse en ligne. La suite de cette page décrit la même chose dans le navigateur.
+Dans Desktop, cliquez sur **＋** à côté de **Mes agents**, choisissez **Site web ou application**, dites ce que vous voulez et cliquez sur **Créer**. [Créer un site web](/fr/examples/website/) le montre de la première phrase à l'adresse en ligne. La suite de cette page décrit la même chose dans le navigateur.
 
 Les sites web sont construits par l'agent **Web app** : vous décrivez le site, et il le construit. Cette section suit un petit site, du premier message à l'adresse en ligne : un café appelé The Cozy Coffee Table, avec un menu, des horaires d'ouverture et un formulaire pour réserver une table.
 

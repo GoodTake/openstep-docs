@@ -26,7 +26,7 @@ sidebar:
 動画編集の準備をしてください。私の Mac ではなく、あなた自身のシェルで、次の 3 つのコマンドを順に実行して、終わったら教えてください：
 npx -y ffmpeg-skill@5.10.0 setup
 npx -y ffmpeg-skill@5.10.0 setup speech
-env -u HYPERFRAMES_SKIP_SKILLS npx -y hyperframes@0.10.85 skills update
+npx -y hyperframes@0.10.85 skills update
 ```
 
 私たちが試したときは約 1 分かかりました。

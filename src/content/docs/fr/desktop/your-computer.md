@@ -18,7 +18,7 @@ La première fois que l'IA a besoin de quelque chose sur votre ordinateur, une c
 | --- | --- |
 | **Toujours autoriser** | L'IA peut le faire à partir de maintenant. |
 | **Autoriser dans ce fil** | L'IA peut le faire dans cette conversation jusqu'à ce que vous quittiez l'app. |
-| **Refuser** | L'IA ne peut pas le faire. Cette conversation ne redemande pas. Les autres conversations redemandent au bout d'une heure, ou après que vous avez rouvert l'app. |
+| **Refuser** | L'IA ne peut pas le faire. Si vous changez d'avis, écrivez dans la même conversation qu'elle peut le faire, et elle vous redemande. Les autres conversations redemandent au bout d'une heure, ou après que vous avez rouvert l'app. |
 
 Si c'est une autre conversation qui demande, son nom figure au-dessus de la question. macOS peut aussi demander si OpenStep Desktop peut utiliser un dossier. Cliquez sur **Autoriser**.
 

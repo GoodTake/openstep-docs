@@ -46,9 +46,9 @@ Cherchez dans cette page les mots affichés à l'écran, puis faites ce qui figu
 | Une carte avec **Question** | L'IA veut d'abord savoir quelque chose. Cliquez sur une réponse, ou saisissez la vôtre et cliquez sur **Envoyer**. |
 | Le nom d'une autre conversation au-dessus de la question | C'est cette conversation qui demande. |
 | macOS demande si OpenStep Desktop peut utiliser un dossier | Cliquez sur **Autoriser**. |
-| **Your Mac has "Running programs" turned off** | Vous avez cliqué sur **Refuser** auparavant. Réactivez comme ci-dessous. |
+| L'IA dit que le lancement de logiciels est désactivé | Vous avez cliqué sur **Refuser** auparavant. Réactivez comme ci-dessous. |
 
-Après un **Refuser**, cette conversation ne redemande pas. Les autres conversations redemandent au bout d'une heure, ou après que vous avez rouvert l'app. Pour réactiver vous-même :
+Après un **Refuser**, écrivez dans la même conversation que l'IA peut le faire, et elle vous redemande. Les autres conversations redemandent au bout d'une heure, ou après que vous avez rouvert l'app. Pour réactiver vous-même :
 
 1. Cliquez sur la roue dentée en bas à gauche pour ouvrir **Paramètres**.
 2. Ouvrez **Ce Mac · Avancé**.

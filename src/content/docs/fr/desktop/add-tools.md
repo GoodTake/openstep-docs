@@ -117,7 +117,7 @@ Chaque outil que vous ajoutez a un interrupteur dans **Paramètres** pour le dé
 | Ce que vous voyez | Que faire |
 | --- | --- |
 | **Autoriser l’IA à lancer des programmes sur ce Mac ?** avec `npx` en dessous, pendant que vous installez un plugin | Cliquez sur **Refuser**, et envoyez de nouveau le message avec **dans votre propre shell, pas sur mon Mac**. **Refuser** désactive le lancement de logiciels sur votre ordinateur. Pour le réactiver, voyez la ligne suivante. |
-| L'IA dit **Your Mac has "Running programs" turned off** | Ouvrez **Paramètres**, puis **Ce Mac · Avancé**, et activez **Lancer des programmes**. Puis dites à l'IA `Je l'ai activé, continuez.` |
+| L'IA dit que le lancement de logiciels est désactivé | Ouvrez **Paramètres**, puis **Ce Mac · Avancé**, et activez **Lancer des programmes**. Puis dites à l'IA `Je l'ai activé, continuez.` |
 | L'IA ne peut pas utiliser un logiciel de votre ordinateur | Sur un Mac, placez le logiciel dans votre dossier **Applications**. |
 | **La passerelle MCP est désactivée, vous ne pouvez donc pas vous connecter ici.** et un bouton **Se connecter** grisé | Utilisez le bouton **Se connecter** sous **Requiert votre attention**. |
 | Un plugin manque après que vous vous êtes connecté à un autre outil IA | Envoyez de nouveau le message d'installation, puis démarrez une nouvelle conversation. |

@@ -16,7 +16,7 @@ sidebar:
 
 接著開啟 **Console** 和 **Deployments**。它會顯示帶有日期的 **Live since**、每個 App 的網址、複製一則簡短邀請訊息（附上每個 App 的網址，**Access** 設為 **Private** 時還包含加入連結）的 **Copy invitation**，以及 **Versions**，也就是你發布過的每個版本的清單。目前的版本標示為 **Live**。
 
-![第一次 Publish 之後的 Console → Deployments：Live since 日期、The Cozy Coffee Table 的網址，以及一個標示為 Live 的版本。](/images/build/go-live-1.webp)
+![第一次 Publish 之後的 Console → Deployments：Live since 日期、網站的網址，以及一個標示為 Live 的版本。](/images/build/go-live-1.webp)
 
 ## Publish 做什麼、不做什麼
 

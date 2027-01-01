@@ -117,7 +117,7 @@ Each tool you add has a switch in **Settings** to turn it off, and an **×** to 
 | What you see | What to do |
 | --- | --- |
 | **Allow AI to run programs on this Mac?** with `npx` under it, while you install a plugin | Click **Deny**, and send the message again with **in your own shell, not on my Mac**. **Deny** turns off running programs on your computer. To turn it on again, see the next row. |
-| The AI says **Your Mac has "Running programs" turned off** | Open **Settings**, then **This Mac · Advanced**, and turn on **Run programs**. Then tell the AI `I turned it on, go on.` |
+| The AI says that running programs is turned off | Open **Settings**, then **This Mac · Advanced**, and turn on **Run programs**. Then tell the AI `I turned it on, go on.` |
 | The AI cannot use a program on your computer | On a Mac, put the program in your **Applications** folder. |
 | **The MCP gateway is off, so you can't sign in here.** and a grey **Sign in** button | Use the **Sign in** button under **Needs attention**. |
 | A plugin is missing after you sign in to another AI tool | Send the install message again, then start a new thread. |

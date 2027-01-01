@@ -17,7 +17,7 @@ At the end you have a website at an address that other people can open, with the
 ## 1. Say what you want
 
 1. In Desktop, click **＋** beside **My agents**.
-2. Choose **Website or app**.
+2. Type `website` in **Search products**, and click **Website or app**.
 3. Type the sentence below into the message box. Put your own shop in place of Ken's Workshop.
 4. Click **Create**.
 
@@ -27,7 +27,11 @@ A one-page website for a small woodworking shop called Ken's Workshop: a short i
 
 Keep the last two sentences. Without them, the AI keeps asking you for prices. To write a request of your own, see [Describe what you want](/build/describe/).
 
+![A new Agent in Desktop: Website or app is chosen, the request is in the message box, and the Create button is beside it.](/images/desktop/website-create.webp)
+
 **You will see:** after about half a minute, your AI starts to work. The website has a name of its own under **My agents**.
+
+If the AI makes pictures for your website, they are paid from your SSU balance. In our run it made two, for 1.00 SSU each. To have none, add “Make no pictures” to the sentence.
 
 ## 2. Look at it
 
@@ -75,7 +79,9 @@ A file on the website can be at most 25 MB. In our runs, a video below that took
 
 ![The question before publishing, with the Publish button.](/images/desktop/website-publish.webp)
 
-The button says **Publishing…** for two to four minutes. If a problem turns up, the AI on the web fixes it, paid from your SSU balance. In our run, that cost 1.20 SSU.
+The button says **Publishing…** for up to four minutes. If a problem turns up, the AI on the web fixes it, paid from your SSU balance. In one of our runs, that cost 1.20 SSU.
+
+![The address of the website under the Published button.](/images/desktop/website-address.webp)
 
 **You will see:** the button says **Published**. Point at it or click it, and the address of your website appears, like `https://app-….openstep.academy`. Send it to anyone.
 

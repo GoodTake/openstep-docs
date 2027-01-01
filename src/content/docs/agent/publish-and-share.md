@@ -14,7 +14,7 @@ Publishing puts every App of your agent live together, at an address you can sen
 
 ![The question in Desktop before publishing, with the Publish button.](/images/desktop/website-publish.webp)
 
-The button says **Publishing…**, and then **Published**. It took between two and four minutes in our runs. If a problem turns up, the AI in the browser fixes it, paid from your SSU balance. To see the address, point at **Published**.
+The button says **Publishing…**, and then **Published**. That takes up to four minutes. If a problem turns up, the AI in the browser fixes it, paid from your SSU balance. To see the address, point at **Published**.
 
 After a later change, the button says **Publish** again. Visitors see nothing of the change before you click it.
 
@@ -32,7 +32,7 @@ After a later change, the button says **Publish** again. Visitors see nothing of
 
 Send the address from the card to anyone you want to try the app. You can find it again in the Console, under **Deployments**. It shows **Live since** with the date and time, with **Unpublish** beside it, then each App's live address and **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Private**), for you to paste. Under **Versions**, the version that is live is marked **Live**.
 
-![Console, Deployments, after Publish: Live since 16 Oct 2026, 8:13 pm with Unpublish, the live address of Three Day Strength, Copy invitation, and Versions with the live version marked Live.](/images/agent/publish-and-share-2.webp)
+![Console, Deployments, after Publish: Live since the date and time with Unpublish, the live address, Copy invitation, and Versions with the live version marked Live.](/images/agent/publish-and-share-2.webp)
 
 Anyone who opens the link sees the App. To keep logs of workouts, weight and measurements, each visitor signs in with their own wallet, and only they see their own logs.
 

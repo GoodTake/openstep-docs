@@ -26,7 +26,7 @@ sidebar:
 準備剪影片。在你自己的 shell 裡依序執行這三行指令，不要在我的 Mac 上執行，全部完成後告訴我：
 npx -y ffmpeg-skill@5.10.0 setup
 npx -y ffmpeg-skill@5.10.0 setup speech
-env -u HYPERFRAMES_SKIP_SKILLS npx -y hyperframes@0.10.85 skills update
+npx -y hyperframes@0.10.85 skills update
 ```
 
 我們試的時候大約花了一分鐘。

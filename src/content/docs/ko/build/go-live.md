@@ -16,7 +16,7 @@ sidebar:
 
 그런 다음 **Console**을 열고 **Deployments**를 클릭합니다. 날짜와 함께 **Live since**, 각 앱의 주소, 각 앱의 주소(**Access**가 **Private**일 때는 참여 링크도)가 담긴 짧은 초대 메시지를 복사하는 **Copy invitation**, 게시한 모든 버전의 목록인 **Versions**가 표시됩니다. 현재 버전에는 **Live** 표시가 붙습니다.
 
-![첫 Publish 이후의 Console → Deployments: Live since 날짜, The Cozy Coffee Table의 주소, Live로 표시된 버전 하나.](/images/build/go-live-1.webp)
+![첫 Publish 이후의 Console → Deployments: Live since 날짜, 웹사이트의 주소, Live로 표시된 버전 하나.](/images/build/go-live-1.webp)
 
 ## Publish가 하는 일과 하지 않는 일
 

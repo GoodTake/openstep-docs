@@ -24,7 +24,7 @@ Copy this whole message into the message box in OpenStep Desktop and send it. Yo
 Get ready to edit videos. In your own shell, not on my Mac, run these three commands one after the other, and tell me when they are done:
 npx -y ffmpeg-skill@5.10.0 setup
 npx -y ffmpeg-skill@5.10.0 setup speech
-env -u HYPERFRAMES_SKIP_SKILLS npx -y hyperframes@0.10.85 skills update
+npx -y hyperframes@0.10.85 skills update
 ```
 
 It took about a minute when we tried it.

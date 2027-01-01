@@ -46,9 +46,9 @@ Search this page for the words on your screen, then do what stands beside them.
 | A card with **Question** | The AI wants to know something first. Click an answer, or type your own and click **Submit**. |
 | The name of another thread above the question | That thread is the one that asks. |
 | macOS asks if OpenStep Desktop may use a folder | Click **Allow**. |
-| **Your Mac has "Running programs" turned off** | You clicked **Deny** before. Turn it on as below. |
+| The AI says that running programs is turned off | You clicked **Deny** before. Turn it on as below. |
 
-After **Deny**, this thread does not ask again. Other threads ask again after an hour, or after you open the app again. To turn it back on yourself:
+After **Deny**, write in the same thread that the AI may do it, and it asks you again. Other threads ask again after an hour, or after you open the app again. To turn it back on yourself:
 
 1. Click the gear at the bottom left to open **Settings**.
 2. Open **This Mac · Advanced**.

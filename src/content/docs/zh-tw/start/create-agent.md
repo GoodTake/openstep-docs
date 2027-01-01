@@ -10,9 +10,11 @@ sidebar:
 ## 在 Desktop
 
 1. 點 **My agents** 旁邊的 **＋**。
-2. 選 Agent 要以什麼為基礎。**Website or app** 照你的描述做出網站或 App。其他是現成的，例如 **Health & fitness**。你可以搜尋，也可以按分類找。
+2. 選 Agent 要以什麼為基礎。**Website or app** 照你的描述做出網站或 App。其他是現成的，例如 **Health & fitness**。你可以在 **Search products** 輸入 `website` 這樣的字，也可以按分類找。
 3. 在輸入框打出你要什麼。現成的 Agent 不寫也可以，建好後它會問你。
 4. 點 **Create**。
+
+![在 Desktop 新建 Agent：已選好 Website or app，輸入框裡是需求，旁邊是 Create 按鈕。](/images/desktop/website-create.webp)
 
 **你會看到：** **My agents** 底下多了這個 Agent。大約半分鐘後，你的 AI 開始工作。
 

@@ -16,7 +16,7 @@ sidebar:
 
 Ouvrez ensuite **Console** puis **Deployments**. Elle affiche **Live since** avec la date, l'adresse de chaque App, **Copy invitation**, qui copie un court message d'invitation avec l'adresse de chaque App (plus le lien d'inscription quand **Access** est sur **Private**), et **Versions**, une liste de toutes les versions que vous avez publiées. La version actuelle est marquée **Live**.
 
-![Console → Deployments après le premier Publish : Live since la date, l'adresse de The Cozy Coffee Table, et une version marquée Live.](/images/build/go-live-1.webp)
+![Console → Deployments après le premier Publish : Live since la date, l'adresse du site, et une version marquée Live.](/images/build/go-live-1.webp)
 
 ## Ce que Publish fait et ne fait pas
 

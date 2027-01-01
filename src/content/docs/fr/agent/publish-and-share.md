@@ -14,7 +14,7 @@ Publier met toutes les Apps de votre agent en ligne ensemble, à une adresse que
 
 ![La question dans Desktop avant la publication, avec le bouton Publish.](/images/desktop/website-publish.webp)
 
-Le bouton affiche **Publication…**, puis **Publié**. Cela a pris entre deux et quatre minutes dans nos essais. Si un problème apparaît, l'IA du navigateur le corrige, aux frais de votre solde de SSU. Pour voir l'adresse, placez le pointeur sur **Publié**.
+Le bouton affiche **Publication…**, puis **Publié**. Cela prend quatre minutes au maximum. Si un problème apparaît, l'IA du navigateur le corrige, aux frais de votre solde de SSU. Pour voir l'adresse, placez le pointeur sur **Publié**.
 
 Après une modification ultérieure, le bouton affiche de nouveau **Publier**. Les visiteurs ne voient rien du changement avant que vous cliquiez dessus.
 
@@ -32,7 +32,7 @@ Après une modification ultérieure, le bouton affiche de nouveau **Publier**. L
 
 Envoyez l'adresse de la carte à toute personne que vous voulez voir essayer l'app. Vous la retrouvez dans la Console, sous **Deployments**. Elle montre **Live since** avec la date et l'heure, avec **Unpublish** à côté, puis l'adresse en ligne de chaque App et **Copy invitation**, qui copie un court message d'invitation avec l'adresse de chaque App (plus le lien d'inscription quand **Access** est sur **Private**), à coller. Sous **Versions**, la version en ligne est marquée **Live**.
 
-![Console, Deployments, après Publish : Live since 16 Oct 2026, 8:13 pm avec Unpublish, l'adresse en ligne de Three Day Strength, Copy invitation, et Versions avec la version en ligne marquée Live.](/images/agent/publish-and-share-2.webp)
+![Console, Deployments, après Publish : Live since la date et l'heure avec Unpublish, l'adresse en ligne, Copy invitation, et Versions avec la version en ligne marquée Live.](/images/agent/publish-and-share-2.webp)
 
 Toute personne qui ouvre le lien voit l'App. Pour garder des enregistrements d'entraînements, de poids et de mensurations, chaque visiteur se connecte avec son propre wallet, et lui seul voit ses propres enregistrements.
 

@@ -18,7 +18,7 @@ The first time the AI needs something on your computer, a blue card appears abov
 | --- | --- |
 | **Always allow** | The AI may do it from now on. |
 | **Allow in this thread** | The AI may do it in this thread until you quit the app. |
-| **Deny** | The AI may not do it. This thread does not ask again. Other threads ask again after an hour, or after you open the app again. |
+| **Deny** | The AI may not do it. If you change your mind, write in the same thread that it may, and it asks you again. Other threads ask again after an hour, or after you open the app again. |
 
 If another thread is the one that asks, its name stands above the question. macOS may also ask if OpenStep Desktop may use a folder. Click **Allow**.
 

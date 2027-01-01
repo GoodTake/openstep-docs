@@ -19,7 +19,7 @@ sidebar:
 ## 1. 원하는 것 말하기
 
 1. Desktop에서 **내 에이전트** 옆의 <strong>＋</strong>를 클릭합니다.
-2. **Website or app**을 선택합니다.
+2. **완성품 검색**에 `website`를 입력하고 **웹사이트 또는 앱**을 클릭합니다.
 3. 아래 문장을 입력란에 씁니다. Ken's Workshop 자리에 내 가게 이름을 넣습니다.
 4. **만들기**를 클릭합니다.
 
@@ -29,7 +29,11 @@ Ken's Workshop이라는 작은 목공방의 한 페이지 웹사이트를 만들
 
 마지막 두 문장은 빼지 마세요. 빼면 AI가 계속 가격을 묻습니다. 직접 요청을 쓰려면 [원하는 것을 설명하기](/ko/build/describe/)를 참고하세요.
 
+![Desktop의 새 Agent: Website or app이 선택되어 있고, 입력란에 요청이 있으며, 옆에 Create 버튼이 있음.](/images/desktop/website-create.webp)
+
 **확인:** 약 30초 뒤 내 AI가 작업을 시작합니다. 웹사이트는 **내 에이전트** 아래에 자기 이름으로 나타납니다.
+
+AI가 웹사이트용 그림을 만들면 SSU 잔액에서 결제됩니다. 시험에서는 두 장을 만들었고, 한 장에 1.00 SSU였습니다. 그림이 필요 없으면 문장에 "그림은 만들지 마"를 덧붙입니다.
 
 ## 2. 결과 보기
 
@@ -77,7 +81,9 @@ final.mp4 동영상을 웹사이트의 소개 아래에 올려 줘. 내 Mac의 D
 
 ![게시하기 전의 질문과 Publish 버튼.](/images/desktop/website-publish.webp)
 
-버튼에 2~4분 동안 <strong>게시 중…</strong>이 표시됩니다. 문제가 생기면 웹의 AI가 고치며, SSU 잔액에서 결제됩니다. 시험에서는 1.20 SSU가 들었습니다.
+버튼에 최대 4분 동안 <strong>게시 중…</strong>이 표시됩니다. 문제가 생기면 웹의 AI가 고치며, SSU 잔액에서 결제됩니다. 시험 중 한 번은 1.20 SSU가 들었습니다.
+
+![Published 버튼 아래에 웹사이트 주소가 표시됨.](/images/desktop/website-address.webp)
 
 **확인:** 버튼에 **게시됨**이 표시됩니다. 마우스를 올리거나 클릭하면 `https://app-….openstep.academy` 같은 웹사이트 주소가 나타납니다. 누구에게나 보내세요.
 
