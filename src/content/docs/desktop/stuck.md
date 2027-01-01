@@ -68,7 +68,7 @@ I turned it on, go on.
 | A file is gone after the AI deleted it | Look in the Trash on your computer. |
 | The AI replaced a file and you want the old one | Send `Put that file back as it was before.` Older versions are kept for 30 days. |
 | Your file outside a Project did not change | The AI only reads it. Look in the Project for the AI's version. |
-| Codes in place of phone, ID or card numbers | Columns like these in files outside a Project reach the AI as codes. |
+| Codes in place of phone, ID or card numbers | In files outside a Project, mobile and ID numbers of mainland China and bank card numbers reach the AI as codes. |
 | A file larger than 200 MB | It stays on your computer only. Programs on your computer use it there. |
 | **This folder is too big, choose a smaller one** | Use a folder with fewer files. |
 | You cannot attach a video in the web version | Put it in a Project's folder in Desktop. |

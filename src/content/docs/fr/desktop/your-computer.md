@@ -119,7 +119,7 @@ Le dossier d'un projet est sur votre ordinateur, dans **Documents**, puis **Open
 | L'IA supprime un fichier d'un projet | Le fichier va dans la corbeille de votre ordinateur. |
 | L'IA remplace un fichier d'un projet | L'ancienne version est conservée 30 jours. Demandez à l'IA de remettre le fichier. |
 | Un fichier dépasse 200 MB | Il reste uniquement sur votre ordinateur. Les logiciels de votre ordinateur l'utilisent sur place. |
-| Le fichier est en dehors d'un projet | L'IA le lit et ne le modifie jamais. Elle enregistre sa propre version dans le projet. Les colonnes avec des numéros de téléphone, d'identité ou de carte parviennent à l'IA sous forme de codes. |
+| Le fichier est en dehors d'un projet | L'IA le lit et ne le modifie jamais. Elle enregistre sa propre version dans le projet. Dans les tableaux, les numéros de mobile et d'identité de Chine continentale et les numéros de carte bancaire parviennent à l'IA sous forme de codes. Les autres, comme un numéro de téléphone de Hong Kong, lui parviennent tels quels. |
 
 Un projet avec des milliers de fichiers prend quelques minutes la première fois. Après votre dernière modification, attendez quelques secondes avant de quitter l'app.
 

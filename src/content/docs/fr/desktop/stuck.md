@@ -68,7 +68,7 @@ Je l'ai activé, continuez.
 | Un fichier a disparu après que l'IA l'a supprimé | Regardez dans la corbeille de votre ordinateur. |
 | L'IA a remplacé un fichier et vous voulez l'ancien | Envoyez `Remettez ce fichier comme il était avant.` Les anciennes versions sont conservées 30 jours. |
 | Votre fichier en dehors d'un projet n'a pas changé | L'IA le lit seulement. Cherchez la version de l'IA dans le projet. |
-| Des codes à la place de numéros de téléphone, d'identité ou de carte | Dans les fichiers en dehors d'un projet, les colonnes de ce genre parviennent à l'IA sous forme de codes. |
+| Des codes à la place de numéros de téléphone, d'identité ou de carte | Dans les fichiers en dehors d'un projet, les numéros de mobile et d'identité de Chine continentale et les numéros de carte bancaire parviennent à l'IA sous forme de codes. |
 | Un fichier de plus de 200 MB | Il reste uniquement sur votre ordinateur. Les logiciels de votre ordinateur l'utilisent sur place. |
 | **Ce dossier est trop gros, prenez-en un plus petit** | Utilisez un dossier avec moins de fichiers. |
 | Vous ne pouvez pas joindre une vidéo dans la version web | Mettez-la dans le dossier d'un projet, dans Desktop. |
