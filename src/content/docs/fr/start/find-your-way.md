@@ -7,18 +7,18 @@ sidebar:
 
 Après la connexion, vous arrivez sur **Home**. Le rail gauche est présent sur chaque page : vous pouvez donc aller partout depuis celui-ci.
 
-![Home avec le rail gauche à gauche : New agent, Home, Marketplace, My agents, Campus Earth, Members, Settings, les agents récents, et votre solde en bas.](/images/start/find-your-way-1.webp)
+![Le rail gauche à côté de la page New agent : Practice et Build, le sélecteur de workspace, New agent, Home, Marketplace, My agents, Members et Settings.](/images/start/find-your-way-1.webp)
 
 ## Le rail gauche
 
 De haut en bas :
 
+- **Practice** et **Build** : les deux côtés d'OpenStep. Cette page décrit **Build**, où vous créez vos propres agents. **Practice** contient des exercices et des agents prêts à l'emploi. Les exercices que vous avez rejoints, par exemple un cours auquel vous avez été invité, y sont sous **My agents**.
 - Sélecteur de workspace (**Personal** au départ) : le workspace dans lequel vous travaillez. Vos agents appartiennent à un workspace.
 - **+ New agent** : ouvre **New agent**, où vous démarrez un agent. Voir [Créer votre premier agent](/fr/start/create-agent/).
 - **Home** : votre page de départ (voir ci-dessous).
 - **Marketplace** : les agents prêts à l'emploi à partir desquels vous pouvez démarrer. Voir [Choisir un agent dans le Marketplace](/fr/agent/pick-agent/).
 - **My agents** : tout ce que vous possédez ou sur quoi vous collaborez, l'activité la plus récente en premier. Filtrez par statut, comme **Building** ou **Live**. Voir [Gérer vos agents](/fr/agent/manage-agents/).
-- **Campus Earth** : les expériences d'apprentissage que vous avez rejointes, par exemple un cours auquel vous avez été invité. Vos propres agents restent dans **My agents**.
 - **Members** (sous **WORKSPACE**) : les personnes qui collaborent dans ce workspace, et **Invite member**. Voir [Travailler à plusieurs](/fr/agent/work-with-others/).
 - **Settings** (sous **WORKSPACE**) : le nom du workspace, les appareils autorisés pour la CLI OpenStep, et le transfert de propriété.
 - **RECENT AGENTS** : vos derniers agents, à un clic depuis le rail gauche.
@@ -44,6 +44,6 @@ Cliquez sur votre compte en bas du rail gauche. Le menu comprend :
 ## À savoir
 
 - Sur la page de travail d'un agent, le rail gauche se réduit à des icônes pour laisser plus de place à la conversation et à l'app.
-- Tout ce que vous créez se trouve dans **My agents**. Les cours que vous rejoignez se trouvent dans **Campus Earth**.
+- Tout ce que vous créez se trouve dans **My agents**. Les cours que vous rejoignez sont sous **Practice**, dans **My agents**.
 
 Suite : [Choisir un agent dans le Marketplace](/fr/agent/pick-agent/), ou [démarrer un site web](/fr/build/start-website/).

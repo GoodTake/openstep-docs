@@ -5,13 +5,13 @@ sidebar:
   order: 13
 ---
 
-게시하면 각 앱은 자체 주소를 받습니다. 그 주소를 그대로 쓰거나 `cafe.example.com` 같은 내 도메인을 연결할 수 있습니다. **Console**을 열고 **Domains<strong>를 클릭합니다. 맨 위에 표시된 앱(</strong>App: The Cozy Coffee Table**)에 적용되므로, Agent에 앱이 둘 이상이면 먼저 헤더에서 앱을 고르세요.
+게시하면 각 앱은 자체 주소를 받습니다. 그 주소를 그대로 쓰거나 `cafe.example.com` 같은 내 도메인을 연결할 수 있습니다. **Console**을 열고 **Deployments**를 클릭한 뒤 아래의 **Domains**로 내려갑니다. Agent의 앱마다 칸이 하나씩 있습니다.
 
-![The Cozy Coffee Table의 Console → Domains: Open과 Copy URL이 있는 기본 STEPS 도메인, 그 아래의 비어 있는 커스텀 도메인 행.](/images/build/domains-1.webp)
+![Console → Deployments의 Domains: Open과 Copy URL이 있는 기본 플랫폼 도메인, 그 아래의 비어 있는 커스텀 도메인 행.](/images/build/domains-1.webp)
 
 ## 기본 주소
 
-**Default STEPS domain** 아래의 **HTTPS URL**이 앱의 주소이며, `https://app-<id>.openstep.academy` 형태입니다. 커스텀 도메인을 연결해도 항상 사용할 수 있습니다. [게시](/ko/build/go-live/)하면 이 주소에서 라이브 사이트가 보입니다. **Open**을 클릭하면 방문하고, **Copy URL**을 클릭하면 복사합니다.
+**Default platform domain** 아래의 **HTTPS URL**이 앱의 주소이며, `https://app-<id>.openstep.academy` 형태입니다. 커스텀 도메인을 연결해도 항상 사용할 수 있습니다. [게시](/ko/build/go-live/)하면 이 주소에서 라이브 사이트가 보입니다. **Open**을 클릭하면 방문하고, **Copy URL**을 클릭하면 복사합니다.
 
 ## 내 도메인 연결
 
@@ -30,6 +30,6 @@ sidebar:
 
 - 커스텀 도메인은 소유자만 연결하거나 제거할 수 있습니다.
 - 앱마다 자체 도메인이 있습니다. 호스트 이름 하나를 두 앱에 연결할 수는 없습니다.
-- Agent가 **Learners only**로 설정되어 있으면 커스텀 도메인은 제공되지 않습니다. 커스텀 도메인을 쓰려면 **Settings**에서 접근 권한을 **Anyone with the link**로 설정하세요. [게시와 공유](/ko/agent/publish-and-share/)를 참고하세요.
+- Agent가 **Private**로 설정되어 있으면 커스텀 도메인은 제공되지 않습니다. 커스텀 도메인을 쓰려면 **People**에서 접근 권한을 **Anyone with the link**로 설정하세요. [게시와 공유](/ko/agent/publish-and-share/)를 참고하세요.
 
 다음: [CLI가 하는 일](/ko/cli/what-it-does/).

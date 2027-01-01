@@ -7,20 +7,20 @@ sidebar:
 
 로그인하면 **Home**으로 이동합니다. 왼쪽 레일은 모든 페이지에 있으므로 어디든 여기서 갈 수 있습니다.
 
-![왼쪽에 왼쪽 레일이 있는 Home: New agent, Home, Marketplace, My agents, Campus Earth, Members, Settings, 최근 Agent, 그리고 맨 아래의 잔액.](/images/start/find-your-way-1.webp)
+![왼쪽 레일과 New agent 페이지: Practice와 Build, 워크스페이스 전환기, New agent, Home, Marketplace, My agents, Members, Settings.](/images/start/find-your-way-1.webp)
 
 ## 왼쪽 레일
 
 위에서 아래로 다음과 같습니다.
 
+- **Practice**와 **Build**: OpenStep의 두 면입니다. 이 페이지에서 설명하는 것은 내 Agent를 만드는 **Build**입니다. **Practice**에는 바로 쓸 수 있는 연습과 Agent가 있습니다. 초대받은 코스처럼 참여한 연습은 그곳의 **My agents**에 있습니다.
 - 워크스페이스 전환기(처음에는 **Personal**): 지금 작업 중인 워크스페이스입니다. Agent는 하나의 워크스페이스에 속합니다.
 - **+ New agent**: Agent를 시작하는 **New agent**를 엽니다. [첫 Agent 만들기](/ko/start/create-agent/)를 참고하세요.
 - **Home**: 시작 페이지입니다(아래 참고).
 - **Marketplace**: 바로 시작할 수 있는 준비된 Agent입니다. [Marketplace에서 Agent 고르기](/ko/agent/pick-agent/)를 참고하세요.
 - **My agents**: 내가 소유했거나 협업하는 모든 Agent가 최근 활동순으로 나옵니다. **Building**이나 **Live** 같은 상태로 거를 수 있습니다. [Agent 관리하기](/ko/agent/manage-agents/)를 참고하세요.
-- **Campus Earth**: 초대받은 코스처럼 참여 중인 학습 경험입니다. 내가 만든 Agent는 **My agents**에 있습니다.
-- **Members<strong>(</strong>WORKSPACE** 아래): 이 워크스페이스에서 협업하는 사람들을 보여 주며, **Invite member**로 초대할 수 있습니다. [다른 사람과 함께 작업하기](/ko/agent/work-with-others/)를 참고하세요.
-- **Settings<strong>(</strong>WORKSPACE** 아래): 워크스페이스 이름, OpenStep CLI를 승인한 기기, 소유권 이전입니다.
+- **Members**(**WORKSPACE** 아래): 이 워크스페이스에서 협업하는 사람들을 보여 주며, **Invite member**로 초대할 수 있습니다. [다른 사람과 함께 작업하기](/ko/agent/work-with-others/)를 참고하세요.
+- **Settings**(**WORKSPACE** 아래): 워크스페이스 이름, OpenStep CLI를 승인한 기기, 소유권 이전입니다.
 - **RECENT AGENTS**: 최근 Agent로, 왼쪽 레일에서 한 번 클릭하면 열립니다.
 - 맨 아래의 SSU: 내가 가진 SSU입니다. 클릭하면 Billing 페이지가 열립니다. [Billing 페이지](/ko/account/balance/)를 참고하세요.
 - SSU 아래의 내 계정: 계정 메뉴를 엽니다.
@@ -44,6 +44,6 @@ sidebar:
 ## 알아 두기
 
 - Agent의 작업 페이지에서는 왼쪽 레일이 아이콘으로 접혀 대화와 앱이 더 넓게 보입니다.
-- 직접 만든 것은 모두 **My agents**에 있습니다. 참여한 코스는 **Campus Earth**에 있습니다.
+- 직접 만든 것은 모두 **My agents**에 있습니다. 참여한 코스는 **Practice**의 **My agents**에 있습니다.
 
 다음: [Marketplace에서 Agent 고르기](/ko/agent/pick-agent/) 또는 [웹사이트 시작하기](/ko/build/start-website/).

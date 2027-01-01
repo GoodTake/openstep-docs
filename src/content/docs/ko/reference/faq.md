@@ -21,7 +21,7 @@ Agent는 대화, 계획, 빌드를 담고 있습니다. Agent가 앱을 하나 �
 **Preview**는 초안, 즉 다른 사람이 열 수 있기 전의 현재 앱입니다. **Publish**는 Agent의 모든 앱을 다른 사람이 열 수 있는 주소에 함께 라이브로 올립니다. [사이트 미리보기](/ko/build/preview/)와 [라이브로 전환하기](/ko/build/go-live/)를 참고하세요.
 
 **다른 사람이 내 앱을 써 보게 하려면 어떻게 하나요?**  
-Agent를 게시한 뒤 주소를 보냅니다. 링크가 있는 누구나 열 수 있게 할지, 학습자만 열 수 있게 할지는 **Console**, **Settings**, **Access**에서 정합니다. [게시와 공유](/ko/agent/publish-and-share/)를 참고하세요.
+Agent를 게시한 뒤 주소를 보냅니다. 링크가 있는 누구나 열 수 있게 할지, 학습자만 열 수 있게 할지는 **Console**, **People**, **Access**에서 정합니다. [게시와 공유](/ko/agent/publish-and-share/)를 참고하세요.
 
 **다른 통화로 결제를 받을 수 있나요?**  
 아니요. 앱 내 결제는 SSU만 가능합니다. [SSU란](/ko/account/what-is-ssu/) 페이지를 참고하세요.

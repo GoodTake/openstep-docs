@@ -343,7 +343,7 @@ try {
 - 每筆收費都不會請使用者確認，所以請在使用者使用這個動作之前，在頁面上標明價格。
 - 用相同的 `idempotencyKey` 再送一次，不會再收費，並回傳同一個 `chargeId`。同一個 key 用在不同的金額、動作或使用者上，會以 `idempotency_key_reused` 失敗。
 - `unknown_wallet` 表示這個錢包沒有 OpenStep 帳戶：請使用者登入 OpenStep 並儲值。`invalid_request` 表示有值缺少或不正確，例如請求裡沒有已登入使用者的錢包。
-- 只有使用者已登入時，錢包才會送到你的伺服器（見上方的「錢包登入」）。在 Preview 裡，只有 Agent 的存取設定是 **Learners only**，或 Agent 有角色與任務時才會送出。在 `openstep dev` 下，收費會從你自己的錢包扣除。
+- 只有使用者已登入時，錢包才會送到你的伺服器（見上方的「錢包登入」）。在 Preview 裡，只有 Agent 的存取設定是 **Private**，或 Agent 有角色與任務時才會送出。在 `openstep dev` 下，收費會從你自己的錢包扣除。
 - 這筆收費會以 Agent 名稱和動作名稱，顯示在使用者的 Billing 頁面。OpenStep 會與課程合作方分享這筆收入，合作方可以在 **Partner earnings** 頁面看到每一筆收費。
 
 ### 資料
@@ -417,7 +417,7 @@ openstep status <operation-id>
 
 第一次 Publish 之前，請以 Agent 擁有者的身分，設定你的程式碼會讀取的上線值。Publish 會用 `npm ci` 和 `npm run build` 建置你的頁面，啟動 `functions/server.js`，檢查 `GET /health` 是否在 30 秒內回應 2xx 或 3xx 狀態，然後讓 App 上線。見 [推送與發布](/zh-tw/cli/push-publish/)。
 
-App 的上線網址是 `https://app-<id>.openstep.academy`，其中 `<id>` 是 `openstep apps list` 為這個 App 顯示的 `projectId`。第一次 Publish 完成後它才會回應；在那之前，它會顯示 App 尚未發布。在工作頁上，**Console** → **Domains** 顯示的是同一個網址。見 [網域](/zh-tw/build/domains/)。
+App 的上線網址是 `https://app-<id>.openstep.academy`，其中 `<id>` 是 `openstep apps list` 為這個 App 顯示的 `projectId`。第一次 Publish 完成後它才會回應；在那之前，它會顯示 App 尚未發布。在工作頁上，**Console** → **Deployments** → **Domains** 顯示的是同一個網址。見 [網域](/zh-tw/build/domains/)。
 
 ## 注意事項
 

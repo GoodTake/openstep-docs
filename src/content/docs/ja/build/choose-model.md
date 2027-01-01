@@ -8,7 +8,7 @@ sidebar:
 AI はいくつかのモデルを使えます。既定では **Auto** が依頼ごとに最適なモデルを選ぶので、ほとんどのサイトではそれで十分です。自分で選びたい場合は、モードと同じメニューから名前付きのモデルを選べます。
 
 1. チャットボックス下部のチップ（例：**Auto · Build**）をクリックします。**New agent** と **Home** では、モデルの操作 **Auto** が **Build** / **Brainstorm** の切り替えの隣にあります。
-2. **Select model**（**Choose how STEPS routes this turn**）で、**Auto**（**Best model for each request**）を選んだままにするか、**Choose model**（**Pick a model for this run**）の一覧からモデルをクリックします。
+2. **Select model**（**Choose how the platform routes this turn**）で、**Auto**（**Best model for each request**）を選んだままにするか、**Choose model**（**Pick a model for this run**）の一覧からモデルをクリックします。
 3. メッセージを送ります。チップに表示されているモデルで実行されます。
 
 ![開いたチャットボックスのチップ。Select model で Auto にチェックが付き、その下に短い Choose model の一覧、一番下に Run mode がある。](/images/build/choose-model-1.webp)

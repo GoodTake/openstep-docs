@@ -5,13 +5,13 @@ sidebar:
   order: 13
 ---
 
-Quand vous publiez, chaque App reçoit sa propre adresse. Vous pouvez garder cette adresse, ou connecter un domaine à vous, comme `cafe.example.com`. Ouvrez **Console** puis **Domains**. Cette section agit sur l'App nommée en haut, **App: The Cozy Coffee Table** : choisissez donc d'abord l'App dans l'en-tête si l'agent en a plusieurs.
+Quand vous publiez, chaque App reçoit sa propre adresse. Vous pouvez garder cette adresse, ou connecter un domaine à vous, comme `cafe.example.com`. Ouvrez **Console**, puis **Deployments**, et descendez jusqu'à **Domains**. Chaque App de l'agent y a sa propre partie.
 
-![Console → Domains pour The Cozy Coffee Table : le domaine STEPS par défaut avec Open et Copy URL, et la ligne de domaine personnalisé vide en dessous.](/images/build/domains-1.webp)
+![Console → Deployments, Domains : le domaine par défaut de la plateforme avec Open et Copy URL, et la ligne de domaine personnalisé vide en dessous.](/images/build/domains-1.webp)
 
 ## L'adresse par défaut
 
-Sous **Default STEPS domain**, l'**HTTPS URL** est l'adresse de l'App, qui ressemble à `https://app-<id>.openstep.academy`. Elle est toujours disponible, même quand un domaine personnalisé est connecté. Elle montre votre site en ligne une fois que vous avez [publié](/fr/build/go-live/). Cliquez sur **Open** pour la visiter, ou sur **Copy URL** pour la copier.
+Sous **Default platform domain**, l'**HTTPS URL** est l'adresse de l'App, qui ressemble à `https://app-<id>.openstep.academy`. Elle est toujours disponible, même quand un domaine personnalisé est connecté. Elle montre votre site en ligne une fois que vous avez [publié](/fr/build/go-live/). Cliquez sur **Open** pour la visiter, ou sur **Copy URL** pour la copier.
 
 ## Connecter votre propre domaine
 
@@ -30,6 +30,6 @@ Cliquez sur **Remove custom domain**, ou sur **Cancel setup** tant qu'il attend 
 
 - Seul le propriétaire peut connecter ou supprimer un domaine personnalisé.
 - Chaque App a ses propres domaines. Un nom d'hôte ne peut pas être rattaché à deux Apps.
-- Si l'agent est réglé sur **Learners only**, les domaines personnalisés ne sont pas servis. Réglez l'accès sur **Anyone with the link** dans **Settings** pour en utiliser un. Voir [Publier et partager](/fr/agent/publish-and-share/).
+- Si l'agent est réglé sur **Private**, les domaines personnalisés ne sont pas servis. Réglez l'accès sur **Anyone with the link** dans **People** pour en utiliser un. Voir [Publier et partager](/fr/agent/publish-and-share/).
 
 Suite : [Ce que fait la CLI](/fr/cli/what-it-does/).

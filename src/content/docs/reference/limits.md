@@ -10,6 +10,6 @@ sidebar:
 - You cannot publish while the agent is still building. **Publish** in the header is greyed out until the build stops. See [Go live](/build/go-live/).
 - Only the owner of an agent can publish it, change who can open it, and delete it. Editors can chat and build, and viewers can only look. See [Work with others](/agent/work-with-others/).
 - **Publish** puts every App of an agent live together. If one App fails, nothing changes and the live version stays as it was.
-- For a custom domain, use the DNS target shown under **Domains** in the **Console** at the time. Each App has its own domains. See [Domains](/build/domains/).
+- For a custom domain, use the DNS target shown under **Deployments**, **Domains** in the **Console** at the time. Each App has its own domains. See [Domains](/build/domains/).
 - Running an app live and building both spend SSU. See [What is SSU](/account/what-is-ssu/).
 - This site documents OpenStep Studio, OpenStep Desktop and the OpenStep CLI. Do not treat internal engineering specs or deploy notes as user docs.

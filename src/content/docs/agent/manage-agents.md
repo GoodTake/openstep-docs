@@ -17,11 +17,11 @@ Click **My agents** in the left rail. The page says "Everything you own or colla
 
    ![The My agents page with filter tabs and a grid of agent cards, including Three Day Strength marked Building.](/images/agent/manage-agents-1.webp)
 
-Agents other people shared with you appear here too, with your access level. Learning experiences you joined stay in **Campus Earth**.
+Agents other people shared with you appear here too, with your access level. Exercises and courses you joined are under **Practice**, in **My agents**.
 
 ## Change one agent
 
-Open the agent, click **Console** in the header, then **Settings**.
+Open the agent, click **Console** in the header. Everything below is in **Overview**, which opens first.
 
 - Rename. Under **Display**, change **Agent name** and click **Save changes**. Here you can also pick an **Avatar** colour and a **Card image**, with **Upload image** or **Generate**. **Language** and **Tone** change how the agent writes and speaks, and apply the next time it builds. Owners and editors can rename.
 - **Duplicate agent**. Under **Ownership and workspace**, click **Duplicate agent**. You get a new agent with a copy of every App's code, to change without touching the original. The data, values and secrets stay with the original. The box beside the button suggests `<agent name> (copy)`; type another name there if you want to choose it.
@@ -29,7 +29,7 @@ Open the agent, click **Console** in the header, then **Settings**.
 - **Transfer ownership**. Open the menu that says **Choose a collaborator**, pick the person, and click **Transfer ownership**, then confirm with **Transfer**. You stay on the agent as an editor, and only the new owner can publish it, change who can open it or delete it. The agent needs a collaborator before you can transfer it. See [Work with others](/agent/work-with-others/).
 - **Delete agent**. At the bottom, under **Danger zone**, click **Delete agent**. The dialog **Delete agent permanently** says that this removes the agent, its files, its conversation, every App and their data, and that it cannot be undone. Type the agent's name to confirm, then click **Delete agent**.
 
-Only the owner can duplicate, move, transfer or delete an agent. **Access** and the collaborators list are on the same page, and are also owner-only. See [Publish and share](/agent/publish-and-share/).
+Only the owner can duplicate, move, transfer or delete an agent. **Access** and the collaborators list are in **People**, and are also owner-only. See [Publish and share](/agent/publish-and-share/).
 
 ## Workspace settings
 

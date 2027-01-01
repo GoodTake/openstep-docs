@@ -30,7 +30,7 @@ sidebar:
 
 ## リンクを共有する
 
-アプリを試してほしい人に、カードのアドレスを送ります。あとで Console の **Deployments** でも確認できます。日時付きの **Live since** と、その横の **Unpublish** が表示され、続いて各 App の公開アドレスと **Copy invitation** があります。これは短い招待メッセージをコピーします。メッセージには各 App のアドレスが入り（**Access** が **Learners only** のときは参加リンクも入ります）、貼り付けて送れます。**Versions** では、公開中のバージョンに **Live** の印が付きます。
+アプリを試してほしい人に、カードのアドレスを送ります。あとで Console の **Deployments** でも確認できます。日時付きの **Live since** と、その横の **Unpublish** が表示され、続いて各 App の公開アドレスと **Copy invitation** があります。これは短い招待メッセージをコピーします。メッセージには各 App のアドレスが入り（**Access** が **Private** のときは参加リンクも入ります）、貼り付けて送れます。**Versions** では、公開中のバージョンに **Live** の印が付きます。
 
 ![Publish 後の Console の Deployments。Unpublish の付いた Live since 16 Oct 2026, 8:13 pm、Three Day Strength の公開アドレス、Copy invitation、Live の印が付いたバージョンのある Versions。](/images/agent/publish-and-share-2.webp)
 
@@ -38,12 +38,12 @@ sidebar:
 
 ## 誰が開けるかを選ぶ
 
-**Console** を開き、**Settings** を選びます。**Access** は **Collaborators** の下にあります。変更できるのはオーナーだけです。変更はすぐに反映され、データには触れません。
+**Console** を開き、**People** を選びます。**Access** は **Collaborators** の下にあります。変更できるのはオーナーだけです。変更はすぐに反映され、データには触れません。
 
 - **Anyone with the link** は、アドレスを知っている人なら誰でもアプリを開けます。**Health & fitness** で選ばれているのはこちらです。
-- **Learners only** は、参加リンクで参加した学習者と、agent の共同作業者だけが開けます。このモードでは、カスタムドメインは配信されません。これを選ぶと、**Copy invitation** には、学習者が最初に使う参加リンクも含まれます。
+- **Private** は、あなた、agent の共同作業者、参加リンクで参加した人だけが、サインインしてから開けます。このモードでは、カスタムドメインは配信されません。これを選ぶと、**Copy invitation** には、学習者が最初に使う参加リンクも含まれます。
 
-![Console の Settings。Manage collaborators のある Collaborators カードと、Anyone with the link が選択され、その下に Learners only がある Access。](/images/agent/publish-and-share-3.webp)
+![Console の People。Manage collaborators のある Collaborators カードと、Anyone with the link が選択され、その下に Private がある Access。](/images/agent/publish-and-share-3.webp)
 
 ## あとから変更を公開する
 
@@ -51,9 +51,9 @@ sidebar:
 
 ## 新しいセッションを始める
 
-**Start a new session** は、たとえば新しいグループの人たちのために、まっさらな状態に戻すためのものです。実行できるのはオーナーだけです。**Console** を開き、**Sessions** を選んで、**Start a new session** をクリックします。ダイアログは「Start a new session?」と尋ね、すべての App のデータとすべての学習者の進捗が消去されることを説明します。メンバー、ロール、名前は残ります。進めるなら **Clear and start again**、やめるなら **Cancel** をクリックします。
+**Reset production data** は、たとえば新しいグループの人たちのために、まっさらな状態に戻すためのものです。実行できるのはオーナーだけです。**Console** を開き、**Deployments** を選んで、**Reset production data** をクリックします。ダイアログは「Reset production data?」と尋ね、すべての App のデータとすべての学習者の進捗が消去されることを説明します。メンバー、ロール、名前は残ります。進めるなら **Clear and start again**、やめるなら **Cancel** をクリックします。
 
-公開がこれを行うことはありません。ボタンがグレー表示のときは、ページに「There is no session to clear yet.」と表示されます。agent がまだ構築中なら、先に構築を停止するか、終わるのを待ってください。
+公開がこれを行うことはありません。ボタンがグレー表示のときは、ページに「There is no production data to reset yet.」と表示されます。agent がまだ構築中なら、先に構築を停止するか、終わるのを待ってください。
 
 ## 知っておくこと
 

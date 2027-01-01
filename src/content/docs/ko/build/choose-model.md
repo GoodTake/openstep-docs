@@ -8,7 +8,7 @@ sidebar:
 AI는 여러 모델을 쓸 수 있습니다. 기본값인 **Auto**는 요청마다 가장 알맞은 모델을 고르며, 대부분의 사이트에는 이것으로 충분합니다. 직접 고르고 싶다면 모드가 있는 같은 메뉴에서 이름이 있는 모델을 고를 수 있습니다.
 
 1. 채팅 상자 아래쪽의 칩(예: **Auto · Build**)을 클릭합니다. **New agent**와 **Home**에서는 모델 컨트롤 **Auto**가 **Build** / **Brainstorm** 토글 옆에 있습니다.
-2. **Select model<strong>(</strong>Choose how STEPS routes this turn**) 아래에서 **Auto<strong>(</strong>Best model for each request**)를 그대로 선택해 두거나, **Choose model<strong>(</strong>Pick a model for this run**) 아래의 목록에서 모델 하나를 클릭합니다.
+2. **Select model**(**Choose how the platform routes this turn**) 아래에서 **Auto**(**Best model for each request**)를 그대로 선택해 두거나, **Choose model**(**Pick a model for this run**) 아래의 목록에서 모델 하나를 클릭합니다.
 3. 메시지를 보냅니다. 칩에 지금 표시된 모델로 실행됩니다.
 
 ![열린 채팅 상자의 칩: Auto에 체크된 Select model, 그 아래의 짧은 Choose model 목록, 맨 아래의 Run mode.](/images/build/choose-model-1.webp)

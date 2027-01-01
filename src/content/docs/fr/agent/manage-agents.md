@@ -17,11 +17,11 @@ Cliquez sur **My agents** dans le rail gauche. La page dit « Everything you own
 
    ![La page My agents avec des onglets de filtre et une grille de cartes d'agents, dont Three Day Strength marqué Building.](/images/agent/manage-agents-1.webp)
 
-Les agents que d'autres personnes ont partagés avec vous apparaissent aussi ici, avec votre niveau d'accès. Les expériences d'apprentissage que vous avez rejointes restent dans **Campus Earth**.
+Les agents que d'autres personnes ont partagés avec vous apparaissent aussi ici, avec votre niveau d'accès. Les exercices et les cours que vous avez rejoints sont sous **Practice**, dans **My agents**.
 
 ## Modifier un agent
 
-Ouvrez l'agent, cliquez sur **Console** dans l'en-tête, puis sur **Settings**.
+Ouvrez l'agent, cliquez sur **Console** dans l'en-tête. Tout ce qui suit est dans **Overview**, qui s'ouvre en premier.
 
 - Renommer. Sous **Display**, changez **Agent name** et cliquez sur **Save changes**. Vous pouvez aussi choisir une couleur d'**Avatar** et une **Card image**, avec **Upload image** ou **Generate**. **Language** et **Tone** changent la façon dont l'agent écrit et parle, et s'appliquent à sa prochaine construction. Les propriétaires et les éditeurs peuvent renommer.
 - **Duplicate agent**. Sous **Ownership and workspace**, cliquez sur **Duplicate agent**. Vous obtenez un nouvel agent avec une copie du code de chaque App, à modifier sans toucher à l'original. Les données, les valeurs et les secrets restent avec l'original. La zone à côté du bouton propose le nom de l'agent suivi de « (copy) » ; saisissez-y un autre nom si vous voulez le choisir.
@@ -29,7 +29,7 @@ Ouvrez l'agent, cliquez sur **Console** dans l'en-tête, puis sur **Settings**.
 - **Transfer ownership**. Ouvrez le menu qui indique **Choose a collaborator**, choisissez la personne, cliquez sur **Transfer ownership**, puis confirmez avec **Transfer**. Vous restez sur l'agent en tant qu'éditeur, et seul le nouveau propriétaire peut le publier, changer qui peut l'ouvrir ou le supprimer. L'agent a besoin d'un collaborateur avant que vous puissiez le transférer. Voir [Travailler à plusieurs](/fr/agent/work-with-others/).
 - **Delete agent**. En bas, sous **Danger zone**, cliquez sur **Delete agent**. La boîte de dialogue **Delete agent permanently** dit que cela supprime l'agent, ses fichiers, sa conversation, chaque App et leurs données, et que c'est irréversible. Saisissez le nom de l'agent pour confirmer, puis cliquez sur **Delete agent**.
 
-Seul le propriétaire peut dupliquer, déplacer, transférer ou supprimer un agent. **Access** et la liste des collaborateurs se trouvent sur la même page, et sont eux aussi réservés au propriétaire. Voir [Publier et partager](/fr/agent/publish-and-share/).
+Seul le propriétaire peut dupliquer, déplacer, transférer ou supprimer un agent. **Access** et la liste des collaborateurs se trouvent dans **People**, et sont eux aussi réservés au propriétaire. Voir [Publier et partager](/fr/agent/publish-and-share/).
 
 ## Réglages du workspace
 

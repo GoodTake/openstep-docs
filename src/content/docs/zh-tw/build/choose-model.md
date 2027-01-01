@@ -8,7 +8,7 @@ sidebar:
 AI 可以使用不同的模型。預設的 **Auto** 會替每個需求挑最合適的模型，對大多數網站來說這樣就夠了。如果你想自己選，可以在放著模式的同一個選單裡指定模型。
 
 1. 點選輸入框底部的標籤，例如 **Auto · Build**。在 **New agent** 和 **Home** 上，模型控制項 **Auto** 就在 **Build** / **Brainstorm** 切換鈕旁邊。
-2. 在 **Select model**（**Choose how STEPS routes this turn**）底下，維持選取 **Auto**（**Best model for each request**），或到 **Choose model**（**Pick a model for this run**）底下，點選清單中的某個模型。
+2. 在 **Select model**（**Choose how the platform routes this turn**）底下，維持選取 **Auto**（**Best model for each request**），或到 **Choose model**（**Pick a model for this run**）底下，點選清單中的某個模型。
 3. 送出你的訊息。它會用標籤現在顯示的模型執行。
 
 ![展開的輸入框標籤：Select model 勾選了 Auto，下方是簡短的 Choose model 清單，底部是 Run mode。](/images/build/choose-model-1.webp)

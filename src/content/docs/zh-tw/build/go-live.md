@@ -14,7 +14,7 @@ sidebar:
 
 ![The Cozy Coffee Table 的 Publish your agent 對話框，顯示三個步驟，App 列為 Not live yet。](/images/build/go-live-2.webp)
 
-接著開啟 **Console** 和 **Deployments**。它會顯示帶有日期的 **Live since**、每個 App 的網址、複製一則簡短邀請訊息（附上每個 App 的網址，**Access** 設為 **Learners only** 時還包含加入連結）的 **Copy invitation**，以及 **Versions**，也就是你發布過的每個版本的清單。目前的版本標示為 **Live**。
+接著開啟 **Console** 和 **Deployments**。它會顯示帶有日期的 **Live since**、每個 App 的網址、複製一則簡短邀請訊息（附上每個 App 的網址，**Access** 設為 **Private** 時還包含加入連結）的 **Copy invitation**，以及 **Versions**，也就是你發布過的每個版本的清單。目前的版本標示為 **Live**。
 
 ![第一次 Publish 之後的 Console → Deployments：Live since 日期、The Cozy Coffee Table 的網址，以及一個標示為 Live 的版本。](/images/build/go-live-1.webp)
 
@@ -24,7 +24,7 @@ sidebar:
 - 如果檢查在某個 App 發現問題，AI 可以自己修好並再次發布。如果它需要你提供某樣東西，例如一個值，狀態會顯示 **Publishing waits for you.**
 - Publish 會保留你的資料與學習者的進度，而且絕不會開啟新的 session。訂位與其他上線的紀錄都會保留。如果更新會移除資料，例如新版本不再有的資料表或欄位，Publish 對話框會在你發布之前先提出警告，以這種方式移除的資料無法復原。
 - 發布之後，Preview 繼續作為你的草稿。之後的變更在你再次發布之前，不會到達線上網站。
-- 誰可以開啟網站，**Anyone with the link** 或 **Learners only**，是 Agent 的設定。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
+- 誰可以開啟網站，**Anyone with the link** 或 **Private**，是 Agent 的設定。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
 
 ## 回復到較早的版本
 
@@ -48,7 +48,7 @@ sidebar:
 ## 注意事項
 
 - 只有擁有者能 **Publish**、**Unpublish** 和放回版本；擁有者和編輯者都能 **Roll back**。編輯者和檢視者可以看到 **Deployments**。
-- 要從空白資料重新開始，請使用 **Console** → **Sessions** 中的 **Start a new session**。Publish 絕不會那樣做。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
+- 要從空白資料重新開始，請使用 **Console** → **Deployments** 中的 **Reset production data**。Publish 絕不會那樣做。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
 - 要讓網站使用你自己的網址，見 [網域](/zh-tw/build/domains/)。
 
 下一步：[網域](/zh-tw/build/domains/)。

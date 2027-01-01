@@ -30,7 +30,7 @@ Après une modification ultérieure, le bouton affiche de nouveau **Publier**. L
 
 ## Partager le lien
 
-Envoyez l'adresse de la carte à toute personne que vous voulez voir essayer l'app. Vous la retrouvez dans la Console, sous **Deployments**. Elle montre **Live since** avec la date et l'heure, avec **Unpublish** à côté, puis l'adresse en ligne de chaque App et **Copy invitation**, qui copie un court message d'invitation avec l'adresse de chaque App (plus le lien d'inscription quand **Access** est sur **Learners only**), à coller. Sous **Versions**, la version en ligne est marquée **Live**.
+Envoyez l'adresse de la carte à toute personne que vous voulez voir essayer l'app. Vous la retrouvez dans la Console, sous **Deployments**. Elle montre **Live since** avec la date et l'heure, avec **Unpublish** à côté, puis l'adresse en ligne de chaque App et **Copy invitation**, qui copie un court message d'invitation avec l'adresse de chaque App (plus le lien d'inscription quand **Access** est sur **Private**), à coller. Sous **Versions**, la version en ligne est marquée **Live**.
 
 ![Console, Deployments, après Publish : Live since 16 Oct 2026, 8:13 pm avec Unpublish, l'adresse en ligne de Three Day Strength, Copy invitation, et Versions avec la version en ligne marquée Live.](/images/agent/publish-and-share-2.webp)
 
@@ -38,12 +38,12 @@ Toute personne qui ouvre le lien voit l'App. Pour garder des enregistrements d'e
 
 ## Choisir qui peut l'ouvrir
 
-Ouvrez **Console**, puis **Settings**. **Access** est sous **Collaborators**. Seul le propriétaire peut le changer. Les changements s'appliquent aussitôt et ne touchent jamais aux données.
+Ouvrez **Console**, puis **People**. **Access** est sous **Collaborators**. Seul le propriétaire peut le changer. Les changements s'appliquent aussitôt et ne touchent jamais aux données.
 
 - **Anyone with the link** laisse toute personne ayant l'adresse ouvrir l'app. C'est celui qui est sélectionné pour **Health & fitness**.
-- **Learners only** ne laisse l'ouvrir qu'aux apprenants qui ont rejoint avec le lien d'inscription, et aux collaborateurs de l'agent. Les domaines personnalisés ne sont pas servis dans ce mode. Quand il est choisi, **Copy invitation** inclut aussi le lien d'inscription que les apprenants utilisent en premier.
+- **Private** ne laisse l'ouvrir qu'à vous, aux collaborateurs de l'agent et aux personnes qui ont rejoint avec le lien d'inscription, une fois connectés. Les domaines personnalisés ne sont pas servis dans ce mode. Quand il est choisi, **Copy invitation** inclut aussi le lien d'inscription que les apprenants utilisent en premier.
 
-![Console, Settings : la carte Collaborators avec Manage collaborators, et Access avec Anyone with the link sélectionné et Learners only en dessous.](/images/agent/publish-and-share-3.webp)
+![Console, People : la carte Collaborators avec Manage collaborators, et Access avec Anyone with the link sélectionné et Private en dessous.](/images/agent/publish-and-share-3.webp)
 
 ## Publier des changements plus tard
 
@@ -51,9 +51,9 @@ Quand vous modifiez l'app et publiez de nouveau, la boîte de dialogue s'appelle
 
 ## Démarrer une nouvelle session
 
-**Start a new session** est une page blanche, par exemple pour un nouveau groupe de personnes. Seul le propriétaire peut le faire. Ouvrez **Console**, puis **Sessions**, et cliquez sur **Start a new session**. La boîte de dialogue demande « Start a new session? » et explique qu'elle efface les données de chaque App et la progression de chaque apprenant. Les membres, les rôles et les noms restent. Cliquez sur **Clear and start again** pour continuer, ou sur **Cancel**.
+**Reset production data** est une page blanche, par exemple pour un nouveau groupe de personnes. Seul le propriétaire peut le faire. Ouvrez **Console**, puis **Deployments**, et cliquez sur **Reset production data**. La boîte de dialogue demande « Reset production data? » et explique qu'elle efface les données de chaque App et la progression de chaque apprenant. Les membres, les rôles et les noms restent. Cliquez sur **Clear and start again** pour continuer, ou sur **Cancel**.
 
-Publier ne fait jamais cela. Si le bouton est grisé, la page dit « There is no session to clear yet. » Si l'agent est encore en construction, arrêtez la construction ou attendez qu'elle se termine d'abord.
+Publier ne fait jamais cela. Si le bouton est grisé, la page dit « There is no production data to reset yet. » Si l'agent est encore en construction, arrêtez la construction ou attendez qu'elle se termine d'abord.
 
 ## À savoir
 

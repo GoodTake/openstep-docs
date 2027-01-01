@@ -8,9 +8,9 @@ sidebar:
 The Marketplace lists ready-made agents. Each one is made for a kind of job: it asks you what it needs, plans, and builds the app for you. You pick one, say what you have in mind, and you get your own agent. Every page in this section follows one example, **Health & fitness**, which became an agent named Three Day Strength.
 
 1. Click **Marketplace** in the left rail. The page is called **Agent marketplace**: "Choose a product to create your own agent. Continue existing work from My agents."
-2. Browse the cards. **All agents** shows every one, and **By OpenStep** shows the ones OpenStep makes. To look for one, type in **Search agents…**. Each card has a picture, a name and category, a line about what it builds, and **Use this agent →**. The **Health & fitness** card says: "Training plan, workout log, weight and measurements."
+2. Browse the cards. **All agents** shows every one, and **Official** shows the ones OpenStep makes. To look for one, type in **Search agents…**. Each card has a picture, a name and category, a line about what it builds, and **Use this agent →**. **View sample** opens a finished one, so you can see what you would get. The **Health & fitness** card says: "Ready-to-use plans, progress logs…"
 
-   ![The Agent marketplace page with a grid of agent cards, including Health & fitness with its Use this agent button.](/images/agent/pick-agent-1.webp)
+   ![The Agent marketplace page with the cards of Health & fitness and Learning plan, each with View sample and Use this agent.](/images/agent/pick-agent-1.webp)
 
 3. Click **Use this agent →** on **Health & fitness**. **New agent** opens with that agent already picked under **Based on**.
 4. Write your first message in the box that says **Describe an app, a learning experience, or your next idea…**. The more you say here, the fewer questions the agent has to ask. For example: *I want to get stronger. I can train 3 days a week at the gym, about 45 minutes each time.*

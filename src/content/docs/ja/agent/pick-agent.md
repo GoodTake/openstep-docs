@@ -8,9 +8,9 @@ sidebar:
 Marketplace には、用意された agent が並んでいます。それぞれが特定の種類の仕事のために作られていて、必要なことを質問し、計画を立て、あなたに代わってアプリを作ります。1 つ選んで、考えていることを伝えると、自分の agent ができます。このセクションのどのページも、1 つの例 **Health & fitness** をたどります。これは Three Day Strength という名前の agent になりました。
 
 1. 左レールの **Marketplace** をクリックします。ページの名前は **Agent marketplace** で、「Choose a product to create your own agent. Continue existing work from My agents.」と表示されます。
-2. カードを見ていきます。**All agents** はすべてを、**By OpenStep** は OpenStep が作ったものを表示します。探すときは **Search agents…** に入力します。各カードには、画像、名前とカテゴリー、何を作るかの 1 行、**Use this agent →** があります。**Health & fitness** のカードには「Training plan, workout log, weight and measurements.」と書かれています。
+2. カードを見ていきます。**All agents** はすべてを、**Official** は OpenStep が作ったものを表示します。探すときは **Search agents…** に入力します。各カードには、画像、名前とカテゴリー、何を作るかの 1 行、**Use this agent →** があります。**View sample** を開くと、完成品を見て、何ができるかを確かめられます。**Health & fitness** のカードには「Ready-to-use plans, progress logs…」と書かれています。
 
-   ![Agent marketplace ページ。agent のカードが並び、Use this agent ボタン付きの Health & fitness も見える。](/images/agent/pick-agent-1.webp)
+   ![Agent marketplace ページ。Health & fitness と Learning plan のカードに、View sample と Use this agent のボタンがある。](/images/agent/pick-agent-1.webp)
 
 3. **Health & fitness** の **Use this agent →** をクリックします。**New agent** が開き、**Based on** にその agent がすでに選ばれています。
 4. **Describe an app, a learning experience, or your next idea…** と書かれたボックスに、最初のメッセージを書きます。ここで多く伝えるほど、agent が聞く質問は少なくなります。たとえば、*筋力をつけたい。週 3 日ジムでトレーニングでき、1 回あたり約 45 分。*

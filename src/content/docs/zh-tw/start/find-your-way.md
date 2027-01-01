@@ -7,18 +7,18 @@ sidebar:
 
 登入後你會進入 **Home**。左側欄在每個頁面都有，所以你可以從那裡前往任何地方。
 
-![左邊是左側欄的 Home：New agent、Home、Marketplace、My agents、Campus Earth、Members、Settings、最近的 Agent，以及底部的餘額。](/images/start/find-your-way-1.webp)
+![左側欄和 New agent 頁面：Practice 和 Build、工作區切換器、New agent、Home、Marketplace、My agents、Members 和 Settings。](/images/start/find-your-way-1.webp)
 
 ## 左側欄
 
 由上到下：
 
+- **Practice** 和 **Build**：OpenStep 的兩邊。這一頁說的是 **Build**，你在這裡做自己的 Agent。**Practice** 有可以直接使用的練習和 Agent；你加入的練習，例如受邀參加的課程，在那邊的 **My agents** 裡。
 - 工作區切換器（一開始是 **Personal**）：你目前所在的工作區。你的 Agent 屬於某個工作區。
 - **+ New agent**：開啟 **New agent**，在那裡建立 Agent。見 [建立你的第一個 Agent](/zh-tw/start/create-agent/)。
 - **Home**：你的起始頁（見下文）。
 - **Marketplace**：可以直接拿來起步的現成 Agent。見 [從 Marketplace 挑選 Agent](/zh-tw/agent/pick-agent/)。
 - **My agents**：你擁有或協作的所有 Agent，最近有動作的排在最前面。可以依狀態篩選，例如 **Building** 或 **Live**。見 [管理你的 Agent](/zh-tw/agent/manage-agents/)。
-- **Campus Earth**：你加入的學習體驗，例如受邀參加的課程。你自己的 Agent 仍在 **My agents**。
 - **Members**（在 **WORKSPACE** 底下）：在這個工作區協作的人，以及 **Invite member**。見 [與他人協作](/zh-tw/agent/work-with-others/)。
 - **Settings**（在 **WORKSPACE** 底下）：工作區名稱、已授權使用 OpenStep CLI 的裝置，以及所有權轉移。
 - **RECENT AGENTS**：你最近的 Agent，從左側欄點一下就能進入。
@@ -44,6 +44,6 @@ sidebar:
 ## 注意事項
 
 - 在 Agent 的工作頁，左側欄會收合成圖示，讓對話與 App 有更多空間。
-- 你建立的所有東西都在 **My agents**。你加入的課程則在 **Campus Earth**。
+- 你建立的所有東西都在 **My agents**。你加入的課程在 **Practice** 的 **My agents** 裡。
 
 下一步：[從 Marketplace 挑選 Agent](/zh-tw/agent/pick-agent/)，或 [建立網站](/zh-tw/build/start-website/)。

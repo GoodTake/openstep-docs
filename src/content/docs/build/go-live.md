@@ -14,7 +14,7 @@ sidebar:
 
 ![The Publish your agent dialog for The Cozy Coffee Table, with its three steps and the App listed as Not live yet.](/images/build/go-live-2.webp)
 
-Then open **Console** and **Deployments**. It shows **Live since** with the date, the address of each App, **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Learners only**), and **Versions**, a list of every version you have published. The current one is marked **Live**.
+Then open **Console** and **Deployments**. It shows **Live since** with the date, the address of each App, **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Private**), and **Versions**, a list of every version you have published. The current one is marked **Live**.
 
 ![Console → Deployments after the first Publish: Live since the date, the address of The Cozy Coffee Table, and one version marked Live.](/images/build/go-live-1.webp)
 
@@ -24,7 +24,7 @@ Then open **Console** and **Deployments**. It shows **Live since** with the date
 - If the check finds a problem in an App, the AI can fix it and publish again by itself. If it needs something from you, such as a value, the status says **Publishing waits for you.**
 - Publish keeps your data and learner progress, and never starts a new session. Bookings and other live records stay. If an update would remove data, for example a table or field the new version no longer has, the Publish dialog warns you before you publish, and data removed that way cannot be brought back.
 - After you publish, Preview carries on as your draft. Later changes do not reach the live site until you publish again.
-- Who may open the site, **Anyone with the link** or **Learners only**, is a setting of the agent. See [Publish and share](/agent/publish-and-share/).
+- Who may open the site, **Anyone with the link** or **Private**, is a setting of the agent. See [Publish and share](/agent/publish-and-share/).
 
 ## Roll back to an earlier version
 
@@ -48,7 +48,7 @@ While the site is offline, **Deployments** says **This agent is offline. Its dat
 ## Good to know
 
 - Only the owner can **Publish**, **Unpublish** and put a version back; the owner and editors can **Roll back**. Editors and viewers can see **Deployments**.
-- To start over with empty data, use **Start a new session** in **Console** → **Sessions**. Publish never does that. See [Publish and share](/agent/publish-and-share/).
+- To start over with empty data, use **Reset production data** in **Console** → **Deployments**. Publish never does that. See [Publish and share](/agent/publish-and-share/).
 - To give the site your own address, see [Domains](/build/domains/).
 
 Next: [Domains](/build/domains/).

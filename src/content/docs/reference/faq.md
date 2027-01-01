@@ -21,7 +21,7 @@ That is by design. **Brainstorm** asks questions and drafts a plan, and it build
 **Preview** is your draft, the app as it is right now, before anyone else can open it. **Publish** puts every App of the agent live together, at addresses other people can open. See [Preview your site](/build/preview/) and [Go live](/build/go-live/).
 
 **How do I let other people try my app?**  
-Publish the agent, then send them the address. You choose who can open it, anyone with the link or only learners, in **Console**, **Settings**, **Access**. See [Publish and share](/agent/publish-and-share/).
+Publish the agent, then send them the address. You choose who can open it, anyone with the link or only learners, in **Console**, **People**, **Access**. See [Publish and share](/agent/publish-and-share/).
 
 **Can I take payment in another currency?**  
 No. In-app payment is SSU only. See [What is SSU](/account/what-is-ssu/).

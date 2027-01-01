@@ -343,7 +343,7 @@ try {
 - L'utilisateur ne confirme pas chaque paiement : affichez le prix sur la page avant qu'il utilise l'action.
 - Un nouvel envoi avec le même `idempotencyKey` ne fait rien payer de nouveau et renvoie le même `chargeId`. Réutiliser une clé pour un autre montant, une autre action ou un autre utilisateur échoue avec `idempotency_key_reused`.
 - `unknown_wallet` signifie que le wallet n'a pas de compte OpenStep : demandez à l'utilisateur de se connecter à OpenStep et de faire un Top up. `invalid_request` signifie qu'une valeur manque ou est incorrecte, par exemple quand aucun wallet d'utilisateur connecté n'accompagne la requête.
-- Le wallet n'arrive à votre serveur que si l'utilisateur est connecté (voir Connexion par wallet plus haut). Dans Preview, il n'est envoyé que si l'accès de l'agent est **Learners only** ou si l'agent a des rôles et des missions. Sous `openstep dev`, le paiement est pris sur votre propre wallet.
+- Le wallet n'arrive à votre serveur que si l'utilisateur est connecté (voir Connexion par wallet plus haut). Dans Preview, il n'est envoyé que si l'accès de l'agent est **Private** ou si l'agent a des rôles et des missions. Sous `openstep dev`, le paiement est pris sur votre propre wallet.
 - Le paiement apparaît sur la page Billing de l'utilisateur avec le nom de l'agent et l'action. OpenStep partage le revenu avec le partenaire de cours, qui voit chaque paiement sur la page **Partner earnings**.
 
 ### Données
@@ -417,7 +417,7 @@ openstep status <operation-id>
 
 Avant la première publication, définissez, en tant que propriétaire de l'agent, les valeurs de production que lit votre code. Publish construit vos pages avec `npm ci` et `npm run build`, démarre `functions/server.js`, vérifie que `GET /health` répond avec un statut 2xx ou 3xx dans les 30 secondes, puis met l'App en ligne. Voir [Push et publication](/fr/cli/push-publish/).
 
-L'adresse en ligne de l'App est `https://app-<id>.openstep.academy`, où `<id>` est le `projectId` que `openstep apps list` affiche pour l'App. Elle répond une fois la première publication terminée ; avant cela, elle indique que l'App n'est pas publiée. Sur la page de travail, **Console** → **Domains** affiche la même adresse. Voir [Domaines](/fr/build/domains/).
+L'adresse en ligne de l'App est `https://app-<id>.openstep.academy`, où `<id>` est le `projectId` que `openstep apps list` affiche pour l'App. Elle répond une fois la première publication terminée ; avant cela, elle indique que l'App n'est pas publiée. Sur la page de travail, **Console** → **Deployments** → **Domains** affiche la même adresse. Voir [Domaines](/fr/build/domains/).
 
 ## À savoir
 

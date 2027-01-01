@@ -8,7 +8,7 @@ sidebar:
 L'IA peut utiliser différents modèles. Par défaut, **Auto** choisit le meilleur pour chaque demande, et pour la plupart des sites, cela suffit. Si vous préférez choisir, vous pouvez sélectionner un modèle nommé dans le même menu que celui du mode.
 
 1. Cliquez sur la puce en bas de la zone de chat, par exemple **Auto · Build**. Sur **New agent** et **Home**, le contrôle de modèle **Auto** se trouve à côté de la bascule **Build** / **Brainstorm**.
-2. Sous **Select model** (**Choose how STEPS routes this turn**), laissez **Auto** (**Best model for each request**) sélectionné, ou regardez sous **Choose model** (**Pick a model for this run**) et cliquez sur un modèle dans la liste.
+2. Sous **Select model** (**Choose how the platform routes this turn**), laissez **Auto** (**Best model for each request**) sélectionné, ou regardez sous **Choose model** (**Pick a model for this run**) et cliquez sur un modèle dans la liste.
 3. Envoyez votre message. Il s'exécute avec le modèle qu'affiche maintenant la puce.
 
 ![La puce de la zone de chat ouverte : Select model avec Auto coché, une courte liste Choose model en dessous, et Run mode en bas.](/images/build/choose-model-1.webp)

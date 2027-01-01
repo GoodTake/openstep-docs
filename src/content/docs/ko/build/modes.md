@@ -8,7 +8,7 @@ sidebar:
 보내는 모든 메시지는 두 모드 중 하나로 실행됩니다. **Build**는 사이트를 바로 바꿉니다. **Brainstorm**은 먼저 질문하고 계획을 만듭니다. 모드는 **New agent**의 **Build** / **Brainstorm** 토글로 고르고, 이후에는 채팅 상자의 칩으로 바꿉니다.
 
 1. 채팅 상자 아래쪽의 칩을 클릭합니다. 칩에는 모델과 모드가 표시됩니다(예: **Auto · Build**).
-2. **Run mode<strong>(</strong>Choose how the agent works**) 아래에서 **Build<strong>(</strong>Changes it directly.**) 또는 **Brainstorm<strong>(</strong>Asks, plans, then builds task by task.**)을 고릅니다.
+2. **Run mode**(**Choose how the agent works**) 아래에서 **Build**(**Changes it directly.**) 또는 **Brainstorm**(**Asks, plans, then builds task by task.**)을 고릅니다.
 3. 메시지를 보냅니다. 상자 안의 안내 문구는 모드에 따라 달라집니다. **Build**에서는 **Tell me what you want to build**, **Brainstorm**에서는 **Describe it — I'll ask a few questions first**가 나옵니다.
 
 ![열린 채팅 상자의 칩: Select model 아래에 Auto, 그 아래에 Choose model, 그다음 Run mode에 Build가 선택되어 있고 그 아래에 Brainstorm.](/images/build/modes-1.webp)

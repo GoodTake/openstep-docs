@@ -17,11 +17,11 @@ sidebar:
 
    ![絞り込みのタブと agent のカードのグリッドがある My agents ページ。Building と表示された Three Day Strength も含まれる。](/images/agent/manage-agents-1.webp)
 
-ほかの人があなたに共有した agent も、あなたのアクセスレベル付きでここに表示されます。参加した学習体験は **Campus Earth** に残ります。
+ほかの人があなたに共有した agent も、あなたのアクセスレベル付きでここに表示されます。参加した演習やコースは、**Practice** の **My agents** にあります。
 
 ## 1 つの agent を変更する
 
-agent を開き、ヘッダーの **Console**、**Settings** の順にクリックします。
+agent を開き、ヘッダーの **Console** をクリックします。以下の項目はすべて、最初に開く **Overview** にあります。
 
 - 名前の変更。**Display** の下で **Agent name** を変更し、**Save changes** をクリックします。ここでは **Avatar** の色と **Card image** も選べ、**Upload image** か **Generate** が使えます。**Language** と **Tone** は agent の書き方と話し方を変え、次に構築するときに反映されます。名前を変更できるのは、オーナーとエディターです。
 - **Duplicate agent**。**Ownership and workspace** の下で **Duplicate agent** をクリックします。すべての App のコードのコピーを持つ新しい agent ができるので、元の agent に触れずに変更できます。データ、値、シークレットは元の agent に残ります。ボタンの横のボックスには`<agent name> (copy)`が入っています。ほかの名前にしたいときは、そこに入力します。
@@ -29,7 +29,7 @@ agent を開き、ヘッダーの **Console**、**Settings** の順にクリッ�
 - **Transfer ownership**。**Choose a collaborator** と書かれたメニューを開いて人を選び、**Transfer ownership** をクリックして、**Transfer** で確定します。あなたはエディターとして agent に残り、公開、誰が開けるかの変更、削除ができるのは新しいオーナーだけになります。譲渡するには、agent に共同作業者がいる必要があります。[他の人と作業する](/ja/agent/work-with-others/) を参照してください。
 - **Delete agent**。一番下の **Danger zone** で **Delete agent** をクリックします。ダイアログ **Delete agent permanently** は、agent、そのファイル、会話、すべての App とそのデータが削除され、元に戻せないことを知らせます。確認のために agent の名前を入力し、**Delete agent** をクリックします。
 
-agent の複製、移動、譲渡、削除ができるのは、オーナーだけです。**Access** と共同作業者の一覧も同じページにあり、こちらもオーナー専用です。[公開と共有](/ja/agent/publish-and-share/) を参照してください。
+agent の複製、移動、譲渡、削除ができるのは、オーナーだけです。**Access** と共同作業者の一覧は **People** にあり、こちらもオーナー専用です。[公開と共有](/ja/agent/publish-and-share/) を参照してください。
 
 ## ワークスペースの設定
 

@@ -17,11 +17,11 @@ sidebar:
 
    ![My agents 頁面，有篩選分頁和一格格的 Agent 卡片，其中 Three Day Strength 標示為 Building。](/images/agent/manage-agents-1.webp)
 
-別人與你分享的 Agent 也會出現在這裡，並附上你的存取等級。你加入的學習體驗則留在 **Campus Earth**。
+別人與你分享的 Agent 也會出現在這裡，並附上你的存取等級。你加入的練習和課程在 **Practice** 的 **My agents** 裡。
 
 ## 變更單一 Agent
 
-開啟 Agent，點選標題列的 **Console**，再點選 **Settings**。
+開啟 Agent，點選標題列的 **Console**。下面各項都在最先打開的 **Overview** 裡。
 
 - 重新命名。在 **Display** 底下，變更 **Agent name** 並點選 **Save changes**。你也可以在這裡挑選 **Avatar** 顏色和 **Card image**，用 **Upload image** 或 **Generate**。**Language** 和 **Tone** 會改變 Agent 寫作與說話的方式，並在它下次建造時生效。擁有者和編輯者都可以重新命名。
 - **Duplicate agent**。在 **Ownership and workspace** 底下，點選 **Duplicate agent**。你會得到一個新的 Agent，帶有每個 App 的程式碼副本，可以任意修改而不動到原本的 Agent。資料、值和機密值會留在原本的 Agent。按鈕旁邊的框會建議`<agent name> (copy)`；如果想自己取名，請在那裡輸入其他名稱。
@@ -29,7 +29,7 @@ sidebar:
 - **Transfer ownership**。開啟寫著 **Choose a collaborator** 的選單，挑選那個人，點選 **Transfer ownership**，再用 **Transfer** 確認。你仍留在這個 Agent 上，成為編輯者，而且只有新的擁有者能發布它、變更誰可以開啟它或刪除它。Agent 要先有協作者，你才能轉移它。見 [與他人協作](/zh-tw/agent/work-with-others/)。
 - **Delete agent**。在底部的 **Danger zone** 底下，點選 **Delete agent**。**Delete agent permanently** 對話框會說明，這會移除 Agent、它的檔案、它的對話、每個 App 及其資料，而且無法復原。輸入 Agent 的名稱確認，再點選 **Delete agent**。
 
-只有擁有者能複製、移動、轉移或刪除 Agent。**Access** 和協作者清單在同一頁，也只限擁有者使用。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
+只有擁有者能複製、移動、轉移或刪除 Agent。**Access** 和協作者清單在 **People**，也只限擁有者使用。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
 
 ## 工作區設定
 

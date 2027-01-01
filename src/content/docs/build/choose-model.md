@@ -8,7 +8,7 @@ sidebar:
 The AI can use different models. By default **Auto** picks the best one for each request, and for most sites that is all you need. If you would rather choose, you can pick a named model from the same menu that holds the mode.
 
 1. Click the chip at the bottom of the chat box, for example **Auto · Build**. On **New agent** and **Home**, the model control **Auto** sits next to the **Build** / **Brainstorm** toggle.
-2. Under **Select model** (**Choose how STEPS routes this turn**), leave **Auto** (**Best model for each request**) selected, or look under **Choose model** (**Pick a model for this run**) and click a model in the list.
+2. Under **Select model** (**Choose how the platform routes this turn**), leave **Auto** (**Best model for each request**) selected, or look under **Choose model** (**Pick a model for this run**) and click a model in the list.
 3. Send your message. It runs with the model the chip now shows.
 
 ![The chip in the chat box opened: Select model with Auto ticked, a short Choose model list beneath it, and Run mode at the bottom.](/images/build/choose-model-1.webp)

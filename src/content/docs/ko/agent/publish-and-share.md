@@ -30,7 +30,7 @@ sidebar:
 
 ## 링크 공유하기
 
-카드의 주소를 앱을 써 보게 하고 싶은 누구에게나 보내세요. Console의 **Deployments**에서 다시 찾을 수 있습니다. 날짜와 시간이 있는 **Live since**와 그 옆의 **Unpublish<strong>, 각 앱의 라이브 주소, 그리고 각 앱의 주소(</strong>Access**가 **Learners only**일 때는 참여 링크도)가 담긴 짧은 초대 메시지를 복사해 붙여 넣을 수 있게 해 주는 **Copy invitation**이 표시됩니다. **Versions** 아래에서는 라이브 중인 버전에 **Live** 표시가 붙습니다.
+카드의 주소를 앱을 써 보게 하고 싶은 누구에게나 보내세요. Console의 **Deployments**에서 다시 찾을 수 있습니다. 날짜와 시간이 있는 **Live since**와 그 옆의 **Unpublish**, 각 앱의 라이브 주소, 그리고 각 앱의 주소(**Access**가 **Private**일 때는 참여 링크도)가 담긴 짧은 초대 메시지를 복사해 붙여 넣을 수 있게 해 주는 **Copy invitation**이 표시됩니다. **Versions** 아래에서는 라이브 중인 버전에 **Live** 표시가 붙습니다.
 
 ![Publish 이후의 Console, Deployments: 16 Oct 2026, 8:13 pm의 Live since와 Unpublish, Three Day Strength의 라이브 주소, Copy invitation, 그리고 라이브 버전에 Live가 표시된 Versions.](/images/agent/publish-and-share-2.webp)
 
@@ -38,12 +38,12 @@ sidebar:
 
 ## 열 수 있는 사람 정하기
 
-**Console**을 열고 **Settings**를 엽니다. **Access**는 **Collaborators** 아래에 있습니다. 소유자만 바꿀 수 있습니다. 변경은 즉시 적용되며 데이터에는 영향을 주지 않습니다.
+**Console**을 열고 **People**을 엽니다. **Access**는 **Collaborators** 아래에 있습니다. 소유자만 바꿀 수 있습니다. 변경은 즉시 적용되며 데이터에는 영향을 주지 않습니다.
 
 - **Anyone with the link**는 주소를 아는 누구나 앱을 열 수 있게 합니다. **Health & fitness**에서 선택되어 있는 설정입니다.
-- **Learners only**는 참여 링크로 들어온 학습자와 Agent의 협업자만 열 수 있게 합니다. 이 모드에서는 커스텀 도메인이 제공되지 않습니다. 이 설정을 선택하면 **Copy invitation**에 학습자가 먼저 사용하는 참여 링크도 포함됩니다.
+- **Private**는 나, Agent의 협업자, 참여 링크로 들어온 사람만 로그인한 뒤 열 수 있게 합니다. 이 모드에서는 커스텀 도메인이 제공되지 않습니다. 이 설정을 선택하면 **Copy invitation**에 학습자가 먼저 사용하는 참여 링크도 포함됩니다.
 
-![Console, Settings: Manage collaborators가 있는 Collaborators 카드, 그리고 Anyone with the link가 선택되고 그 아래에 Learners only가 있는 Access.](/images/agent/publish-and-share-3.webp)
+![Console, People: Manage collaborators가 있는 Collaborators 카드, 그리고 Anyone with the link가 선택되고 그 아래에 Private가 있는 Access.](/images/agent/publish-and-share-3.webp)
 
 ## 나중에 변경 게시하기
 
@@ -51,9 +51,9 @@ sidebar:
 
 ## 새 세션 시작하기
 
-**Start a new session**은 예를 들어 새로운 그룹을 위해 깨끗한 상태로 돌아가는 기능입니다. 소유자만 할 수 있습니다. **Console**을 열고 **Sessions**를 연 뒤 **Start a new session**을 클릭합니다. 대화 상자에 “Start a new session?”이라는 질문이 나오고, 모든 앱의 데이터와 모든 학습자의 진행 상황을 지운다는 설명이 있습니다. 멤버, 역할, 이름은 유지됩니다. 진행하려면 **Clear and start again**을 클릭하고, 취소하려면 **Cancel**을 클릭합니다.
+**Reset production data**은 예를 들어 새로운 그룹을 위해 깨끗한 상태로 돌아가는 기능입니다. 소유자만 할 수 있습니다. **Console**을 열고 **Deployments**를 연 뒤 **Reset production data**을 클릭합니다. 대화 상자에 “Reset production data?”이라는 질문이 나오고, 모든 앱의 데이터와 모든 학습자의 진행 상황을 지운다는 설명이 있습니다. 멤버, 역할, 이름은 유지됩니다. 진행하려면 **Clear and start again**을 클릭하고, 취소하려면 **Cancel**을 클릭합니다.
 
-게시는 절대 이렇게 하지 않습니다. 버튼이 회색으로 비활성화되어 있으면 페이지에 “There is no session to clear yet.”라고 나옵니다. Agent가 아직 빌드 중이면 먼저 빌드를 중지하거나 끝나기를 기다리세요.
+게시는 절대 이렇게 하지 않습니다. 버튼이 회색으로 비활성화되어 있으면 페이지에 “There is no production data to reset yet.”라고 나옵니다. Agent가 아직 빌드 중이면 먼저 빌드를 중지하거나 끝나기를 기다리세요.
 
 ## 알아 두기
 

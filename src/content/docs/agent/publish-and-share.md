@@ -30,7 +30,7 @@ After a later change, the button says **Publish** again. Visitors see nothing of
 
 ## Share the link
 
-Send the address from the card to anyone you want to try the app. You can find it again in the Console, under **Deployments**. It shows **Live since** with the date and time, with **Unpublish** beside it, then each App's live address and **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Learners only**), for you to paste. Under **Versions**, the version that is live is marked **Live**.
+Send the address from the card to anyone you want to try the app. You can find it again in the Console, under **Deployments**. It shows **Live since** with the date and time, with **Unpublish** beside it, then each App's live address and **Copy invitation**, which copies a short invitation message with each App's address (plus the join link when **Access** is **Private**), for you to paste. Under **Versions**, the version that is live is marked **Live**.
 
 ![Console, Deployments, after Publish: Live since 16 Oct 2026, 8:13 pm with Unpublish, the live address of Three Day Strength, Copy invitation, and Versions with the live version marked Live.](/images/agent/publish-and-share-2.webp)
 
@@ -38,22 +38,22 @@ Anyone who opens the link sees the App. To keep logs of workouts, weight and mea
 
 ## Choose who can open it
 
-Open **Console**, then **Settings**. **Access** is below **Collaborators**. Only the owner can change it. Changes apply at once and never touch data.
+Open **Console**, then **People**. **Access** is below **Collaborators**. Only the owner can change it. Changes apply at once and never touch data.
 
 - **Anyone with the link** lets anyone with the address open the app. It is the one selected for **Health & fitness**.
-- **Learners only** lets only the learners who joined with the join link, and the agent's collaborators, open it. Custom domains are not served in this mode. With it chosen, **Copy invitation** also includes the join link that learners use first.
+- **Private** lets only you, the agent's collaborators and the people who joined with the join link open it, after signing in. Custom domains are not served in this mode. With it chosen, **Copy invitation** also includes the join link that learners use first.
 
-![Console, Settings: the Collaborators card with Manage collaborators, and Access with Anyone with the link selected and Learners only below it.](/images/agent/publish-and-share-3.webp)
+![Console, People: the Collaborators card with Manage collaborators, and Access with Anyone with the link selected and Private below it.](/images/agent/publish-and-share-3.webp)
 
 ## Publish changes later
 
 When you change the app and publish again, the dialog is called **Publish your changes**. In **Deployments**, each App says what changed: **No changes**, **Code changed** or **Live values changed**. Publishing keeps your data and learner progress, and never starts a new session. If an update would remove data, for example a table or field the new version no longer has, the Publish dialog says "This version may remove data from …" before you click **Publish**, and data removed that way cannot be brought back. To go back to an earlier version, take the app offline, or put it back, see [Go live](/build/go-live/). To add your own address, see [Domains](/build/domains/).
 
-## Start a new session
+## Reset production data
 
-**Start a new session** is a clean slate, for example for a new group of people. Only the owner can do it. Open **Console**, then **Sessions**, and click **Start a new session**. The dialog asks "Start a new session?" and explains that it clears the data in every App and every learner's progress. Members, roles and names stay. Click **Clear and start again** to go ahead, or **Cancel**.
+**Reset production data** is a clean slate, for example for a new group of people. Only the owner can do it. Open **Console**, then **Deployments**, and click **Reset production data**. The dialog asks "Reset production data?" and explains that it clears the data in every App and every learner's progress. Members, roles and names stay. Click **Clear and start again** to go ahead, or **Cancel**.
 
-Publishing never does this. If the button is greyed out, the page says "There is no session to clear yet." If the agent is still building, stop the build or wait for it to finish first.
+Publishing never does this. If the button is greyed out, the page says "There is no production data to reset yet." If the agent is still building, stop the build or wait for it to finish first.
 
 ## Good to know
 

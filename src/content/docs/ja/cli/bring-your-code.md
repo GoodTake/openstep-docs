@@ -343,7 +343,7 @@ try {
 - 課金のたびにユーザーへ確認は求めません。ユーザーがその操作を使う前に、ページに価格を表示してください。
 - 同じ `idempotencyKey` で再度送っても新たな課金はされず、同じ `chargeId` が返ります。同じキーを別の金額、操作、ユーザーに使うと `idempotency_key_reused` で失敗します。
 - `unknown_wallet` は、そのウォレットに OpenStep アカウントがないことを意味します。ユーザーに OpenStep へのサインインと Top up を頼んでください。`invalid_request` は値が欠けているか正しくないことを意味します。たとえば、サインインしたユーザーのウォレットがリクエストに含まれていない場合です。
-- ウォレットがサーバーに届くのは、ユーザーがサインインしているときだけです（上の「ウォレットでのサインイン」を参照）。Preview では、agent のアクセスが **Learners only** のとき、または agent にロールとミッションがあるときだけ送られます。`openstep dev` では、自分のウォレットから課金されます。
+- ウォレットがサーバーに届くのは、ユーザーがサインインしているときだけです（上の「ウォレットでのサインイン」を参照）。Preview では、agent のアクセスが **Private** のとき、または agent にロールとミッションがあるときだけ送られます。`openstep dev` では、自分のウォレットから課金されます。
 - 課金はユーザーの Billing ページに、agent の名前と操作名で表示されます。OpenStep は収益をコースパートナーと分け合い、パートナーは **Partner earnings** ページで各課金を確認できます。
 
 ### データ
@@ -417,7 +417,7 @@ openstep status <operation-id>
 
 最初の Publish の前に、agent のオーナーとして、コードが読む本番の値を設定してください。Publish は `npm ci` と `npm run build` でページをビルドし、`functions/server.js` を起動し、`GET /health` が 30 秒以内に 2xx か 3xx のステータスで応答することを確認してから、App を公開します。[push と公開](/ja/cli/push-publish/) を参照してください。
 
-App の公開アドレスは `https://app-<id>.openstep.academy` です。`<id>` は、`openstep apps list` に表示されるその App の `projectId` です。最初の Publish が終わると応答するようになります。それまでは、App が未公開であることを示す表示になります。作業ページでは、**Console** → **Domains** に同じアドレスが表示されます。[ドメイン](/ja/build/domains/) を参照してください。
+App の公開アドレスは `https://app-<id>.openstep.academy` です。`<id>` は、`openstep apps list` に表示されるその App の `projectId` です。最初の Publish が終わると応答するようになります。それまでは、App が未公開であることを示す表示になります。作業ページでは、**Console** → **Deployments** → **Domains** に同じアドレスが表示されます。[ドメイン](/ja/build/domains/) を参照してください。
 
 ## 知っておくこと
 

@@ -21,7 +21,7 @@ C'est voulu. **Brainstorm** pose des questions et rédige un plan, et ne constru
 **Preview** est votre brouillon, l'app telle qu'elle est en ce moment, avant que quiconque d'autre puisse l'ouvrir. **Publish** met toutes les Apps de l'agent en ligne ensemble, à des adresses que d'autres personnes peuvent ouvrir. Voir [Prévisualiser votre site](/fr/build/preview/) et [Mettre en ligne](/fr/build/go-live/).
 
 **Comment laisser d'autres personnes essayer mon app ?**  
-Publiez l'agent, puis envoyez-leur l'adresse. Vous choisissez qui peut l'ouvrir, toute personne disposant du lien ou seulement les apprenants, dans **Console**, **Settings**, **Access**. Voir [Publier et partager](/fr/agent/publish-and-share/).
+Publiez l'agent, puis envoyez-leur l'adresse. Vous choisissez qui peut l'ouvrir, toute personne disposant du lien ou seulement les apprenants, dans **Console**, **People**, **Access**. Voir [Publier et partager](/fr/agent/publish-and-share/).
 
 **Puis-je encaisser dans une autre monnaie ?**  
 Non. Le paiement in-app se fait uniquement en SSU. Voir [Qu'est-ce que le SSU](/fr/account/what-is-ssu/).

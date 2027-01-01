@@ -5,13 +5,13 @@ sidebar:
   order: 13
 ---
 
-你發布時，每個 App 都會有自己的網址。你可以沿用這個網址，也可以連接自己的網域，例如 `cafe.example.com`。開啟 **Console**，然後開啟 **Domains**。它作用於頂部指名的 App，**App: The Cozy Coffee Table**，所以如果 Agent 有不只一個 App，請先在標題列選好 App。
+你發布時，每個 App 都會有自己的網址。你可以沿用這個網址，也可以連接自己的網域，例如 `cafe.example.com`。開啟 **Console**，再開啟 **Deployments**，往下找到 **Domains**。Agent 的每個 App 在那裡各有一塊。
 
-![The Cozy Coffee Table 的 Console → Domains：預設的 STEPS 網域，附有 Open 和 Copy URL，下方是空的自訂網域列。](/images/build/domains-1.webp)
+![Console → Deployments 的 Domains：預設的平台網域，附有 Open 和 Copy URL，下方是空的自訂網域列。](/images/build/domains-1.webp)
 
 ## 預設網址
 
-在 **Default STEPS domain** 底下，**HTTPS URL** 就是 App 的網址，長得像 `https://app-<id>.openstep.academy`。即使連接了自訂網域，它也一直可用。你[發布](/zh-tw/build/go-live/)之後，它會顯示你的線上網站。點選 **Open** 前往，或點選 **Copy URL** 複製。
+在 **Default platform domain** 底下，**HTTPS URL** 就是 App 的網址，長得像 `https://app-<id>.openstep.academy`。即使連接了自訂網域，它也一直可用。你[發布](/zh-tw/build/go-live/)之後，它會顯示你的線上網站。點選 **Open** 前往，或點選 **Copy URL** 複製。
 
 ## 連接你自己的網域
 
@@ -30,6 +30,6 @@ sidebar:
 
 - 只有擁有者能連接或移除自訂網域。
 - 每個 App 有自己的網域。一個主機名稱不能附加到兩個 App。
-- 如果 Agent 設為 **Learners only**，就不會提供自訂網域。要使用自訂網域，請在 **Settings** 把存取設為 **Anyone with the link**。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
+- 如果 Agent 設為 **Private**，就不會提供自訂網域。要使用自訂網域，請在 **People** 把存取設為 **Anyone with the link**。見 [發布與分享](/zh-tw/agent/publish-and-share/)。
 
 下一步：[CLI 能做什麼](/zh-tw/cli/what-it-does/)。

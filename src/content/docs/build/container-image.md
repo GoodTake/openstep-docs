@@ -69,7 +69,7 @@ Other signed-in Gitea members can pull the images under your account. Keep passw
 1. Click **Publish** in the Agent page header, then click **Publish** in the dialog.
 2. Wait for **Your agent is live**. OpenStep pulls the image and checks its health endpoint before it goes live.
 3. Open the App address from the success card and check that your App loads. You can find the address again under **Live since** in **Console** → **Deployments**.
-4. Share the App. Visitors sign in to OpenStep with their wallet before they reach your App. With access set to **Anyone with the link** (the default), share the live App address, and anyone who signs in can open it. With **Private**, open **Console** → **People** → **Learners**, click **Copy join link** and share that link, so only the people you invite can open the App. Change access in **Console** → **People** → **Access**. Learners can also enter through Campus Earth when the course is listed there.
+4. Share the App. Visitors sign in to OpenStep with their wallet before they reach your App. With access set to **Anyone with the link** (the default), share the live App address, and anyone who signs in can open it. With **Private**, open **Console** → **People** → **Learners**, click **Copy join link** and share that link, so only the people you invite can open the App. Change access in **Console** → **People** → **Access**. Learners who joined also find it under **Practice**, in **My agents**.
 
 The Agent owner's SSU balance covers the runtime while the container is awake. The rate depends on the instance size.
 

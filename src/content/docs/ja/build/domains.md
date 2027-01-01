@@ -5,13 +5,13 @@ sidebar:
   order: 13
 ---
 
-公開すると、各 App に専用のアドレスが付きます。そのアドレスをそのまま使うことも、`cafe.example.com` のような自分のドメインを接続することもできます。**Console** を開いて **Domains** を選びます。対象は上部に表示された **App: The Cozy Coffee Table** の App です。agent に複数の App がある場合は、先にヘッダーで App を選んでください。
+公開すると、各 App に専用のアドレスが付きます。そのアドレスをそのまま使うことも、`cafe.example.com` のような自分のドメインを接続することもできます。**Console** を開いて **Deployments** を選び、下の **Domains** まで進みます。agent の App ごとに欄があります。
 
-![The Cozy Coffee Table の Console → Domains。Open と Copy URL がある既定の STEPS ドメインと、その下の空のカスタムドメイン行。](/images/build/domains-1.webp)
+![Console → Deployments の Domains。Open と Copy URL がある既定のプラットフォームドメインと、その下の空のカスタムドメイン行。](/images/build/domains-1.webp)
 
 ## 既定のアドレス
 
-**Default STEPS domain** の下の **HTTPS URL** が App のアドレスで、`https://app-<id>.openstep.academy` のような形です。カスタムドメインを接続していても、常に使えます。[公開](/ja/build/go-live/) すると、公開中のサイトが表示されます。**Open** をクリックすると開き、**Copy URL** をクリックするとコピーします。
+**Default platform domain** の下の **HTTPS URL** が App のアドレスで、`https://app-<id>.openstep.academy` のような形です。カスタムドメインを接続していても、常に使えます。[公開](/ja/build/go-live/) すると、公開中のサイトが表示されます。**Open** をクリックすると開き、**Copy URL** をクリックするとコピーします。
 
 ## 自分のドメインを接続する
 
@@ -30,6 +30,6 @@ sidebar:
 
 - カスタムドメインを接続または削除できるのは、オーナーだけです。
 - ドメインは App ごとに持ちます。1 つのホスト名を 2 つの App に付けることはできません。
-- agent が **Learners only** に設定されている場合、カスタムドメインは配信されません。カスタムドメインを使うには、**Settings** でアクセスを **Anyone with the link** にしてください。[公開と共有](/ja/agent/publish-and-share/) を参照してください。
+- agent が **Private** に設定されている場合、カスタムドメインは配信されません。カスタムドメインを使うには、**People** でアクセスを **Anyone with the link** にしてください。[公開と共有](/ja/agent/publish-and-share/) を参照してください。
 
 次へ：[CLI でできること](/ja/cli/what-it-does/)。

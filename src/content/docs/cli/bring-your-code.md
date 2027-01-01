@@ -343,7 +343,7 @@ try {
 - The user isn't asked to confirm each charge, so show the price on the page before they use the action.
 - Sending again with the same `idempotencyKey` charges nothing new and returns the same `chargeId`. Using a key again for a different amount, action or user fails with `idempotency_key_reused`.
 - `unknown_wallet` means the wallet has no OpenStep account: ask the user to sign in to OpenStep and top up. `invalid_request` means a value is missing or wrong, for example when no signed-in user's wallet came with the request.
-- The wallet reaches your server only when the user is signed in (see Wallet sign-in above). In Preview, it is sent only when the agent's access is **Learners only** or the agent has roles and missions. Under `openstep dev`, the charge comes from your own wallet.
+- The wallet reaches your server only when the user is signed in (see Wallet sign-in above). In Preview, it is sent only when the agent's access is **Private** or the agent has roles and missions. Under `openstep dev`, the charge comes from your own wallet.
 - The charge shows on the user's Billing page with the agent's name and the action. OpenStep shares the revenue with the course partner, who sees each charge on the **Partner earnings** page.
 
 ### Data
@@ -417,7 +417,7 @@ openstep status <operation-id>
 
 Before the first Publish, set the Production values your code reads, as the agent's owner. Publish builds your pages with `npm ci` and `npm run build`, starts `functions/server.js`, checks that `GET /health` answers with a 2xx or 3xx status within 30 seconds, and then puts the App live. See [Push and publish](/cli/push-publish/).
 
-The App's live address is `https://app-<id>.openstep.academy`, where `<id>` is the `projectId` that `openstep apps list` shows for the App. It answers once the first Publish finishes; before that, it says the App is not published. On the work page, **Console** → **Domains** shows the same address. See [Domains](/build/domains/).
+The App's live address is `https://app-<id>.openstep.academy`, where `<id>` is the `projectId` that `openstep apps list` shows for the App. It answers once the first Publish finishes; before that, it says the App is not published. On the work page, **Console** → **Deployments** → **Domains** shows the same address. See [Domains](/build/domains/).
 
 ## Good to know
 

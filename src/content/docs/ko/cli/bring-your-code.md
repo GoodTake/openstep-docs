@@ -343,7 +343,7 @@ try {
 - 요금마다 사용자에게 확인을 받지 않으니, 사용자가 그 동작을 쓰기 전에 페이지에 가격을 보여 주세요.
 - 같은 `idempotencyKey`로 다시 보내면 새로 청구되지 않고 같은 `chargeId`가 돌아옵니다. 같은 키를 다른 금액, 동작, 사용자에 다시 쓰면 `idempotency_key_reused`로 실패합니다.
 - `unknown_wallet`은 그 지갑에 OpenStep 계정이 없다는 뜻입니다. 사용자에게 OpenStep에 로그인하고 Top up하라고 안내하세요. `invalid_request`는 값이 빠졌거나 잘못됐다는 뜻으로, 예를 들어 로그인한 사용자의 지갑이 요청에 없을 때입니다.
-- 지갑은 사용자가 로그인했을 때만 서버에 전달됩니다(위의 '지갑 로그인' 참고). Preview에서는 Agent의 접근 설정이 **Learners only**이거나 Agent에 역할과 미션이 있을 때만 전달됩니다. `openstep dev`에서는 내 지갑에서 청구됩니다.
+- 지갑은 사용자가 로그인했을 때만 서버에 전달됩니다(위의 '지갑 로그인' 참고). Preview에서는 Agent의 접근 설정이 **Private**이거나 Agent에 역할과 미션이 있을 때만 전달됩니다. `openstep dev`에서는 내 지갑에서 청구됩니다.
 - 요금은 사용자의 Billing 페이지에 Agent 이름과 동작 이름으로 표시됩니다. OpenStep은 수익을 코스 파트너와 나누고, 파트너는 **Partner earnings** 페이지에서 각 요금을 볼 수 있습니다.
 
 ### 데이터
@@ -417,7 +417,7 @@ openstep status <operation-id>
 
 첫 Publish 전에, Agent의 소유자로서 내 코드가 읽는 프로덕션 값을 설정하세요. Publish는 `npm ci`와 `npm run build`로 페이지를 빌드하고, `functions/server.js`를 시작하고, `GET /health`가 30초 안에 2xx 또는 3xx 상태로 응답하는지 확인한 다음 앱을 라이브로 올립니다. [푸시와 게시](/ko/cli/push-publish/)를 참고하세요.
 
-앱의 라이브 주소는 `https://app-<id>.openstep.academy`이며, `<id>`는 `openstep apps list`가 앱에 대해 보여 주는 `projectId`입니다. 첫 Publish가 끝나면 응답하며, 그 전에는 앱이 게시되지 않았다고 표시됩니다. 작업 페이지에서 **Console** → **Domains**에도 같은 주소가 표시됩니다. [도메인](/ko/build/domains/)을 참고하세요.
+앱의 라이브 주소는 `https://app-<id>.openstep.academy`이며, `<id>`는 `openstep apps list`가 앱에 대해 보여 주는 `projectId`입니다. 첫 Publish가 끝나면 응답하며, 그 전에는 앱이 게시되지 않았다고 표시됩니다. 작업 페이지에서 **Console** → **Deployments** → **Domains**에도 같은 주소가 표시됩니다. [도메인](/ko/build/domains/)을 참고하세요.
 
 ## 알아 두기
 

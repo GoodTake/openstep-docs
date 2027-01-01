@@ -5,13 +5,13 @@ sidebar:
   order: 13
 ---
 
-When you publish, each App gets an address of its own. You can keep that address, or connect a domain of your own, such as `cafe.example.com`. Open **Console** and then **Domains**. It acts on the App named at the top, **App: The Cozy Coffee Table**, so pick the App in the header first if the agent has more than one.
+When you publish, each App gets an address of its own. You can keep that address, or connect a domain of your own, such as `cafe.example.com`. Open **Console**, then **Deployments**, and go down to **Domains**. Each App of the agent has a part of its own there.
 
-![Console → Domains for The Cozy Coffee Table: the default STEPS domain with Open and Copy URL, and the empty custom domain row below it.](/images/build/domains-1.webp)
+![Console → Deployments, Domains: the default platform domain with Open and Copy URL, and the empty custom domain row below it.](/images/build/domains-1.webp)
 
 ## The default address
 
-Under **Default STEPS domain** the **HTTPS URL** is the App's address, which looks like `https://app-<id>.openstep.academy`. It is always available, even when a custom domain is connected. It shows your live site once you [publish](/build/go-live/). Click **Open** to visit it, or **Copy URL** to copy it.
+Under **Default platform domain** the **HTTPS URL** is the App's address, which looks like `https://app-<id>.openstep.academy`. It is always available, even when a custom domain is connected. It shows your live site once you [publish](/build/go-live/). Click **Open** to visit it, or **Copy URL** to copy it.
 
 ## Connect your own domain
 
@@ -30,6 +30,6 @@ Click **Remove custom domain**, or **Cancel setup** while it is still waiting fo
 
 - Only the owner can connect or remove a custom domain.
 - Each App has its own domains. A hostname cannot be attached to two Apps.
-- If the agent is set to **Learners only**, custom domains are not served. Set access to **Anyone with the link** in **Settings** to use one. See [Publish and share](/agent/publish-and-share/).
+- If the agent is set to **Private**, custom domains are not served. Set access to **Anyone with the link** in **People** to use one. See [Publish and share](/agent/publish-and-share/).
 
 Next: [What the CLI does](/cli/what-it-does/).

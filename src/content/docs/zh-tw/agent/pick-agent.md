@@ -8,9 +8,9 @@ sidebar:
 Marketplace 列出現成的 Agent。每一個都是為某一類工作而做：它會問你需要什麼、擬出計畫，然後替你建造 App。你挑一個、說出你的想法，就會得到屬於你自己的 Agent。這一節的每一頁都沿用同一個範例 **Health & fitness**，它後來成了一個名為 Three Day Strength 的 Agent。
 
 1. 點選左側欄的 **Marketplace**。這個頁面叫做 **Agent marketplace**：「Choose a product to create your own agent. Continue existing work from My agents.」
-2. 瀏覽卡片。**All agents** 會顯示全部，**By OpenStep** 則顯示 OpenStep 製作的。要找特定的 Agent，請在 **Search agents…** 輸入。每張卡片都有圖片、名稱與類別、一行說明它會建造什麼，以及 **Use this agent →**。**Health & fitness** 這張卡片寫著：「Training plan, workout log, weight and measurements.」
+2. 瀏覽卡片。**All agents** 會顯示全部，**Official** 則顯示 OpenStep 製作的。要找特定的 Agent，請在 **Search agents…** 輸入。每張卡片都有圖片、名稱與類別、一行說明它會建造什麼，以及 **Use this agent →**。**View sample** 會打開一個做好的成品，讓你先看看會得到什麼。**Health & fitness** 這張卡片寫著：「Ready-to-use plans, progress logs…」
 
-   ![Agent marketplace 頁面，有一格格的 Agent 卡片，其中包括 Health & fitness 與它的 Use this agent 按鈕。](/images/agent/pick-agent-1.webp)
+   ![Agent marketplace 頁面，有 Health & fitness 和 Learning plan 兩張卡片，各有 View sample 和 Use this agent 按鈕。](/images/agent/pick-agent-1.webp)
 
 3. 點選 **Health & fitness** 上的 **Use this agent →**。**New agent** 會開啟，並已在 **Based on** 底下選好該 Agent。
 4. 在寫著 **Describe an app, a learning experience, or your next idea…** 的輸入框裡，寫下你的第一則訊息。你在這裡說得越多，Agent 需要問的問題就越少。例如：*I want to get stronger. I can train 3 days a week at the gym, about 45 minutes each time.*
