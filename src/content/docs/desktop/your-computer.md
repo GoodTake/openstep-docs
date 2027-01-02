@@ -119,6 +119,7 @@ A Project's folder is on your computer, in **Documents**, then **OpenStep**.
 | The AI deletes a file in a Project | The file goes to the Trash on your computer. |
 | The AI replaces a file in a Project | The older version is kept for 30 days. Ask the AI to put the file back. |
 | A file is larger than 200 MB | It stays on your computer only. Programs on your computer use it there. |
+| The Project has a Git repository | The commits are the same on your computer and on your cloud computer, yours and the AI's. |
 | The file is outside a Project | The AI reads it and never changes it. It saves its own version in the Project. In tables, mobile and ID numbers of mainland China and bank card numbers reach the AI as codes. Other numbers, such as a Hong Kong phone number, reach it as they are. |
 
 A Project with thousands of files takes a few minutes the first time. After your last change, wait a few seconds before you quit the app.
