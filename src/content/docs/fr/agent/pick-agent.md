@@ -2,6 +2,7 @@
 title: Choisir un agent dans le Marketplace
 description: "Choisissez un agent prêt à l'emploi dans le Marketplace et démarrez votre propre agent à partir de lui, avec Health & fitness comme exemple."
 sidebar:
+  label: Choisir un agent
   order: 1
 ---
 

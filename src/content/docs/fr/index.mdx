@@ -2,38 +2,12 @@
 title: Documentation OpenStep
 template: splash
 hero:
-  layout: media-left
-  image:
-    html: '<img src="/images/desktop/desktop-hero.webp" alt="OpenStep Desktop : la conversation derrière, et le site web qu''elle a créé devant." width="1440" height="808" />'
-  title: Décrivez le système que vous voulez. L'IA le construit.
-  tagline: OpenStep Desktop travaille sur votre ordinateur, avec vos fichiers, vos logiciels et votre IA.
-  actions:
-    - text: Obtenir OpenStep Desktop
-      link: /fr/desktop/start/
-      icon: right-arrow
-      variant: primary
-    - text: Qu'est-ce qu'OpenStep
-      link: /fr/start/what-is/
-      variant: minimal
+  title: Documentation OpenStep
 ---
 
-import DocLinks from '../../../components/DocLinks.astro';
 import HomeSections from '../../../components/HomeSections.astro';
+import HomeTop from '../../../components/HomeTop.astro';
 
-## Nouveau ici ? Commencez ici
-
-<DocLinks slugs={['desktop/start', 'examples/website', 'desktop/your-computer']} />
-
-## Parcourir la documentation
+<HomeTop search="Rechercher dans la documentation" start="Obtenir OpenStep Desktop" slugs={['examples/website', 'examples/edit-a-video', 'agent/publish-and-share']} />
 
 <HomeSections />
-
-<DocLinks compact label="Pages populaires :" slugs={['desktop/agents', 'build/describe', 'desktop/your-computer', 'agent/publish-and-share']} />
-
-<div class="home-cta not-content">
-  <div>
-    <b>Prêt à construire ?</b>
-    <span>Ouvrez Studio et décrivez votre première app.</span>
-  </div>
-  <a href="https://builder.openstep.academy">Ouvrir Studio ↗</a>
-</div>

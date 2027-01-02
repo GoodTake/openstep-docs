@@ -1,0 +1,39 @@
+---
+import { href, localeDocs, shortName } from './docs';
+
+interface Props {
+  search: string;
+  start: string;
+  slugs: string[];
+}
+
+const { search, start, slugs } = Astro.props;
+const docs = await localeDocs(Astro.locals.starlightRoute.locale);
+const pageOf = (slug: string) => {
+  const doc = docs.get(slug);
+  if (!doc) throw new Error(`HomeTop: no page "${slug}" in this locale`);
+  return doc;
+};
+---
+
+<div class="home-top not-content">
+  <button type="button" class="home-search" data-home-search>
+    <span>{search}</span>
+    <kbd data-mac="⌘K">Ctrl K</kbd>
+  </button>
+  <nav aria-label={start}>
+    <a href={href(pageOf('desktop/start'))}>{start}</a>
+    {slugs.map(pageOf).map((doc) => <a href={href(doc)}>{shortName(doc)}</a>)}
+  </nav>
+</div>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-home-search]');
+  const key = button?.querySelector('kbd');
+  if (key?.dataset.mac && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) key.textContent = key.dataset.mac;
+  button?.addEventListener('click', (event) => {
+    // Starlight closes its search on the next click that reaches the window, and this is that click.
+    event.stopPropagation();
+    document.querySelector<HTMLButtonElement>('site-search button[data-open-modal]')?.click();
+  });
+</script>

@@ -2,6 +2,7 @@
 title: Marketplace から agent を選ぶ
 description: Marketplace で用意された agent を選び、そこから自分の agent を始めます。例として Health & fitness を使います。
 sidebar:
+  label: agent を選ぶ
   order: 1
 ---
 

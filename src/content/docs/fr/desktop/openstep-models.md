@@ -2,6 +2,7 @@
 title: Payer à l'usage avec les modèles d'OpenStep
 description: Choisissez l'entrée OpenStep pour utiliser des modèles ouverts sans autre compte, et payez ce que vous utilisez en SSU.
 sidebar:
+  label: Payer à l'usage
   order: 5
 ---
 

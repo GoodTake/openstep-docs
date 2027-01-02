@@ -2,38 +2,12 @@
 title: OpenStep 문서
 template: splash
 hero:
-  layout: media-left
-  image:
-    html: '<img src="/images/desktop/desktop-hero.webp" alt="OpenStep Desktop: 뒤에는 대화, 앞에는 대화로 만든 웹사이트." width="1440" height="808" />'
-  title: 만들고 싶은 시스템을 설명하세요. AI가 구축합니다.
-  tagline: OpenStep Desktop은 내 컴퓨터에서 내 파일, 프로그램, AI로 작업합니다.
-  actions:
-    - text: OpenStep Desktop 시작하기
-      link: /ko/desktop/start/
-      icon: right-arrow
-      variant: primary
-    - text: OpenStep이란
-      link: /ko/start/what-is/
-      variant: minimal
+  title: OpenStep 문서
 ---
 
-import DocLinks from '../../../components/DocLinks.astro';
 import HomeSections from '../../../components/HomeSections.astro';
+import HomeTop from '../../../components/HomeTop.astro';
 
-## 처음이신가요? 여기서 시작하세요
-
-<DocLinks slugs={['desktop/start', 'examples/website', 'desktop/your-computer']} />
-
-## 문서 둘러보기
+<HomeTop search="문서 검색" start="OpenStep Desktop 시작하기" slugs={['examples/website', 'examples/edit-a-video', 'agent/publish-and-share']} />
 
 <HomeSections />
-
-<DocLinks compact label="자주 찾는 페이지:" slugs={['desktop/agents', 'build/describe', 'desktop/your-computer', 'agent/publish-and-share']} />
-
-<div class="home-cta not-content">
-  <div>
-    <b>만들 준비가 되셨나요?</b>
-    <span>Studio를 열고 첫 앱을 설명해 보세요.</span>
-  </div>
-  <a href="https://builder.openstep.academy">Studio 열기 ↗</a>
-</div>

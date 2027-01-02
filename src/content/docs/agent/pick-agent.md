@@ -2,6 +2,7 @@
 title: Pick an agent from the Marketplace
 description: Choose a ready-made agent in the Marketplace and start your own agent from it, using Health & fitness as the example.
 sidebar:
+  label: Pick an agent
   order: 1
 ---
 

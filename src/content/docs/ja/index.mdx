@@ -2,38 +2,12 @@
 title: OpenStep ドキュメント
 template: splash
 hero:
-  layout: media-left
-  image:
-    html: '<img src="/images/desktop/desktop-hero.webp" alt="OpenStep Desktop：後ろに会話、手前にそこで作られたサイト。" width="1440" height="808" />'
-  title: 作りたいシステムを伝える。AI が構築する。
-  tagline: OpenStep Desktop は、あなた自身のコンピューターで、あなたのファイル、プログラム、AI を使って作業します。
-  actions:
-    - text: OpenStep Desktop を入手
-      link: /ja/desktop/start/
-      icon: right-arrow
-      variant: primary
-    - text: OpenStep とは
-      link: /ja/start/what-is/
-      variant: minimal
+  title: OpenStep ドキュメント
 ---
 
-import DocLinks from '../../../components/DocLinks.astro';
 import HomeSections from '../../../components/HomeSections.astro';
+import HomeTop from '../../../components/HomeTop.astro';
 
-## はじめての方はここから
-
-<DocLinks slugs={['desktop/start', 'examples/website', 'desktop/your-computer']} />
-
-## ドキュメント一覧
+<HomeTop search="ドキュメントを検索" start="OpenStep Desktop を入手" slugs={['examples/website', 'examples/edit-a-video', 'agent/publish-and-share']} />
 
 <HomeSections />
-
-<DocLinks compact label="よく読まれるページ：" slugs={['desktop/agents', 'build/describe', 'desktop/your-computer', 'agent/publish-and-share']} />
-
-<div class="home-cta not-content">
-  <div>
-    <b>作ってみましょう</b>
-    <span>Studio を開いて、最初のアプリを説明しましょう。</span>
-  </div>
-  <a href="https://builder.openstep.academy">Studio を開く ↗</a>
-</div>

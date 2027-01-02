@@ -2,38 +2,12 @@
 title: OpenStep 文件
 template: splash
 hero:
-  layout: media-left
-  image:
-    html: '<img src="/images/desktop/desktop-hero.webp" alt="OpenStep Desktop：後面是對話，前面是它做出來的網站。" width="1440" height="808" />'
-  title: 描述你要的系統，由 AI 建出來。
-  tagline: OpenStep Desktop 在你自己的電腦上，用你自己的檔案、軟體和 AI 工作。
-  actions:
-    - text: 取得 OpenStep Desktop
-      link: /zh-tw/desktop/start/
-      icon: right-arrow
-      variant: primary
-    - text: OpenStep 是什麼
-      link: /zh-tw/start/what-is/
-      variant: minimal
+  title: OpenStep 文件
 ---
 
-import DocLinks from '../../../components/DocLinks.astro';
 import HomeSections from '../../../components/HomeSections.astro';
+import HomeTop from '../../../components/HomeTop.astro';
 
-## 第一次來？從這裡開始
-
-<DocLinks slugs={['desktop/start', 'examples/website', 'desktop/your-computer']} />
-
-## 瀏覽文件
+<HomeTop search="搜尋文件" start="取得 OpenStep Desktop" slugs={['examples/website', 'examples/edit-a-video', 'agent/publish-and-share']} />
 
 <HomeSections />
-
-<DocLinks compact label="熱門頁面：" slugs={['desktop/agents', 'build/describe', 'desktop/your-computer', 'agent/publish-and-share']} />
-
-<div class="home-cta not-content">
-  <div>
-    <b>準備好開始建造了嗎？</b>
-    <span>開啟 Studio，描述你的第一個 App。</span>
-  </div>
-  <a href="https://builder.openstep.academy">開啟 Studio ↗</a>
-</div>

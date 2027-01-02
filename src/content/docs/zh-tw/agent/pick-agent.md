@@ -2,6 +2,7 @@
 title: 從 Marketplace 挑選 Agent
 description: 在 Marketplace 挑一個現成的 Agent，用它開始你自己的 Agent，以 Health & fitness 為例。
 sidebar:
+  label: 挑選 Agent
   order: 1
 ---
 

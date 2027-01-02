@@ -2,6 +2,7 @@
 title: 按用量使用 OpenStep 的模型
 description: 選擇 OpenStep 項目，不需要其他帳號就能使用開放模型，用多少 SSU 就付多少。
 sidebar:
+  label: 按用量付費
   order: 5
 ---
 

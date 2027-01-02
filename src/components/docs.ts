@@ -24,3 +24,6 @@ export function inDir(docs: Map<string, Doc>, dir: string) {
 }
 
 export const href = (doc: Doc) => `/${doc.id}/`;
+
+// The name from the sidebar where a page has one: it is shorter than the title.
+export const shortName = ({ data }: Doc) => data.sidebar.label ?? data.title;

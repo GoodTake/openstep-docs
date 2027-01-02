@@ -2,6 +2,7 @@
 title: OpenStep 모델을 사용량만큼 결제하기
 description: OpenStep 항목을 선택하면 다른 계정 없이 오픈 모델을 쓰고, 사용한 만큼 SSU로 결제합니다.
 sidebar:
+  label: 사용량만큼 결제
   order: 5
 ---
 

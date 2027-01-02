@@ -1,6 +1,6 @@
 ---
 import { sections } from '../sections.mjs';
-import { inDir, localeDocs } from './docs';
+import { inDir, localeDocs, shortName } from './docs';
 import PageList from './PageList.astro';
 
 const { locale, lang } = Astro.locals.starlightRoute;
@@ -17,12 +17,12 @@ const pagesOf = (items: Item[]): Page[] =>
   items.flatMap((item): Page[] => {
     if (typeof item !== 'string') {
       return 'dir' in item
-        ? inDir(docs, item.dir).map(([slug, doc]) => ({ url: href(slug), title: doc.data.title }))
+        ? inDir(docs, item.dir).map(([slug, doc]) => ({ url: href(slug), title: shortName(doc) }))
         : pagesOf(item.items);
     }
     const doc = docs.get(item);
     if (!doc) throw new Error(`HomeSections: no page "${item}"`);
-    return [{ url: href(item), title: doc.data.title }];
+    return [{ url: href(item), title: shortName(doc) }];
   });
 const isGroup = (item: Item): item is Group => typeof item !== 'string' && 'items' in item;
 const nameOf = (group: Group) => group.translations[lang] ?? group.label;
@@ -35,6 +35,7 @@ const parts = sections.map((section) => {
     description: section.description[lang as keyof typeof section.description] ?? section.description.en,
     url: href(section.entrySlug),
     pages: pagesOf(items.filter((item) => !isGroup(item))),
+    pagesLabel: section.pagesLabel && nameOf(section.pagesLabel as Group),
     groups: items.filter(isGroup).map((group) => ({ label: nameOf(group), pages: pagesOf(group.items) })),
   };
 });
@@ -42,23 +43,28 @@ const parts = sections.map((section) => {
 
 <div class="home-sections not-content">
   {
-    parts.map((part) => (
-      <section class="home-part">
-        <h3>
-          <a href={part.url}>{part.label}</a>
-        </h3>
-        <p class="home-section-desc">{part.description}</p>
-        {part.pages.length > 0 && <PageList pages={part.pages} />}
-        {part.groups.length > 0 && (
-          <div class="home-part-groups">
-            {part.groups.map((group) => (
-              <div class:list={{ long: group.pages.length > 7 }}>
-                <h4>{group.label}</h4>
-                <PageList pages={group.pages} />
-              </div>
-            ))}
-          </div>
-        )}
+    parts.map(({ label, description, url, pages, pagesLabel, groups }) => (
+      <section>
+        <div class="home-part">
+          <h2>
+            <a href={url}>{label}</a>
+          </h2>
+          <p>{description}</p>
+        </div>
+        <div class="home-boxes">
+          {pages.length > 0 && (
+            <div class:list={['home-box', { wide: !pagesLabel }]}>
+              {pagesLabel && <h3>{pagesLabel}</h3>}
+              <PageList pages={pages} />
+            </div>
+          )}
+          {groups.map((group) => (
+            <div class="home-box">
+              <h3>{group.label}</h3>
+              <PageList pages={group.pages} />
+            </div>
+          ))}
+        </div>
       </section>
     ))
   }

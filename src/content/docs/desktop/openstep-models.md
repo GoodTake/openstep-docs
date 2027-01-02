@@ -2,6 +2,7 @@
 title: Pay by usage with OpenStep's models
 description: Choose the OpenStep entry to use open models without another account, and pay for what you use in SSU.
 sidebar:
+  label: Pay by usage
   order: 5
 ---
 

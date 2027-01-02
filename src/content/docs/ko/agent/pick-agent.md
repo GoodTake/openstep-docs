@@ -2,6 +2,7 @@
 title: Marketplace에서 Agent 고르기
 description: Marketplace에서 준비된 Agent를 고르고, Health & fitness를 예로 그 Agent로 나만의 Agent를 시작합니다.
 sidebar:
+  label: Agent 고르기
   order: 1
 ---
 

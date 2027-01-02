@@ -126,116 +126,32 @@ starlight-lang-select label {
   display: none;
 }
 
-/* Give the secondary Hero CTA a visible pill border matching the primary button in both themes. */
-.hero .sl-link-button.minimal {
-  border: 1px solid var(--border);
-  border-radius: 999rem;
-  padding: 0.75rem 1.25rem;
-  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
-}
-
-:root[data-theme='dark'] .hero .sl-link-button.minimal {
-  border-color: rgba(255, 255, 255, 0.28);
-}
-
-.hero .sl-link-button.minimal:hover {
-  border-color: var(--brand);
-  color: var(--brand-strong);
-  background: var(--brand-soft);
-}
-
-/* Home page (index.mdx in each locale). */
-@media (min-width: 64rem) {
-  .hero > .hero-image {
-    flex: 0 0 26rem;
-  }
-}
-
-/* The two buttons stand below each other where they do not fit side by side. */
-.hero .actions {
-  flex-wrap: wrap;
-}
-
-/* The title stood against the header. */
+/* The title of the 404 page stood against the header. */
 .hero {
   padding-top: 1.5rem;
 }
 
-.hero-image img {
-  aspect-ratio: 1456 / 817;
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--border);
-  border-radius: calc(var(--radius) + 2px);
-  box-shadow: 0 0 0 5px var(--brand-soft);
-}
-
+/* Two pages to go on with, at the end of a page. */
 .home-links {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
   gap: 0.75rem;
 }
 
-.home-links a,
-.home-part {
+.home-links a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
   border: 1px solid var(--border);
   border-radius: calc(var(--radius) + 2px);
   padding: 1rem;
   color: var(--foreground);
   text-decoration: none;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
-}
-
-.home-links a {
-  display: flex;
-  flex-direction: column;
-  gap: 0.375rem;
-}
-
-.home-links.numbered {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.625rem;
-}
-
-@media (max-width: 50rem) {
-  .home-links.numbered {
-    grid-template-columns: 1fr;
-  }
-}
-
-.home-links.numbered a {
-  flex-direction: row;
-  align-items: flex-start;
-  gap: 0.75rem;
-  padding: 0.85rem 1rem;
-  background: var(--muted);
-}
-
-.home-links .link-body {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  min-width: 0;
+  transition: border-color 0.15s ease;
 }
 
 .home-links a:hover {
   border-color: var(--brand);
-}
-
-.home-links .num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  width: 1.5rem;
-  height: 1.5rem;
-  margin-top: 0.1rem;
-  border-radius: 999px;
-  background: var(--brand-soft);
-  color: var(--brand-strong);
-  font-size: 0.8rem;
-  font-weight: 700;
 }
 
 .home-links b {
@@ -249,174 +165,187 @@ starlight-lang-select label {
   line-height: 1.45;
 }
 
+/* Home page (index.mdx in each locale): the search, then every page of the docs.
+   Sizes go down with the level: part 28px, group 15px, page 14px. Every one of them is set on the element
+   itself, because the theme gives headings, list items and links sizes of their own. */
+:root:has(.home-top) {
+  --sl-content-width: 65rem;
+}
+
+/* The search box on the page is the title. Its name stays for screen readers. */
+:root:has(.home-top) .hero {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* One search box on the page is enough. Its dialog lives in this element, so the element itself stays. */
+:root:has(.home-top) site-search {
+  display: flex;
+}
+
+:root:has(.home-top) site-search > button[data-open-modal],
+:root:has(.home-top) site-search::after {
+  display: none;
+}
+
+.home-top {
+  display: grid;
+  gap: 1.25rem;
+  justify-items: center;
+  padding: 3rem 0 2.5rem;
+}
+
+.home-search {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: min(38.75rem, 100%);
+  padding: 0.95rem 1.25rem;
+  border: 1px solid color-mix(in oklab, var(--foreground) 28%, var(--background));
+  border-radius: 12px;
+  background: var(--muted);
+  color: var(--muted-foreground);
+  font: inherit;
+  font-size: 1rem;
+  text-align: start;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.home-search:hover {
+  border-color: var(--brand);
+}
+
+.home-search kbd {
+  font: inherit;
+  font-size: 0.875rem;
+}
+
+@media (hover: none) {
+  .home-search kbd {
+    display: none;
+  }
+}
+
+.home-top nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+}
+
+.home-top nav a {
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--brand);
+  color: var(--foreground);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
 .home-sections {
   display: grid;
-  gap: 0.75rem;
+  gap: 2.75rem;
 }
 
 .home-part {
-  padding: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1.25rem;
+  padding-bottom: 1.125rem;
+  border-bottom: 1px solid var(--border);
 }
 
-.home-sections h3 {
-  margin: 0;
-  font-size: 1.05rem;
-}
-
-.home-sections h3 a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.home-sections h3::before {
-  content: '';
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  margin-right: 0.5rem;
-  vertical-align: 0.1em;
-  background: var(--brand);
-  border-radius: 1px;
-}
-
-.home-section-desc {
-  margin: 0.35rem 0 1rem;
-  color: var(--muted-foreground);
-  font-size: 0.8rem;
-}
-
-.page-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-  gap: 0.6rem 1.5rem;
+.home-part h2 {
   margin: 0;
   padding: 0;
-  list-style: none;
-  font-size: 0.8125rem;
-  /* A title on two lines has to look like one link: its lines stand closer than the links do. */
-  line-height: 1.4;
+  line-height: 1.25;
 }
 
-.page-list a {
-  color: inherit;
+.home-part h2 a {
+  color: var(--foreground);
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   text-decoration: none;
 }
 
-.home-part-groups {
+.home-part p {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.home-boxes {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.875rem;
+  padding-top: 1.125rem;
 }
 
-.page-list + .home-part-groups {
-  margin-top: 1.25rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
+.home-box {
+  padding: 1.25rem;
+  border-radius: 12px;
+  background: var(--muted);
 }
 
-.home-part-groups .page-list {
-  grid-template-columns: 1fr;
+.home-box.wide {
+  grid-column: 1 / -1;
 }
 
-.home-part-groups h4 {
-  margin: 0 0 0.65rem;
-  color: var(--brand-strong);
-  font-size: 0.8125rem;
+.home-box h3 {
+  margin: 0 0 0.6rem;
+  color: var(--foreground);
+  font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.4;
 }
 
-/* A long group takes two columns, so that it does not leave a hole beside it. */
-@media (min-width: 50rem) {
-  .home-part-groups .long {
-    grid-column: span 2;
-  }
+.page-list {
+  display: grid;
+  gap: 0.5rem 0.875rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 
-  .home-part-groups .long .page-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.home-box.wide .page-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.page-list li,
+.page-list a {
+  margin: 0;
+  color: color-mix(in oklab, var(--foreground) 66%, var(--background));
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
 }
 
 .home-sections a:hover {
   color: var(--brand-strong);
 }
 
-.home-popular {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.625rem 0.75rem;
-  margin-top: 1.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
+@media (max-width: 54rem) {
+  .home-boxes,
+  .home-box.wide .page-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
-.home-popular .popular-label {
-  font-size: 0.8rem;
-  color: var(--muted-foreground);
-  white-space: nowrap;
-}
-
-.home-popular .popular-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.home-popular a.popular-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.3rem 0.75rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--muted);
-  color: var(--foreground);
-  font-size: 0.78rem;
-  text-decoration: none;
-  transition: border-color 0.15s ease, color 0.15s ease;
-}
-
-.home-popular a.popular-chip .arrow {
-  color: var(--brand-strong);
-}
-
-.home-popular a.popular-chip:hover {
-  border-color: var(--brand);
-  color: var(--brand-strong);
-}
-
-.home-cta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 3rem;
-  padding: 1.5rem;
-  border-radius: calc(var(--radius) + 4px);
-  background: var(--brand-soft);
-  border: 1px solid var(--border);
-}
-
-.home-cta div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-}
-
-.home-cta span {
-  color: var(--muted-foreground);
-  font-size: 0.85rem;
-}
-
-.home-cta a {
-  padding: 0.5rem 1rem;
-  border-radius: calc(var(--radius) * 0.8);
-  background: var(--brand);
-  color: #09090b;
-  font-weight: 600;
-  text-decoration: none;
+@media (max-width: 36rem) {
+  .home-boxes,
+  .home-box.wide .page-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Screenshots in page bodies. */

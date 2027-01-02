@@ -2,6 +2,7 @@
 title: OpenStep のモデルを従量課金で使う
 description: OpenStep の項目を選ぶと、ほかのアカウントなしでオープンモデルを使え、使った分を SSU で支払います。
 sidebar:
+  label: 従量課金で使う
   order: 5
 ---
 

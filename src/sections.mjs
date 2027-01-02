@@ -102,6 +102,8 @@ export const sections = [
       group('OpenStep CLI', 'OpenStep CLI', 'OpenStep CLI', 'OpenStep CLI', 'OpenStep CLI', [{ dir: 'cli' }]),
     ]),
     entrySlug: 'reference/faq',
+    // Heads the pages without a group on the home page.
+    pagesLabel: group('How it works', '運作原理', 'しくみ', '작동 방식', 'Fonctionnement', []),
     description: {
       en: 'Common questions, limits, how it works, and the OpenStep CLI for developers.',
       'zh-TW': '常見問題、使用限制、運作原理，以及給開發者的 OpenStep CLI。',
