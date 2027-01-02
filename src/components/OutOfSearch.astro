@@ -1,0 +1,8 @@
+---
+// The theme's "Copy page", "Open in ChatGPT" … stand beside the page title, so the search showed them as the page's text.
+const html = await Astro.slots.render('default');
+const marked = html.replace('class="docs-nav', 'data-pagefind-ignore class="docs-nav');
+if (marked === html) throw new Error('OutOfSearch: the theme no longer has .docs-nav beside the page title');
+---
+
+<Fragment set:html={marked} />
