@@ -76,6 +76,13 @@ a.entry-link {
   min-height: 30px;
 }
 
+/* The theme draws the logo as a 32px square; ours is the wide lockup with the name in it. */
+.site-title > img {
+  width: auto;
+  height: 1.75rem;
+  max-width: none;
+}
+
 /* Keep top navbar links and language selector on a single line at desktop widths. */
 .nav-bar a {
   white-space: nowrap;

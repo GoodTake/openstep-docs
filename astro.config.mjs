@@ -32,6 +32,12 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'OpenStep',
+      logo: {
+        dark: './src/assets/brand/openstep-lockup-on-dark.svg',
+        light: './src/assets/brand/openstep-lockup-on-light.svg',
+        alt: '',
+        replacesTitle: true,
+      },
       // `text` blocks hold messages to copy: long sentences wrap instead of running off the page.
       expressiveCode: { defaultProps: { overridesByLang: { text: { wrap: true } } } },
       plugins: [
