@@ -89,11 +89,11 @@ Collez l'adresse d'une vidéo YouTube dans la zone de message. Ajoutez cette phr
 De quoi parle cette vidéo ? Ouvrez-la et lisez les sous-titres avant de répondre.
 ```
 
-La carte porte sur le web. Cliquez sur **Toujours autoriser**.
+Si une carte porte sur le web, cliquez sur **Toujours autoriser**.
 
 **Vous verrez :** les points principaux de la vidéo.
 
-Si un site web vous demande de vous connecter, un bouton **Se connecter** apparaît dans la conversation. Vous vous connectez vous-même. L'IA ne saisit aucun mot de passe.
+Si un site web vous demande de vous connecter, un bouton **Se connecter** apparaît dans la conversation. Cliquez dessus et connectez-vous vous-même dans la page à côté de la conversation. L'IA ne saisit aucun mot de passe.
 
 ## Faire le rendu avec vos propres logiciels
 

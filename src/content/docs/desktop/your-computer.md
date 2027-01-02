@@ -89,11 +89,11 @@ Paste the address of a YouTube video into the message box. Add this sentence and
 What is this video about? Open it and read the captions before you answer.
 ```
 
-The card asks about the web. Click **Always allow**.
+If a card asks about the web, click **Always allow**.
 
 **You will see:** the main points of the video.
 
-If a website wants you to sign in, a **Sign in** button appears in the conversation. You sign in yourself. The AI types no passwords.
+If a website wants you to sign in, a **Sign in** button appears in the conversation. Click it, and sign in yourself in the page beside the conversation. The AI types no passwords.
 
 ## Render with your own programs
 
