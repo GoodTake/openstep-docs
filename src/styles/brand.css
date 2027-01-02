@@ -165,15 +165,15 @@ starlight-lang-select label {
   line-height: 1.45;
 }
 
-/* Home page (index.mdx in each locale): the search, then every page of the docs.
+/* Home page (index.mdx in each locale): every page of the docs.
    Sizes go down with the level: part 28px, group 15px, page 14px. Every one of them is set on the element
    itself, because the theme gives headings, list items and links sizes of their own. */
-:root:has(.home-top) {
+:root:has(.home-sections) {
   --sl-content-width: 65rem;
 }
 
-/* The search box on the page is the title. Its name stays for screen readers. */
-:root:has(.home-top) .hero {
+/* The page starts with its first part. Its title stays for screen readers. */
+:root:has(.home-sections) .hero {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -182,75 +182,10 @@ starlight-lang-select label {
   clip-path: inset(50%);
 }
 
-/* One search box on the page is enough. Its dialog lives in this element, so the element itself stays. */
-:root:has(.home-top) site-search {
-  display: flex;
-}
-
-:root:has(.home-top) site-search > button[data-open-modal],
-:root:has(.home-top) site-search::after {
-  display: none;
-}
-
-.home-top {
-  display: grid;
-  gap: 1.25rem;
-  justify-items: center;
-  padding: 3rem 0 2.5rem;
-}
-
-.home-search {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: min(38.75rem, 100%);
-  padding: 0.95rem 1.25rem;
-  border: 1px solid color-mix(in oklab, var(--foreground) 28%, var(--background));
-  border-radius: 12px;
-  background: var(--muted);
-  color: var(--muted-foreground);
-  font: inherit;
-  font-size: 1rem;
-  text-align: start;
-  cursor: pointer;
-  transition: border-color 0.15s ease;
-}
-
-.home-search:hover {
-  border-color: var(--brand);
-}
-
-.home-search kbd {
-  font: inherit;
-  font-size: 0.875rem;
-}
-
-@media (hover: none) {
-  .home-search kbd {
-    display: none;
-  }
-}
-
-.home-top nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem 1.5rem;
-}
-
-.home-top nav a {
-  padding-bottom: 2px;
-  border-bottom: 1px solid var(--brand);
-  color: var(--foreground);
-  font-size: 0.875rem;
-  font-weight: 500;
-  line-height: 1.6;
-  text-decoration: none;
-}
-
 .home-sections {
   display: grid;
   gap: 2.75rem;
+  padding-top: 2.5rem;
 }
 
 .home-part {
