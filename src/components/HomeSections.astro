@@ -1,7 +1,7 @@
 ---
-import type { CollectionEntry } from 'astro:content';
 import { sections } from '../sections.mjs';
 import { inDir, localeDocs } from './docs';
+import PageList from './PageList.astro';
 
 const { locale, lang } = Astro.locals.starlightRoute;
 // A page without a translation is listed with its English title; its address in this language shows the English text.
@@ -9,16 +9,20 @@ const docs = new Map([...(await localeDocs(undefined)), ...(await localeDocs(loc
 const root = locale ? '/' + locale + '/' : '/';
 const href = (slug: string) => root + slug + '/';
 
-type Page = [slug: string, doc: CollectionEntry<'docs'>];
+type Page = { url: string; title: string };
 type Group = { label: string; translations: Record<string, string>; items: Item[] };
 type Item = string | { dir: string } | Group;
 
 const pagesOf = (items: Item[]): Page[] =>
   items.flatMap((item): Page[] => {
-    if (typeof item !== 'string') return 'dir' in item ? inDir(docs, item.dir) : pagesOf(item.items);
+    if (typeof item !== 'string') {
+      return 'dir' in item
+        ? inDir(docs, item.dir).map(([slug, doc]) => ({ url: href(slug), title: doc.data.title }))
+        : pagesOf(item.items);
+    }
     const doc = docs.get(item);
     if (!doc) throw new Error(`HomeSections: no page "${item}"`);
-    return [[item, doc]];
+    return [{ url: href(item), title: doc.data.title }];
   });
 const isGroup = (item: Item): item is Group => typeof item !== 'string' && 'items' in item;
 const nameOf = (group: Group) => group.translations[lang] ?? group.label;
@@ -30,10 +34,8 @@ const parts = sections.map((section) => {
     label: nameOf(section as Group),
     description: section.description[lang as keyof typeof section.description] ?? section.description.en,
     url: href(section.entrySlug),
-    lists: [
-      { label: undefined, pages: pagesOf(items.filter((item) => !isGroup(item))) },
-      ...items.filter(isGroup).map((group) => ({ label: nameOf(group), pages: pagesOf(group.items) })),
-    ],
+    pages: pagesOf(items.filter((item) => !isGroup(item))),
+    groups: items.filter(isGroup).map((group) => ({ label: nameOf(group), pages: pagesOf(group.items) })),
   };
 });
 ---
@@ -46,20 +48,17 @@ const parts = sections.map((section) => {
           <a href={part.url}>{part.label}</a>
         </h3>
         <p class="home-section-desc">{part.description}</p>
-        <div class="home-part-lists">
-          {part.lists.map((list) => (
-            <div>
-              {list.label && <h4>{list.label}</h4>}
-              <ul>
-                {list.pages.map(([slug, doc]) => (
-                  <li>
-                    <a href={href(slug)}>{doc.data.title}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
+        {part.pages.length > 0 && <PageList pages={part.pages} />}
+        {part.groups.length > 0 && (
+          <div class="home-part-groups">
+            {part.groups.map((group) => (
+              <div class:list={{ long: group.pages.length > 7 }}>
+                <h4>{group.label}</h4>
+                <PageList pages={group.pages} />
+              </div>
+            ))}
+          </div>
+        )}
       </section>
     ))
   }

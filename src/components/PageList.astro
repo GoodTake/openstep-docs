@@ -1,0 +1,15 @@
+---
+interface Props {
+  pages: { url: string; title: string }[];
+}
+---
+
+<ul class="page-list">
+  {
+    Astro.props.pages.map(({ url, title }) => (
+      <li>
+        <a href={url}>{title}</a>
+      </li>
+    ))
+  }
+</ul>

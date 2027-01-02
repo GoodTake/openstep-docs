@@ -62,8 +62,9 @@ export default defineConfig({
         },
         {
           tag: 'script',
+          // Dark for everyone. A light kept from before this default is dropped once; what is picked after that stays.
           content:
-            "try { const t = localStorage.getItem('starlight-theme'); if (t !== 'light' && t !== 'dark') localStorage.setItem('starlight-theme', 'dark'); } catch {}",
+            "try { const key = 'starlight-theme'; const t = localStorage.getItem(key); if (!localStorage.getItem('openstep-docs-dark') || (t !== 'light' && t !== 'dark')) { localStorage.setItem(key, 'dark'); localStorage.setItem('openstep-docs-dark', '1'); } } catch {}",
         },
       ],
       defaultLocale: 'root',

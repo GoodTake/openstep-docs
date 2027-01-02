@@ -25,6 +25,18 @@
   max-width: var(--sl-content-width);
 }
 
+/* The theme drops the space beside the page from 48rem up, and centres the home page only from
+   72rem up: in a window between the two, text and cards stood against its left edge. */
+@media (min-width: 48rem) and (max-width: 90rem) {
+  .main-pane > main {
+    padding-inline: 1.5rem;
+  }
+}
+
+.content-panel > .sl-container {
+  margin-inline: auto;
+}
+
 .sl-markdown-content a:not([class]):not(:where(.not-content *)) {
   color: var(--brand-strong);
   text-decoration-color: var(--brand);
@@ -63,7 +75,7 @@ a.entry-link[aria-current='page'],
 }
 
 starlight-toc a[aria-current='true'] {
-  color: var(--brand);
+  color: var(--brand-strong);
 }
 
 /* The theme fixes sidebar links at 30px for Geist; JetBrains Mono is wider, so long titles wrap.
@@ -104,6 +116,16 @@ starlight-lang-select select {
   white-space: nowrap;
 }
 
+/* Starlight's 7em cuts "English" and "Français" off in JetBrains Mono. */
+starlight-lang-select label {
+  --sl-select-width: 8.5em !important;
+}
+
+/* There are no social links: without this, two dividers stand beside each other. */
+.social-icons {
+  display: none;
+}
+
 /* Give the secondary Hero CTA a visible pill border matching the primary button in both themes. */
 .hero .sl-link-button.minimal {
   border: 1px solid var(--border);
@@ -127,6 +149,16 @@ starlight-lang-select select {
   .hero > .hero-image {
     flex: 0 0 26rem;
   }
+}
+
+/* The two buttons stand below each other where they do not fit side by side. */
+.hero .actions {
+  flex-wrap: wrap;
+}
+
+/* The title stood against the header. */
+.hero {
+  padding-top: 1.5rem;
 }
 
 .hero-image img {
@@ -253,31 +285,56 @@ starlight-lang-select select {
   font-size: 0.8rem;
 }
 
-.home-part-lists {
+.page-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-  gap: 1.25rem 1.5rem;
-}
-
-.home-part-lists h4 {
-  margin: 0 0 0.35rem;
-  color: var(--muted-foreground);
-  font-size: 0.75rem;
-  font-weight: 500;
-}
-
-.home-part-lists ul {
-  display: grid;
-  gap: 0.3rem;
+  gap: 0.6rem 1.5rem;
   margin: 0;
   padding: 0;
   list-style: none;
   font-size: 0.8125rem;
+  /* A title on two lines has to look like one link: its lines stand closer than the links do. */
+  line-height: 1.4;
 }
 
-.home-part-lists li a {
+.page-list a {
   color: inherit;
   text-decoration: none;
+}
+
+.home-part-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1.5rem;
+}
+
+.page-list + .home-part-groups {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.home-part-groups .page-list {
+  grid-template-columns: 1fr;
+}
+
+.home-part-groups h4 {
+  margin: 0 0 0.65rem;
+  color: var(--brand-strong);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* A long group takes two columns, so that it does not leave a hole beside it. */
+@media (min-width: 50rem) {
+  .home-part-groups .long {
+    grid-column: span 2;
+  }
+
+  .home-part-groups .long .page-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .home-sections a:hover {
